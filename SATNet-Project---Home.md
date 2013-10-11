@@ -1,8 +1,6 @@
-#  Welcome to SATNet
-
 The SATNet project is a collaborative initiative for designed the "next generation" distributed ground station network, initially focused on CubeSats.
 
-#  Network Concept
+#   Network Concept
 
 The **SATNet** network is intended to provide a centralized, cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
@@ -24,11 +22,11 @@ Authentication, security and communications privacy is implemented by using a se
 
 For further details on the network architecture, scheduling mechanism, and security policy, check the documents in the section ''Development''.
 
-#  Management
+ Management
 
 * Document templates: [wiki:"satnet-dataDocumentTemplate"], [wiki:"satnet-documentTemplate"]
 
-##  Project Management Plan (DOCUMENT)
+#  Project Management Plan (DOCUMENT)
 
 * The main objective for this document is to establish a management structure for an adequate system development.
 * Document development page: [wiki:"satnet-0-ProjectManagementPlan"]
