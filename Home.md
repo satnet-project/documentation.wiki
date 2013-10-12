@@ -64,6 +64,3 @@ For further details on the network architecture, scheduling mechanism, and secur
 ## Development Tools 
 
 ## Planned Software Releases
-### a
-#### b
-##### c
