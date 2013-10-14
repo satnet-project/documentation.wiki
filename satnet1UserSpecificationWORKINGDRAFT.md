@@ -129,10 +129,10 @@ The operation of the network requires that both the communications capabilities 
 
 ### Communication Services
 
-The SATNet network provides two communications services for exchanging data among G- and M- clients:
+The SATNet network provides two communications services for exchanging data among G- and M- clients (a detailed definition is provided in the following subsections):
 
-* A **Pre-Scheduled Communications Service (Pre-SCS)** that enables remote spacecraft operations with bi-directional real time communications. The usage of a ground station through this service must be arranged previously between the operators of the spacecraft and of the ground station. This service is defined for permitting the usage of remote ground stations during the __nominal operations phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
-* A **Non-Scheduled Communications Service (Non-SCS)** that enables G-clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This way, ground stations can collect data sent from spacecraft and store it in the network, together with information about the reception of that data. This additional information about the reception of spacecraft data is known as **reception context metadata** and is necessary for the network to identify which satellite operators own the messages received. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
+* A **Pre-Scheduled Communications Service (Pre-SCS)** that enables remote spacecraft operations with bi-directional real time communications. This service is defined for permitting the usage of remote ground stations during the __nominal operations phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
+* A **Non-Scheduled Communications Service (Non-SCS)** that enables G-clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
 
 #### Pre-Scheduled Communications Service
 
