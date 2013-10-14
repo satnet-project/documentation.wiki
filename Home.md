@@ -1,5 +1,9 @@
 The **SATNet** network is intended to provide a set of cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
+| Network Concept | Coordination | Design | Implementation |
+|:-:|:-:|:-:|:-:|
+| [[Brief concept description|Network-Concept]] | [[Coordinate Page|Coordination-Page]] | | |
+
 The elements of the network concept are defined in the list below. This network will be composed of the following elements:
 
 * A set of software clients for spacecraft operators to command remotely the satellites. From now on, they will be defined as **Mission Operations Clients** or **M-Clients** for short.
