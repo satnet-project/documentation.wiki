@@ -42,7 +42,7 @@ For further details on the network architecture, scheduling mechanism, and secur
 
 * This document includes all the use cases, user requirements and high level definition of the network.
 * The main objective for this document is to establish how the network must behave from the user point of view.
-* Document development page: [wiki:"satnet-001-UserSpecification"]
+* Document development page: [satnet-1-UserSpecification](satnet1UserSpecification)
 * Document releases (PDF):
 
 ## Architecture Specification (DOCUMENT)
