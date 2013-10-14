@@ -6,7 +6,7 @@
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
-| 2013.10.08 | DRAFT1 | Ricardo Tubio | * Initial DRAFT version. |
+| YYYY.MM.DD | VVVV | AAAA | XXXX |
 
 <!-- \newpage -->
 
