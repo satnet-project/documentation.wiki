@@ -54,7 +54,7 @@
 
 <!-- %%%%style::docTable -->
 
-| **ID**   | **Title**               | **Reference**              | **Author**                   | **Issue**      |
+| **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
 | AD-00 | SATNet Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
 
@@ -62,7 +62,7 @@
 
 <!-- %%%%style::docTable -->
 
-| **ID** | **Title**                  | **Reference** | **Author**       | **Issue**    |
+| **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
 | RD-00 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
 | RD-01 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
