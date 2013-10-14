@@ -22,7 +22,9 @@ For further details on the network architecture, scheduling mechanism, and secur
 
 * Document templates: [[Template for Document's Data Page|templateDocumentDataPage]], [[Template for Document's Working Draft|templateWorkingDraftDocument]]
 
-##  Project Management Plan (DOCUMENT)
+## Management
+
+### Project Management Plan (DOCUMENT)
 
 * The main objective for this document is to establish a management structure for an adequate system development.
 * Document development page: [[satnet-0-ProjectManagementPlan|satnet0ProjectManagementPlan]]
