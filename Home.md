@@ -2,6 +2,4 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 
 | Network Concept | Coordination | Design | Implementation |
 |:-:|:-:|:-:|:-:|
-| [[Brief concept description|Network-Concept]] | [[Coordination Page|Coordination]] | | |
-
-
+| [[Brief concept description|Network-Concept]] | [[Coordination|Coordination]] | [[Design|Design]] | [[Implementation|Implementation]] |
