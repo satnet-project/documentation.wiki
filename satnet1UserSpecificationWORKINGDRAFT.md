@@ -15,7 +15,7 @@
 <!-- %%%%style::reqTable -->
 
 | **AD**            | Applicable Document |
-|---|---|
+|:-:|---|
 | **API**           | Application Programming Interface |
 | **ASR**           | Availability and Scheduling Rules |
 |                     | Set of rules that define the availability and scheduling for sharing a given ground station. |
