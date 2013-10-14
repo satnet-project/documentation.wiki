@@ -56,7 +56,7 @@
 
 | **ID**   | **Title**               | **Reference**              | **Author**                   | **Issue**      |
 |---|---|---|---|---|
-| AD-00 | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| AD-00 | SATNet Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
 
 ## Reference Documents
 
