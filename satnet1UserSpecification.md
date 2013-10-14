@@ -1,14 +1,14 @@
 # Document Control Data
-
+| | |
+|:-:|---|
 | **Title**          | User Specification           |
-|--------------------|------------------------------|
 | **Reference**      | satnet-001-UserSpecification |
 | **Contact Person** | Ricardo Tubio-Pardavila      |
 | **Contact em@il**  | rtubiopa@calpoly.edu         |
 
 #  Document Issues
 
-* Current WORKING DRAFT: [wiki:"satnet-001-UserSpecification-__WORKINGDRAFT__"]
+* Current WORKING DRAFT: [[Working Draft|satnet1UserSpecificationWORKINGDRAFT]]
 * Document issues:
 
 | Issue | Date | PDF |
