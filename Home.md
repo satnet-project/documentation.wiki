@@ -1,6 +1,6 @@
 The **SATNet** network is intended to provide a set of cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
-The elements of the network concept are defined in the list below. This network will be composed of the following elements (concept definition is based on document [RD-03]):
+The elements of the network concept are defined in the list below. This network will be composed of the following elements:
 
 * A set of software clients for spacecraft operators to command remotely the satellites. From now on, they will be defined as **Mission Operations Clients** or **M-Clients** for short.
 * A set of software clients for providing direct access to the services of the ground station facilities. From now on, **Ground Station Clients** or **G-Clients** for short.
@@ -17,7 +17,7 @@ The following diagram provides a graphical definition of the elements of the net
 
 Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
 
-For further details on the network architecture, scheduling mechanism, and security policy, check the documents in the section ''Development''.
+For further details on the design and implementation of the system, see sections below.
 
 ## Coordination & Organization
 
