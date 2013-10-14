@@ -1,7 +1,3 @@
-The SATNet project is a collaborative initiative for designed the "next generation" distributed ground station network, initially focused on CubeSats.
-
-#   Network Concept
-
 The **SATNet** network is intended to provide a centralized, cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
 The network concept is illustrated in the figure below. In accordance with that figure, this network will be composed of the following systems (definitions are based on [ECSS-E-ST-70C](http://www.ecss.nl/)):
