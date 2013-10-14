@@ -31,7 +31,7 @@
 | **M-Client-IF**   | Ground Station Client |
 |                     | Communications interface provided by the SATNet network to the M-Clients. |
 | **N-System**      | Network Communications System |
-|                     | Central cloud-computing based component of the SATNet network for interconnecting G-Client(s) and M-Client(s). |
+|                     | Cloud-computing based component of the SATNet network for interconnecting G-Client(s) and M-Client(s). |
 | **Non-SCS**       | Non-Scheduled Communications Service |
 |                     | Communications service provided by the SATNet network for permitting ground stations to store data received without previous request by spacecraft operators. |
 | **Pre-SCS**       | Pre-Scheduled Communications Service |
@@ -96,17 +96,17 @@ In this scenario, sharing CubeSat ground stations in between mission operators w
 
 ## Communications Concept
 
-For the user needs identified in the section above, the **SATNet** network is intended to provide a centralized, cloud-computing based server solution. This centralized solution will utilize a main central facility for enabling CubeSat ground stations sharing through the Internet. Unlike other projects like GENSO (see RD-04) in which only the authentication of ground stations and satellite operators was centralized, the solution here proposed will also transmit data from the ground stations to the mission operators using the central facilities. This way, it will solve problems that existed in previous projects like the establishment of the connection between ground station and mission operation facilities.
+For the user needs identified in the section above, the **SATNet** network is intended to provide a flexible cloud-computing based server solution. This solution will utilize a main cloud facility for enabling CubeSat ground stations sharing through the Internet. Unlike other projects like GENSO (see RD-04) in which only the authentication of ground stations and satellite operators was centralized, the solution here proposed will also transmit data from the ground stations to the mission operators using the new cloud based computing facilities. This way, it will solve problems that existed in previous projects like the establishment of the connection between ground station and mission operation facilities.
 
-In addition to this, the data transmitted in between mission operation facilities and ground stations will be based on the usage of a raw data bitstream. Therefore, no audio transmissions of the baseband signal are going to be performed. This new approach permits the usage of a central system for handling data messages too, since now bandwidth communications requirements for all the elements of the network can be achieved.
+In addition to this, the data transmitted in between mission operation facilities and ground stations will be based on the usage of a raw data bitstream. Therefore, no audio transmissions of the baseband signal are going to be performed. This new approach permits the usage of a cloud system for handling data messages too, since now bandwidth communications requirements for all the elements of the network can be achieved.
 
 The elements of the network concept are defined in the list below. This network will be composed of the following elements (concept definition is based on document [RD-03]):
 
 * A set of software clients for spacecraft operators to command remotely the satellites. From now on, they will be defined as **Mission Operations Clients** or **M-Clients** for short.
 * A set of software clients for providing direct access to the services of the ground station facilities. From now on, **Ground Station Clients** or **G-Clients** for short.
-* A central system for the coordination of the communications in between these two types of clients. From now on, **Network Communications System** or **N-System**. It is important to note that the N-System is not a single server but a cloud-computing-based system. This way and depending on further implementation decisions, this central system may evolve into a network of interconnected servers that will provide the service required.
+* A cloud system for the coordination of the communications in between these two types of clients. From now on, **Network Communications System** or **N-System**. It is important to note that the N-System is not a single server but a cloud-computing-based system. This way and depending on further implementation decisions, this cloud system may evolve into a network of interconnected servers that will provide the service required.
 
-For providing these services, the central N-System implements the following interfaces:
+For providing these services, the N-System implements the following interfaces:
 
 * **G-Client Interface (G-Client-IF)**, that permits the ground station clients to connect to the network services.
 * **M-Client Interface (M-Client-IF)**, that permits the mission operations clients to connect to the network services.
@@ -115,17 +115,17 @@ The following diagram provides a graphical definition of the elements of the net
 
 ![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NetworkConcept-1.0.png)
 
-Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients. The registration process of the clients in the central N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
+Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
 
-This network is data transport agnostic and it works as a simple message exchange service. The central N-System never access to the data messages exchanged between those clients: it only distributes messages from one data source to a data sink, through the correspondent access interface.
+This network is data transport agnostic and it works as a simple message exchange service. The N-System never access to the data messages exchanged between those clients: it only distributes messages from one data source to a data sink, through the correspondent access interface.
 
-Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the central system.
+Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
 
 ### Network Users Registration
 
 Any entity who would like to share their ground station facilities with the rest of the SATNet community, must register it first in the SATNet network. Once they have registered their facilities for sharing, they will access to the N-System using a G-Client and they will start sharing their facilities with the rest of the community. On the other hand, CubeSat operators who would like to use one a remote ground station for operating their spacecraft, must also register in the network before they can access to the N-System. After a successful registration process, they will access to the available ground stations of the network by using a M-Client.
 
-The centralized operation of the network requires that both the communications capabilities of the ground station facilities and the requirements of the spacecraft be defined in the central N-System. This way, the central system can match the ground stations that meet the requirements not only of availability for tracking the spacecraft, but also of demodulation and decoding required for data messages transmission and/or reception.
+The operation of the network requires that both the communications capabilities of the ground station facilities and the requirements of the spacecraft be defined in the N-System. This way, the cloud system can match the ground stations that meet the requirements not only of availability for tracking the spacecraft, but also of demodulation and decoding required for data messages transmission and/or reception.
 
 ### Communication Services
 
@@ -136,21 +136,21 @@ The SATNet network provides two communications services for exchanging data amon
 
 #### Pre-Scheduled Communications Service
 
-The utilization of the Pre-SCS service requires that the planning for the operation of a spacecraft be based on the usage of the central N-System. Spacecraft operators must beforehand, retrieve from the N-System the list of which ground stations will be available for the operation of their spacecraft and for how long (this is known as the **operation slots list**). This list will be computed by the central N-System taking into account:
+The utilization of the Pre-SCS service requires that the planning for the operation of a spacecraft be based on the usage of the N-System. Spacecraft operators must beforehand, retrieve from the N-System the list of which ground stations will be available for the operation of their spacecraft and for how long (this is known as the **operation slots list**). This list will be computed by the N-System taking into account:
 
 1. spacecraft orbit predictions for tracking,
 2. ground stations availability, 
 3. and communications compatibility between ground stations and spacecraft.
 
-Once the available operation slots list is received by mission operators, they must select which of those slots they will need. The selection of the required operation slots must be sent back to the central system for it to confirm whether this facilities are still available or not (other operators might have reserved them in the time elapse since the reception of the first list). The N-System will confirm the reservation of the ground stations required and coordinate those reservations with each of the ground stations. This process is known as the **Spacecraft Operation Request** or **SOR request** for short.
+Once the available operation slots list is received by mission operators, they must select which of those slots they will need. The selection of the required operation slots must be sent back to the N-System for it to confirm whether this facilities are still available or not (other operators might have reserved them in the time elapse since the reception of the first list). The N-System will confirm the reservation of the ground stations required and coordinate those reservations with each of the ground stations. This process is known as the **Spacecraft Operation Request** or **SOR request** for short.
 
-Each ground station operator can define the **Availability and Scheduling Rules** or **ASR rules** for short, in the central N-System. These rules define, in terms of time slots, the temporal availability of the ground station for remote operations. In addition to this, ground station operators may define additional rules that restrict the usage of their ground station facilities in terms different than the availability time.
+Each ground station operator can define the **Availability and Scheduling Rules** or **ASR rules** for short, in the N-System. These rules define, in terms of time slots, the temporal availability of the ground station for remote operations. In addition to this, ground station operators may define additional rules that restrict the usage of their ground station facilities in terms different than the availability time.
 
 In case an unexpected event such as a problem with the ground station occurs, ground station operators can redefine its availability for marking the ground station as unavailable until the problem gets solved. The N-System will be responsible for the notification of this problem to those spacecraft operators that had already received a confirmation for the operation with those ground stations.
 
 #### Non-Scheduled Communications Service
 
-For the utilization of the Non-SCS service, ground stations will only have to provide both the data gathered and the **reception context metadata** for the central N-system to temporary store it. In case the metadata received is enough as for identifying the satellite that originated the transmission, the N-system will associate the data to that satellite. Once the operator of that satellite connects to the system, a notification will be sent and data will be available for retrieval through the M-client.
+For the utilization of the Non-SCS service, ground stations will only have to provide both the data gathered and the **reception context metadata** for the cloud N-system to temporary store it. In case the metadata received is enough as for identifying the satellite that originated the transmission, the N-system will associate the data to that satellite. Once the operator of that satellite connects to the system, a notification will be sent and data will be available for retrieval through the M-client.
 
 <!-- \newpage -->
 
@@ -160,14 +160,14 @@ The different operators involved in the usage of this network are the following 
 
 * **Ground Station Operator**: this operator is responsible for the operation and maintenance of the G-Client. In addition to this, ground station operators are also responsible for registering their in the SATNet network, defining its ASR rules set and for keeping the registration information up to date.
 * **Satellite Operator**: this operator operates a spacecraft using the M-Client and is also responsible for the registration of this client and of the spacecraft configuration in the network. 
-* **Network Communications System Operator**: this operator is responsible for the maintenance of the central N-System and is the contact person for any problem in the usage of this system.
+* **Network Communications System Operator**: this operator is responsible for the maintenance of the N-System and is the contact person for any problem in the usage of this system.
 
 For providing these services, the following user interfaces are defined:
 
 * **Satellite Operator Service User Interface (S-Operator-UI)**, that permits satellite operators to access to the services of the N-System.
 * **Ground Station Operator Service User Interface (G-Operator-UI)**, that permits ground station operators to access to the services of the N-System.
 
-Since the ground communications operator is a maintainer of the central N-System, the definition of the access to the system that this actor has is a design issue for the specific implementation of that system.
+Since the ground communications operator is a maintainer of the N-System, the definition of the access to the system that this actor has is a design issue for the specific implementation of that system.
 
 ![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-ActorsInteraction-1.0.png)
 
@@ -189,13 +189,13 @@ The following are the main cases considered for the design:
 
 <!-- \newpage -->
 
-* **Use Case #3: Pre-Scheduled Satellite Operation Use Case.** This use case defines how network clients must use the central N-System for sending and receiving data to and from spacecraft, after they have reach an agreement about the operations plan to be executed. In this case, both clients have to be authenticated and check for the availability of the other one as a first step. After that, they start exchanging data messages either through the upstream or through the downstream. Once the remote operation of the spacecraft has finished, they close their communications sessions. In case any error occurs during the data messages exchange, there are mechanisms for reporting those incidents to the central N-System. This central system will provide coordination to solve this issue on both communication ends.
+* **Use Case #3: Pre-Scheduled Satellite Operation Use Case.** This use case defines how network clients must use the N-System for sending and receiving data to and from spacecraft, after they have reach an agreement about the operations plan to be executed. In this case, both clients have to be authenticated and check for the availability of the other one as a first step. After that, they start exchanging data messages either through the upstream or through the downstream. Once the remote operation of the spacecraft has finished, they close their communications sessions. In case any error occurs during the data messages exchange, there are mechanisms for reporting those incidents to the N-System. This cloud system will provide coordination to solve this issue on both communication ends.
 
 ![Pre-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-SatelliteOperation-1.0.png)
 
 <!-- \newpage -->
 
-* **Use Case #4: Non-scheduled Satellite Operations Use Case.** In this case, a remote ground station client receives data from a spacecraft without having previously undergone a process of operation plan agreement after a SOR request. Ground station clients may report this data to the central N-System together with metadata that defines the context of the data reception.
+* **Use Case #4: Non-scheduled Satellite Operations Use Case.** In this case, a remote ground station client receives data from a spacecraft without having previously undergone a process of operation plan agreement after a SOR request. Ground station clients may report this data to the N-System together with metadata that defines the context of the data reception.
 
 ![Non-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NonScheduledOperation-1.0.png)
 
@@ -316,7 +316,7 @@ The following are the main cases considered for the design:
 | USR-SRV-010 | **Pre-SCS service - Definition (3)** |
 |             | The Pre-SCS service shall permit M-Clients to retrieve data gathered from their spacecraft, only if the origin of the data can be unambiguously determined and attributed to that satellite operator. |
 | USR-SRV-010 | **Pre-SCS service - Data Storage** |
-|             | Spacecraft data temporary stored at the central N-System shall be deleted from the system after 7 days. (TBC) |
+|             | Spacecraft data temporary stored at the N-System shall be deleted from the system after 7 days. (TBC) |
 | USR-SRV-010 | **Backwards Compatibility** |
 |             | The implementation of new definitions or updates of the network services shall preserve the compatibility with previous versions. |
 
@@ -343,8 +343,8 @@ The following are the main cases considered for the design:
 |             | The implementation of the G-Client shall be carried out by each ground station operator. |
 | USR-IMP-050 | **G-Client Implementation (2)** |
 |             | The implementation of the G-Client shall meet the requirements to access the services of the SATNet network, as per document TBD. |
-| USR-IMP-060 | **Central N-System Implementation** |
-|             | The implementation of the central N-System shall meet the requirements for implementing the access interfaces of the services, as per documents TBD and TBD. |
+| USR-IMP-060 | **N-System Implementation** |
+|             | The implementation of the N-System shall meet the requirements for implementing the access interfaces of the services, as per documents TBD and TBD. |
 
 <!-- \newpage -->
 
@@ -355,4 +355,4 @@ The following are the main cases considered for the design:
 |   |   |
 |---|---|
 | USR-USC-010 | **Use Case Implementation** |
-|             | G-Clients, M-Clients and the central N-System shall implement the use cases as defined per section "Use Cases" of this document. |
+|             | G-Clients, M-Clients and the N-System shall implement the use cases as defined per section "Use Cases" of this document. |
