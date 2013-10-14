@@ -20,12 +20,12 @@ For further details on the network architecture, scheduling mechanism, and secur
 
  Management
 
-* Document templates: [wiki:"satnet-dataDocumentTemplate"], [wiki:"satnet-documentTemplate"]
+* Document templates: [[Template for Document's Data Page|templateDocumentDataPage]], [[Template for Document's Working Draft|templateWorkingDraftDocument]]
 
 ##  Project Management Plan (DOCUMENT)
 
 * The main objective for this document is to establish a management structure for an adequate system development.
-* Document development page: [wiki:"satnet-0-ProjectManagementPlan"]
+* Document development page: [[satnet-0-ProjectManagementPlan|satnet0ProjectManagementPlan]]
 * Document releases (PDF):
 
 ### Meeting's Minutes
@@ -45,7 +45,7 @@ For further details on the network architecture, scheduling mechanism, and secur
 
 * This document defines the main architecture for the network and for the software that has to be developed. 
 * The main objective for this document is to establish a software components based architecture for the network in terms of functions and requirements.
-* Document development page: [wiki:"satnet-2-ArchitectureSpecification"]
+* Document development page: [[satnet-2-UserSpecification|satnet2ArchitectureSpecification]]
 * Document releases (PDF):
 
 ### Interfaces Specification (DOCUMENT)
