@@ -12,7 +12,7 @@ The network concept is illustrated in the figure below. In accordance with that 
 
 **NOTE**: It is important to state that the GCS system is not a single server but a cloud-computing-based full system. This way and depending on further implementation decisions, this system may evolve into a network of interconnected servers that will provide the service required.
 
-[[Image(polysat.gs.satnet-NetworkConcept-1.0.png)]]
+![SATNet - Network concept](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NetworkConcept-1.0.png)
 
 Those universities, private companies or any other entity who would like to share their Ground Station systems with the rest of the SATNet community, must register them first in the GCS system. Once they have registered their facilities for sharing, they will access to the services that this network provides through an API by using an RPC based protocol. This way, they will become GSC clients of the network and will share their resources with the rest of the community. On the other hand, CubeSat operators who would like to use one of the GSC clients for operating their spacecraft, will first register within the GCS server and, afterwards, they will get access to the available GSC clients trough an additional RPC-based API that is also running on the GCS server. This is the main use case of the system to be considered for its development; however, direct connections between MOC and GSC clients can be established without the usage of the central GCS system for communications.
 
