@@ -1,4 +1,4 @@
-# Document Control Data
+## Document Control Data
 | | |
 |:-:|---|
 | **Title**          | User Specification           |
@@ -6,7 +6,7 @@
 | **Contact Person** | Ricardo Tubio-Pardavila      |
 | **Contact em@il**  | rtubiopa@calpoly.edu         |
 
-#  Document Issues
+##  Document Issues
 
 * Current WORKING DRAFT: [[Working Draft|User-Specification-WORKING-DRAFT]]
 * Document issues:
