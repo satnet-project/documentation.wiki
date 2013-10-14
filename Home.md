@@ -22,41 +22,41 @@ For further details on the network architecture, scheduling mechanism, and secur
 
 * Document templates: [wiki:"satnet-dataDocumentTemplate"], [wiki:"satnet-documentTemplate"]
 
-#  Project Management Plan (DOCUMENT)
+##  Project Management Plan (DOCUMENT)
 
 * The main objective for this document is to establish a management structure for an adequate system development.
 * Document development page: [wiki:"satnet-0-ProjectManagementPlan"]
 * Document releases (PDF):
 
-## Meeting's Minutes
+### Meeting's Minutes
 
-# Design & Architecture 
+## Design & Architecture 
 
-## Per-release Applicable Specification Documents
+### Per-release Applicable Specification Documents
 
-## User Specification (DOCUMENT)
+### User Specification (DOCUMENT)
 
 * This document includes all the use cases, user requirements and high level definition of the network.
 * The main objective for this document is to establish how the network must behave from the user point of view.
 * Document development page: [[satnet-1-UserSpecification|satnet1UserSpecification]]
 * Document releases (PDF):
 
-## Architecture Specification (DOCUMENT)
+### Architecture Specification (DOCUMENT)
 
 * This document defines the main architecture for the network and for the software that has to be developed. 
 * The main objective for this document is to establish a software components based architecture for the network in terms of functions and requirements.
 * Document development page: [wiki:"satnet-2-ArchitectureSpecification"]
 * Document releases (PDF):
 
-## Interfaces Specification (DOCUMENT)
+### Interfaces Specification (DOCUMENT)
 
 * This document defines the interfaces for accessing the services that the network provides. 
 * The main objective for this document is to define, in terms of requirements, how the interfaces of the network must behave.
 * Document development page: [wiki:"satnet-3-InterfacesSpecification"]
 * Document releases (PDF):
 
-# Implementation & Integration
+## Implementation & Integration
 
-## Development Tools 
+### Development Tools 
 
-## Planned Software Releases
+### Planned Software Releases
