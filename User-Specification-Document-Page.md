@@ -10,7 +10,4 @@
 
 * Current [[Working Draft|User-Specification-WORKING-DRAFT]]
 * Document issues:
-
-| Issue | Date | PDF |
-|:-:|:-:|:-:|
-| DRAFT-1 | 2013.10.11 | [.pdf](https://github.com/satnet-project/satnet-main/raw/master/doc-r1/satnet-1-UserSpecification-DRAFT-1-2013.10.11.pdf) ||
+    * *DRAFT-1*, 2013.10.11, [.pdf](https://github.com/satnet-project/satnet-main/raw/master/doc-r1/satnet-1-UserSpecification-DRAFT-1-2013.10.11.pdf)
