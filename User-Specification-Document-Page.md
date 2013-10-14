@@ -1,10 +1,8 @@
 ### Document Control Data
-| | |
-|:-:|---|
-| **Title**          | User Specification           |
-| **Reference**      | satnet-1-UserSpecification |
-| **Contact Person** | Ricardo Tubio-Pardavila      |
-| **Contact em@il**  | rtubiopa@calpoly.edu         |
+* **Title**: User Specification
+* **Reference**: satnet-1-UserSpecification
+* **Contact Person**: Ricardo Tubio-Pardavila
+* **Contact em@il**: rtubiopa@calpoly.edu
 
 ###  Document Issues
 
