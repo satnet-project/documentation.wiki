@@ -54,7 +54,7 @@ For further details on the network architecture, scheduling mechanism, and secur
 
 * This document defines the interfaces for accessing the services that the network provides. 
 * The main objective for this document is to define, in terms of requirements, how the interfaces of the network must behave.
-* Document development page: [[satnet-3-InterfaceSpecification|satnet3InterfacesSpecification]]
+* Document development page: [[satnet-3-InterfacesSpecification|satnet3InterfacesSpecification]]
 * Document releases (PDF):
 
 ## Implementation & Integration
