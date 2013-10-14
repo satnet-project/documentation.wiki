@@ -14,6 +14,7 @@
 
 <!-- %%%%style::reqTable -->
 
+| | |
 |:-:|---|
 | **AD**            | Applicable Document |
 | **API**           | Application Programming Interface |
