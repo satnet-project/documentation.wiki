@@ -2,7 +2,7 @@
 | | |
 |:-:|---|
 | **Title**          | User Specification           |
-| **Reference**      | satnet-001-UserSpecification |
+| **Reference**      | satnet-1-UserSpecification |
 | **Contact Person** | Ricardo Tubio-Pardavila      |
 | **Contact em@il**  | rtubiopa@calpoly.edu         |
 
