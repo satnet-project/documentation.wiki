@@ -6,7 +6,7 @@
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
-| 2013.10.08 | DRAFT1 | Ricardo Tubio | * Initial DRAFT version. |
+| 2013.10.08 | DRAFT1 | Ricardo Tubio | Initial DRAFT version. |
 
 <!-- \newpage -->
 
@@ -72,7 +72,7 @@
 
 ## Object & Scope
 
-* The object for this document is to establish a high-level specification of how users expect to interact with the SATNet network. It also contains the definitions of which are the different actors that will utilize the network. 
+* The object for this document is to establish a high-level specification of the interaction between users and the SATNet network. It also contains the definitions of the different actors that will utilize the network. 
 * Along the different reviews to be carried out on this document, the requirements and the high-level definition of the network may evolve and, therefore, may lead to changes in its implementation. These changes will be reflected in subsequent releases of the software.
 * This document is divided in the following sections:
     1. A first section in which a network concept is provided, together with the actors and use cases involved in its operation.
@@ -83,11 +83,11 @@
 
 ## Identification of User Needs
 
-The design of this system is focused on addressing the needs of the CubeSat community when it comes to carry out the operations of their spacecraft. Current solution for this issue is based on the usage of amateur radio station in the UHF band used as standalone facilities. This way, CubeSats are normally operated once each orbit in the best of cases, even though no other limitation (such as low battery charge, for example) restricts their exploitation.
+The design of this system is focused on addressing the needs of the CubeSat community when it comes to carry out the operations of their spacecraft. Current solution for this issue is based on the usage of amateur radio station in the UHF band used as standalone facilities. This way, CubeSats are normally operated once each orbit in the best of cases, even when no other limitation (such as low battery charge, for example) restricts their exploitation.
 
 A typical CubeSat mission passes through the following two phases:
 
-1. A first __identification__ phase that takes place just after CubeSats are deployed into space. This phase may last a few weeks and, during that time, all CubeSats launched together are so close, that it is difficult for operators to command their spacecraft without interfering with others. When ground stations gather data from spacecraft that they do not expect to operate, that data is normally discarded or, in the base of cases, an email is sent with the notification of the data received, in case the owner of the spacecraft could be identified.
+1. A first __identification__ phase that takes place just after CubeSats are deployed into space. This phase may last a few weeks and, during that time, all CubeSats launched together are so close, that it is difficult for operators to command their spacecraft without interfering with others. When ground stations gather data from spacecraft that they do not expect to operate, that data is normally discarded or, in the best of cases, an email is sent with the notification of the data received, in case the owner of the spacecraft could be identified.
 2. A second phase of __nominal operations__ starts once the distance in between CubeSats is enough as for operators to command their spacecraft without creating such operational interferences. During this phase, operators utilize orbit predictions based on the two-line elements orbit definitions for tracking their spacecraft. 
 
 In this scenario, sharing CubeSat ground stations in between mission operators will permit increasing the available exploitation time of spacecraft. For the first __identification phase__, the usage of multiple ground stations may suppose a shorter time of identification for a given spacecraft. In the second case, using more than one ground station will increase the amount of data received and will decrease the percentage of time that the satellite remains operating autonomously in orbit.
@@ -177,7 +177,7 @@ Since the ground communications operator is a maintainer of the N-System, the de
 
 The following are the main cases considered for the design:
 
-* **Use Case #1: Satellite Operator Use Case.** This use case defines how satellite operators must use the system for their spacecraft to be registered and configured in the network. Satellite operators carry out the following operations: registration and unregistration of their M-Client, configuration of the communications and orbit parameters for tracking their spacecraft and management of SOR requests.
+* **Use Case #1: Satellite Operator Use Case.** This use case defines how satellite operators use the system for their spacecraft to be registered and configured in the network. Satellite operators carry out the following operations: registration and unregistration of their M-Client, configuration of the communications and orbit parameters for tracking their spacecraft and management of SOR requests.
 
 ![Satellite Operator Use Case](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-SOpBasic-1.0.png)
 
