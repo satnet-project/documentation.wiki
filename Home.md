@@ -1,20 +1,21 @@
-The **SATNet** network is intended to provide a centralized, cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
+The **SATNet** network is intended to provide a set of cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
-The network concept is illustrated in the figure below. In accordance with that figure, this network will be composed of the following systems (definitions are based on [ECSS-E-ST-70C](http://www.ecss.nl/)):
+The elements of the network concept are defined in the list below. This network will be composed of the following elements (concept definition is based on document [RD-03]):
 
-* A set of _Mission Operations Clients (MOC)_ used for the remote operation of CubeSats.
-* A set of _Ground Station Clients (GSC)_ which are responsible for the OSI level 1 (physical) communications with the space segment.
-* A centralized _Ground Communications System (GCS)_ is the main infrastructure that allows the connection of _MOC_ and _GSC_ clients.
+* A set of software clients for spacecraft operators to command remotely the satellites. From now on, they will be defined as **Mission Operations Clients** or **M-Clients** for short.
+* A set of software clients for providing direct access to the services of the ground station facilities. From now on, **Ground Station Clients** or **G-Clients** for short.
+* A cloud system for the coordination of the communications in between these two types of clients. From now on, **Network Communications System** or **N-System**. It is important to note that the N-System is not a single server but a cloud-computing-based system. This way and depending on further implementation decisions, this cloud system may evolve into a network of interconnected servers that will provide the service required.
 
-**NOTE**: It is important to state that the GCS system is not a single server but a cloud-computing-based full system. This way and depending on further implementation decisions, this system may evolve into a network of interconnected servers that will provide the service required.
+For providing these services, the N-System implements the following interfaces:
 
-![SATNet - Network concept](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NetworkConcept-1.0.png)
+* **G-Client Interface (G-Client-IF)**, that permits the ground station clients to connect to the network services.
+* **M-Client Interface (M-Client-IF)**, that permits the mission operations clients to connect to the network services.
 
-Those universities, private companies or any other entity who would like to share their Ground Station systems with the rest of the SATNet community, must register them first in the GCS system. Once they have registered their facilities for sharing, they will access to the services that this network provides through an API by using an RPC based protocol. This way, they will become GSC clients of the network and will share their resources with the rest of the community. On the other hand, CubeSat operators who would like to use one of the GSC clients for operating their spacecraft, will first register within the GCS server and, afterwards, they will get access to the available GSC clients trough an additional RPC-based API that is also running on the GCS server. This is the main use case of the system to be considered for its development; however, direct connections between MOC and GSC clients can be established without the usage of the central GCS system for communications.
+The following diagram provides a graphical definition of the elements of the network and how they are interconnected with the given interfaces.
 
-The GCS system for communications is a central communications system who is responsible for the interconnection of the rest of the elements of the network. In this sense, it is responsible for arranging a proper overall schedule for satisfying each of the Satellite Operations Request (SOR request) made by each MOC client. Each GSC client must define its Availability and Scheduling Policy (ASP policy) and report it to the GCS system. This way, the GCS system generates a proper overall schedule that maximizes the usage of the resources of the network and tries to satisfy both the SOR requests sent by MOC clients and the ASP policies defined by each GSC client.
+![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NetworkConcept-1.0.png)
 
-Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between GSC and MOC clients. The registration process of the clients in the GCS communications system is the first step for keys and certificates secure distribution along the clients of this network.
+Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
 
 For further details on the network architecture, scheduling mechanism, and security policy, check the documents in the section ''Development''.
 
