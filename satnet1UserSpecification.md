@@ -8,7 +8,7 @@
 
 #  Document Issues
 
-* Current WORKING DRAFT: [[Working Draft|satnet1UserSpecificationWORKINGDRAFT]]
+* Current WORKING DRAFT: [[Working Draft|User-Specification-WORKING-DRAFT]]
 * Document issues:
 
 | Issue | Date | PDF |
