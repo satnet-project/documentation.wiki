@@ -12,5 +12,5 @@
 * Document issues:
 
 | Issue | Date | PDF |
-|-------|------|-----|
-| DRAFT1 | 2013.10.08 | [[attachment:satnet-1-UserSpecification-DRAFT-1-2013.10.08.pdf]] ||
+|:-:|:-:|:-:|
+| DRAFT-1 | 2013.10.11 | [](../doc-r1/satnet-1-UserSpecification-DRAFT-1-2013.10.1.pdf) ||
