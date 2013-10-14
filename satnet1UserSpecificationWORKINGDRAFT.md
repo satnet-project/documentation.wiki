@@ -209,8 +209,9 @@ The following are the main cases considered for the design:
 
 <!-- %%%%style::reqTable -->
 
-| USR-GEN-010 | **System Objective** |
+|   |   |
 |---|---|
+| USR-GEN-010 | **System Objective** |
 |             | The SATNet network shall provide a system for interconnecting ground stations with satellite operators through the Internet. |
 | USR-GEN-020 | **Satellite Data** |
 |             | The SATNet network shall not access to the data either transmitted from the spacecraft or from the mission operation facilities. |
@@ -248,11 +249,11 @@ The following are the main cases considered for the design:
 
 * This section contains a definition of the access mechanisms that the network enables for users to access to its services.
 
-
 <!-- %%%%style::reqTable -->
 
-| USR-ACC-010 | **User Access** |
+|   |   |
 |---|---|
+| USR-ACC-010 | **User Access** |
 |             | The design of the SATNet network shall allow users to access the services provided through tools developed by themselves. |
 | USR-ACC-020 | **User Access - Medium** |
 |             | The SATNet network shall provide access to the services of the network through the Internet. |
@@ -292,8 +293,9 @@ The following are the main cases considered for the design:
 
 <!-- %%%%style::reqTable -->
 
-| USR-SRV-010 | **Network Communications Services** |
+|   |   |
 |---|---|
+| USR-SRV-010 | **Network Communications Services** |
 |             | The SATNet network shall provide the following services: 1. Non-Scheduled Communications Service **(Non-SCS service)** and 2. Pre-Scheduled Communications Service **(Pre-SCS service)** |
 | USR-SRV-010 | **Pre-SCS service - Definition** |
 |             | The Pre-SCS service shall permit the remote operation of spacecraft through a bi-directional message exchanges service in real time. |
@@ -326,8 +328,9 @@ The following are the main cases considered for the design:
 
 <!-- %%%%style::reqTable -->
 
-| USR-IMP-010 | **Satellite Protocol Agnostic** |
+|   |   |
 |---|---|
+| USR-IMP-010 | **Satellite Protocol Agnostic** |
 |             | The data transport carried out by the SATNet network shall be independent of the protocol utilized for the communications in between the mission operation facilities and spacecraft. |
 | USR-IMP-020 | **Network Scalability** |
 |             | The design of the SATNet network shall permit the scalability of the service provision. |
@@ -349,6 +352,7 @@ The following are the main cases considered for the design:
 
 <!-- %%%%style::reqTable -->
 
-| USR-USC-010 | **Use Case Implementation** |
+|   |   |
 |---|---|
+| USR-USC-010 | **Use Case Implementation** |
 |             | G-Clients, M-Clients and the central N-System shall implement the use cases as defined per section "Use Cases" of this document. |
