@@ -22,10 +22,9 @@ For further details on the network architecture, scheduling mechanism, and secur
 
 * Document templates: [[Template for Document's Data Page|templateDocumentDataPage]], [[Template for Document's Working Draft|templateWorkingDraftDocument]]
 * Coordination Plan (DOCUMENT)
-* * The main objective for this document is to establish a management structure for an adequate system development.
-* * Document development page: [[satnet-0-CoordinationPlan|satnet0CoordinationPlan]]
-* * Document releases (PDF):
-
+    * The main objective for this document is to establish a management structure for an adequate system development.
+    * Document development page: [[satnet-0-CoordinationPlan|satnet0CoordinationPlan]]
+    * Document releases (PDF):
 * Meeting's Minutes
 
 ## Design & Architecture 
