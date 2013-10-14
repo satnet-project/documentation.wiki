@@ -22,11 +22,11 @@ For further details on the design and implementation of the system, see sections
 ## Coordination & Organization
 
 * Document templates:
-    * [[Template for Document's Data Page|templateDocumentDataPage]]
-    * [[Template for Document's Working Draft|templateWorkingDraftDocument]]
+    * [[Template for a Document Page|Template-Document-Page]]
+    * [[Template for a Working Draft|Template-WORKING-DRAFT]]
 * Coordination Plan (DOCUMENT)
     * The main objective for this document is to establish a management structure for an adequate system development.
-    * Document development page: [[satnet-0-CoordinationPlan|satnet0CoordinationPlan]]
+    * Document development page: [[satnet-0-CoordinationPlan|Coordination-Plan-Document-Page]]
     * Document releases (PDF):
 * Meeting's Minutes
 
@@ -35,7 +35,7 @@ For further details on the design and implementation of the system, see sections
 * Per-release Applicable Specification Documents
 * User Specification (DOCUMENT)
     * This document includes all the use cases, user requirements and high level definition of the network.
-    * Document development page: [[satnet-1-UserSpecification|satnet1UserSpecification]]
+    * Document development page: [[satnet-1-UserSpecification|User-Specification-Document-Page]]
     * Document releases (PDF):
 * Architecture Specification (DOCUMENT)
     * This document defines the main architecture for the network and for the software that has to be developed. 
