@@ -1,14 +1,14 @@
-= Document Control Data =
+# Document Control Data
 
-| **Title**          | User Specification           |
 |--------------------|------------------------------|
+| **Title**          | User Specification           |
 | **Reference**      | satnet-001-UserSpecification |
 | **Contact Person** | Ricardo Tubio-Pardavila      |
 | **Contact em@il**  | rtubiopa@calpoly.edu         |
 
 [[BR]]
 
-= Document Issues =
+#  Document Issues
 
 * Current WORKING DRAFT: [wiki:"satnet-001-UserSpecification-__WORKINGDRAFT__"]
 * Document issues:
