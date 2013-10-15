@@ -360,6 +360,9 @@ The following are the main cases considered for the design:
 |             | The implementation of the G-Client shall meet the requirements to access the services of the SATNet network, as per document TBD. |
 | USR-IMP-060 | **N-System Implementation** |
 |             | The implementation of the N-System shall meet the requirements for implementing the access interfaces of the services, as per documents TBD and TBD. |
+| USR-IMP-070 | **Embedded G-Client(s)** |
+|             | The G-Client-IF implemented by the N-System shall permit a lightweight access to the services provided. |
+|             | __This will permit embedded systems to access to the network services.__ |
 
 <!-- \newpage -->
 
