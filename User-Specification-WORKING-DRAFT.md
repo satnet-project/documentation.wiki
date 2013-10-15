@@ -133,7 +133,7 @@ Any entity who would like to share their ground station facilities with the rest
 
 The operation of the network requires that both the communications capabilities of the ground station facilities and the requirements of the spacecraft be defined in the N-System. This way, the cloud system can match the ground stations that meet the requirements not only of availability for tracking the spacecraft, but also of demodulation and decoding required for data messages transmission and/or reception.
 
-### Operators System Access
+### Operators Network Access
 
 The different operators involved in the usage of this network are the following (see figure on the following page):
 
@@ -183,6 +183,16 @@ For the utilization of the Non-SCS service, ground stations will only have to pr
 #### Direct Communications Service
 
 The Direct-CS service permits a direct data transmission and ground stations usage after request from a M-Client. Once the N-System gets the request from the M-Client, it sends a petition for this communication to all the ground stations that match the capabilities required by the M-Client and that are still available for operation. These ground stations must connect directly to the M-Client, for starting the negotiation of their direct usage in a subsequent spacecraft operation.
+
+<!-- \newpage -->
+
+### Intermediate Firewall and NAT Address Translation
+
+The cloud computing approach utilized for this network permits avoiding most of problems that were present in previous networks like GENSO, when it comes to establish the connection in between network nodes. By using the cloud N-System, all network clients (either G- or M- Clients) have to connect by themselves to this system, which must mandatory have a public IP address. This way, regardless of intermediate network nodes and of the kind of IP address that each of the network clients have, the connection with the cloud is always possible.
+
+For direct connections among the nodes of the network, the main scenario considered is the one in which the G-Client has either a public IP address or a redirect IP address and port by its ISP provider. This direct communication must be started by M-Clients, at the time slots agreed during the SOR request process negotiation facilitated by the N-System. 
+
+In case G-Clients do not have a either a public IP address or the redirected IP address and port by its ISP, the N-System must facilitate the connection of all available and compatible G-Client(s) to the M-Client directly. Afterwards, they must carry out their own process for negotiating the usage of the ground station time slots. G-Clients must connect to the M-Client at the time slots agreed during the negotiation process.
 
 <!-- \newpage -->
 
