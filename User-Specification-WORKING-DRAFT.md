@@ -129,11 +129,30 @@ This network is data transport agnostic and it works as a simple message exchang
 
 Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
 
-### Network Users Registration
+### Operators Registration
 
 Any entity who would like to share their ground station facilities with the rest of the SATNet community, must register it first in the SATNet network. Once they have registered their facilities for sharing, they will access to the N-System using a G-Client and they will start sharing their facilities with the rest of the community. On the other hand, CubeSat operators who would like to use one a remote ground station for operating their spacecraft, must also register in the network before they can access to the N-System. After a successful registration process, they will access to the available ground stations of the network by using a M-Client.
 
 The operation of the network requires that both the communications capabilities of the ground station facilities and the requirements of the spacecraft be defined in the N-System. This way, the cloud system can match the ground stations that meet the requirements not only of availability for tracking the spacecraft, but also of demodulation and decoding required for data messages transmission and/or reception.
+
+### Operators System Access
+
+The different operators involved in the usage of this network are the following (see figure on the following page):
+
+* **Ground Station Operator**: this operator is responsible for the operation and maintenance of the G-Client. In addition to this, ground station operators are also responsible for registering their in the SATNet network, defining its ASR rules set and for keeping the registration information up to date.
+* **Satellite Operator**: this operator operates a spacecraft using the M-Client and is also responsible for the registration of this client and of the spacecraft configuration in the network. 
+* **Network Communications System Operator**: this operator is responsible for the maintenance of the N-System and is the contact person for any problem in the usage of this system.
+
+For permitting this interaction of the operators with the network, the following user interfaces are defined:
+
+* **Satellite Operator Service User Interface (S-Operator-UI)**, that permits satellite operators to access to the services of the N-System.
+* **Ground Station Operator Service User Interface (G-Operator-UI)**, that permits ground station operators to access to the services of the N-System.
+
+Since the ground communications operator is a maintainer of the N-System, the definition of the access to the system that this actor has is a design issue for the specific implementation of that system.
+
+![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/ActorsInteraction/polysat.gs.satnet-ActorsInteraction-1.0.png)
+
+<!-- \newpage -->
 
 ### Communication Services
 
@@ -153,7 +172,9 @@ The utilization of the Pre-SCS service requires that the planning for the operat
 
 Once the available operation slots list is received by mission operators, they must select which of those slots they will need. The selection of the required operation slots must be sent back to the N-System for it to confirm whether this facilities are still available or not (other operators might have reserved them in the time elapse since the reception of the first list). The N-System will confirm the reservation of the ground stations required and coordinate those reservations with each of the ground stations. This process is known as the **Spacecraft Operation Request** or **SOR request** for short.
 
-Each ground station operator can define the **Availability and Scheduling Rules** or **ASR rules** for short, in the N-System. These rules define, in terms of time slots, the temporal availability of the ground station for remote operations. In addition to this, ground station operators may define additional rules that restrict the usage of their ground station facilities in terms different than the availability time.
+Each ground station operator can define the **Availability and Scheduling Rules** or **ASR rules** for short, in the N-System. These rules define, in terms of time slots, the temporal availability of the ground station for remote operations. In addition to this, ground station operators may define additional rules that restrict the usage of their ground station facilities in terms different than the availability time. 
+
+The definition, removal and/or update of both SOR requests and ASR rules can also be performed automatically (by invoking the adequate remote procedure either in the G-Client-IF or in the M-Client-IF). This feature enables automatic operations scheduling research activities on this network.
 
 In case an unexpected event such as a problem with the ground station occurs, ground station operators can redefine its availability for marking the ground station as unavailable until the problem gets solved. The N-System will be responsible for the notification of this problem to those spacecraft operators that had already received a confirmation for the operation with those ground stations.
 
@@ -164,25 +185,6 @@ For the utilization of the Non-SCS service, ground stations will only have to pr
 #### Direct Communications Service
 
 The Direct-CS service permits a direct data transmission and ground stations usage after request from a M-Client. Once the N-System gets the request from the M-Client, it sends a petition for this communication to all the ground stations that match the capabilities required by the M-Client and that are still available for operation. These ground stations must connect directly to the M-Client, for starting the negotiation of their direct usage in a subsequent spacecraft operation.
-
-<!-- \newpage -->
-
-## Network Operators
-
-The different operators involved in the usage of this network are the following (see figure on the following page):
-
-* **Ground Station Operator**: this operator is responsible for the operation and maintenance of the G-Client. In addition to this, ground station operators are also responsible for registering their in the SATNet network, defining its ASR rules set and for keeping the registration information up to date.
-* **Satellite Operator**: this operator operates a spacecraft using the M-Client and is also responsible for the registration of this client and of the spacecraft configuration in the network. 
-* **Network Communications System Operator**: this operator is responsible for the maintenance of the N-System and is the contact person for any problem in the usage of this system.
-
-For providing these services, the following user interfaces are defined:
-
-* **Satellite Operator Service User Interface (S-Operator-UI)**, that permits satellite operators to access to the services of the N-System.
-* **Ground Station Operator Service User Interface (G-Operator-UI)**, that permits ground station operators to access to the services of the N-System.
-
-Since the ground communications operator is a maintainer of the N-System, the definition of the access to the system that this actor has is a design issue for the specific implementation of that system.
-
-![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/ActorsInteraction/polysat.gs.satnet-ActorsInteraction-1.0.png)
 
 <!-- \newpage -->
 
