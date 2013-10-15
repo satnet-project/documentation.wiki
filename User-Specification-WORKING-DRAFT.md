@@ -7,6 +7,7 @@
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
 | 2013.10.08 | DRAFT1 | Ricardo Tubio | Initial DRAFT version. |
+| 2013.10.15 | DRAFT1 | Several authors. | Internal Polysat review. |
 
 <!-- \newpage -->
 
@@ -112,16 +113,17 @@ The elements of the network concept are defined in the list below. This network 
 * A set of software clients for providing direct access to the services of the ground station facilities. From now on, **Ground Station Clients** or **G-Clients** for short.
 * A cloud system for the coordination of the communications in between these two types of clients. From now on, **Network Communications System** or **N-System**. It is important to note that the N-System is not a single server but a cloud-computing-based system. This way and depending on further implementation decisions, this cloud system may evolve into a network of interconnected servers that will provide the service required.
 
-For providing these services, the N-System implements the following interfaces:
+The N-System implements the following interfaces for permitting an automatic communication in between the software entities, without the need of human interaction or control:
 
 * **G-Client Interface (G-Client-IF)**, that permits the ground station clients to connect to the network services.
 * **M-Client Interface (M-Client-IF)**, that permits the mission operations clients to connect to the network services.
+* **Direct Client Interface (Direct-IF)**, that permits the mission operations clients to connect directly to the ground station clients.
 
 The following diagram provides a graphical definition of the elements of the network and how they are interconnected with the given interfaces.
 
 ![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png)
 
-Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
+Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients, regardless of whether they use the N-System or they establish a direct connection. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
 
 This network is data transport agnostic and it works as a simple message exchange service. The N-System never access to the data messages exchanged between those clients: it only distributes messages from one data source to a data sink, through the correspondent access interface.
 
@@ -135,10 +137,11 @@ The operation of the network requires that both the communications capabilities 
 
 ### Communication Services
 
-The SATNet network provides two communications services for exchanging data among G- and M- clients (a detailed definition is provided in the following subsections):
+The SATNet network provides the following communications services for exchanging data among G- and M- clients (a detailed definition is provided in the following subsections):
 
 * A **Pre-Scheduled Communications Service (Pre-SCS)** that enables remote spacecraft operations with bi-directional real time communications. This service is defined for permitting the usage of remote ground stations during the __nominal operations phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
-* A **Non-Scheduled Communications Service (Non-SCS)** that enables G-clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
+* A **Non-Scheduled Communications Service (Non-SCS)** that enables G-Clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
+* **Direct-Client Communications Service (Direct-CS)** that enables an M-Client to receive an incoming connection from a G-Client whenever the former requests this service in the N-System. This service is provided for permitting additional communications services that have especial requirements, as estated in previous section __User Needs Identification__.
 
 #### Pre-Scheduled Communications Service
 
@@ -157,6 +160,10 @@ In case an unexpected event such as a problem with the ground station occurs, gr
 #### Non-Scheduled Communications Service
 
 For the utilization of the Non-SCS service, ground stations will only have to provide both the data gathered and the **reception context metadata** for the cloud N-system to temporary store it. In case the metadata received is enough as for identifying the satellite that originated the transmission, the N-system will associate the data to that satellite. Once the operator of that satellite connects to the system, a notification will be sent and data will be available for retrieval through the M-client.
+
+#### Direct Communications Service
+
+The Direct-CS service permits a direct data transmission and ground stations usage after request from a M-Client. Once the N-System gets the request from the M-Client, it sends a petition for this communication to all the ground stations that match the capabilities required by the M-Client and that are still available for operation. These ground stations must connect directly to the M-Client, for starting the negotiation of their direct usage in a subsequent spacecraft operation.
 
 <!-- \newpage -->
 
