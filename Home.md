@@ -8,6 +8,6 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 | | | [[Design|Design]] | |
 | | | [[Implementation|Implementation]] | |
 
-<img src="https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NetworkConcept-1.1.png" alt="Network Concept" width="75%" align="middle"/>
+<img src="https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png" alt="Network Concept" width="75%" align="middle"/>
 
 </center>
