@@ -119,7 +119,7 @@ For providing these services, the N-System implements the following interfaces:
 
 The following diagram provides a graphical definition of the elements of the network and how they are interconnected with the given interfaces.
 
-![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NetworkConcept-1.0.png)
+![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png)
 
 Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
 
@@ -175,7 +175,7 @@ For providing these services, the following user interfaces are defined:
 
 Since the ground communications operator is a maintainer of the N-System, the definition of the access to the system that this actor has is a design issue for the specific implementation of that system.
 
-![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-ActorsInteraction-1.0.png)
+![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/ActorsInteraction/polysat.gs.satnet-ActorsInteraction-1.0.png)
 
 <!-- \newpage -->
 
@@ -185,25 +185,25 @@ The following are the main cases considered for the design:
 
 * **Use Case #1: Satellite Operator Use Case.** This use case defines how satellite operators use the system for their spacecraft to be registered and configured in the network. Satellite operators carry out the following operations: registration and unregistration of their M-Client, configuration of the communications and orbit parameters for tracking their spacecraft and management of SOR requests.
 
-![Satellite Operator Use Case](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-SOpBasic-1.0.png)
+![Satellite Operator Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-SOpBasic-1.0.png)
 
 <!-- \newpage -->
 
 * **Use Case #2: Ground Station Operator Use Case.** This use case defines how ground station operators must use the system for sharing their ground station through this network. The operations that these operators carry out are pretty similar to the ones of the satellite operators: G-Client registration and unregistration, configuration of the parameters that define the capabilities of their ground station and the definition of their ASR rules set.
 
-![Ground Station Operator Use Case](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-GSOpBasic-1.0.png)
+![Ground Station Operator Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-GSOpBasic-1.0.png)
 
 <!-- \newpage -->
 
 * **Use Case #3: Pre-Scheduled Satellite Operation Use Case.** This use case defines how network clients must use the N-System for sending and receiving data to and from spacecraft, after they have reach an agreement about the operations plan to be executed. In this case, both clients have to be authenticated and check for the availability of the other one as a first step. After that, they start exchanging data messages either through the upstream or through the downstream. Once the remote operation of the spacecraft has finished, they close their communications sessions. In case any error occurs during the data messages exchange, there are mechanisms for reporting those incidents to the N-System. This cloud system will provide coordination to solve this issue on both communication ends.
 
-![Pre-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-SatelliteOperation-1.0.png)
+![Pre-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-SatelliteOperation-1.0.png)
 
 <!-- \newpage -->
 
 * **Use Case #4: Non-scheduled Satellite Operations Use Case.** In this case, a remote ground station client receives data from a spacecraft without having previously undergone a process of operation plan agreement after a SOR request. Ground station clients may report this data to the N-System together with metadata that defines the context of the data reception.
 
-![Non-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NonScheduledOperation-1.0.png)
+![Non-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-NonScheduledOperation-1.0.png)
 
 <!-- \newpage -->
 
