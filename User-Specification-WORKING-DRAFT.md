@@ -77,7 +77,7 @@
 * This document is divided in the following sections:
     1. A first section in which a network concept is provided, together with the actors and use cases involved in its operation.
     2. A second section that contains the user requirements baseline. This is a definition, in terms of user requirements, of the network concept provided in the previous section.
-* The contents of this document are applicable along all the design and implementation cycle of the project.
+* The contents of this document are applicable along all the design and implementation cycle of the project. However, the final implementation of each of the features here proposed is subjected to the specific goals for each of the planned releases of the software.
 
 # Network Concept
 
@@ -91,6 +91,12 @@ A typical CubeSat mission passes through the following two phases:
 2. A second phase of __nominal operations__ starts once the distance in between CubeSats is enough as for operators to command their spacecraft without creating such operational interferences. During this phase, operators utilize orbit predictions based on the two-line elements orbit definitions for tracking their spacecraft. 
 
 In this scenario, sharing CubeSat ground stations in between mission operators will permit increasing the available exploitation time of spacecraft. For the first __identification phase__, the usage of multiple ground stations may suppose a shorter time of identification for a given spacecraft. In the second case, using more than one ground station will increase the amount of data received and will decrease the percentage of time that the satellite remains operating autonomously in orbit.
+
+Users privacy must be preserved for those spacecraft operators who do not find appropriate that a network entity may track the connections that they make with the ground stations. In this case, no central entity must have a direct knowledge on which connections are established in between entities for remote spacecraft operations.
+
+Direct connections may also be required by those users who would like to exchange data directly with ground stations. Possible applications may encompass high bandwidth communications (for example, raw baseband audio transmission), operations facilities to ground station facilities additional security requirements, long-term data connections with ground stations... etc. For this communication scenarios, the network to be designed must provide services for the coordination of the nodes involved in this process.
+
+In addition to all this user needs, experimental autonomous ground station usage scheduling and spacecraft operations must be supported by the network. This will permit certain universities to carry out scientific research on this system.
 
 <!-- \newpage -->
 
