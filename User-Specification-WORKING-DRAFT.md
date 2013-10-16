@@ -2,7 +2,7 @@
 
 ## Change History Log
 
-<!-- %%%%style::logTable -->
+<!-- %%%%style:logTable -->
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
@@ -13,7 +13,7 @@
 
 ## List of Acronyms
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 | | |
 |:-:|---|
@@ -53,7 +53,7 @@
 
 ## Applicable Documents
 
-<!-- %%%%style::docTable -->
+<!-- %%%%style:docTable -->
 
 | **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
@@ -61,7 +61,7 @@
 
 ## Reference Documents
 
-<!-- %%%%style::docTable -->
+<!-- %%%%style:docTable -->
 
 | **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
@@ -230,7 +230,7 @@ The following are the main cases considered for the design:
 
 * This section contains a set of high-level requirements that define the general aspects of the system.
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
@@ -272,7 +272,7 @@ The following are the main cases considered for the design:
 
 * This section contains a definition of the access mechanisms that the network enables for users to access to its services.
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
@@ -314,7 +314,7 @@ The following are the main cases considered for the design:
 
 * This section contains a definition of the requirements that define how the network provides its services, in terms of availability, general functionality and performance.
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
@@ -349,7 +349,7 @@ The following are the main cases considered for the design:
 
 * This section contains all the requirements that restrict the implementation process of the SATNet network.
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
@@ -376,7 +376,7 @@ The following are the main cases considered for the design:
 
 ## Use Case Requirements
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
