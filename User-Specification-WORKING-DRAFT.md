@@ -107,6 +107,8 @@ In addition to all this user needs, experimental autonomous ground station usage
 
 # Network Concept
 
+## Network Topology
+
 For the user needs identified in the section above, the **SATNet** network is intended to provide a flexible cloud-computing based server solution. This solution will utilize a main cloud facility for enabling CubeSat ground stations sharing through the Internet. Unlike other projects like GENSO (see RD-04) in which only the authentication of ground stations and satellite operators was centralized, the solution here proposed will also transmit data from the ground stations to the mission operators using the new cloud based computing facilities. This way, it will solve problems that existed in previous projects like the establishment of the connection between ground station and mission operation facilities due to intermediate firewalls and/or NAT address translation.
 
 In addition to this, the data transmitted in between mission operation facilities and ground stations will be based on the usage of a raw data bitstream. Therefore, no audio transmissions of the baseband signal are going to be performed. This new approach permits the usage of a cloud system for handling data messages too, since now bandwidth communications requirements for all the elements of the network can be achieved.
@@ -132,6 +134,8 @@ Authentication, security and communications privacy is implemented by using a se
 This network is data transport agnostic and it works as a simple message exchange service. The N-System never access to the data messages exchanged between those clients: it only distributes messages from one data source to a data sink, through the correspondent access interface.
 
 Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
+
+<!-- %%%%tex: \newpage -->
 
 ## Operators Registration
 
