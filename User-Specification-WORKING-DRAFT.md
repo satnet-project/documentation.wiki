@@ -9,7 +9,7 @@
 | 2013.10.08 | DRAFT1 | Ricardo Tubio | Initial DRAFT version. |
 | 2013.10.15 | DRAFT2 | Several authors. | Internal Polysat review. |
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## List of Acronyms
 
@@ -97,7 +97,7 @@ Direct connections may also be required by those users who would like to exchang
 
 In addition to all this user needs, experimental autonomous ground station usage scheduling and spacecraft operations must be supported by the network. This will permit certain universities to carry out scientific research on this system.
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 # Network Concept
 
@@ -150,7 +150,7 @@ Since the ground communications operator is a maintainer of the N-System, the de
 
 ![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/ActorsInteraction/polysat.gs.satnet-ActorsInteraction-1.1.png)
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ### Communication Services
 
@@ -184,7 +184,7 @@ For the utilization of the Non-SCS service, ground stations will only have to pr
 
 The Direct-CS service permits a direct data transmission and ground stations usage after request from a M-Client. Once the N-System gets the request from the M-Client, it sends a petition for this communication to all the ground stations that match the capabilities required by the M-Client and that are still available for operation. These ground stations must connect directly to the M-Client, for starting the negotiation of their direct usage in a subsequent spacecraft operation.
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ### Intermediate Firewall and NAT Address Translation
 
@@ -194,7 +194,7 @@ For direct connections among the nodes of the network, the main scenario conside
 
 In case G-Clients do not have a either a public IP address or the redirected IP address and port by its ISP, the N-System must facilitate the connection of all available and compatible G-Client(s) to the M-Client directly. Afterwards, they must carry out their own process for negotiating the usage of the ground station time slots. G-Clients must connect to the M-Client at the time slots agreed during the negotiation process.
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## Use Cases
 
@@ -204,25 +204,25 @@ The following are the main cases considered for the design:
 
 ![Satellite Operator Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-SOpBasic-1.0.png)
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 * **Use Case #2: Ground Station Operator Use Case.** This use case defines how ground station operators must use the system for sharing their ground station through this network. The operations that these operators carry out are pretty similar to the ones of the satellite operators: G-Client registration and unregistration, configuration of the parameters that define the capabilities of their ground station and the definition of their ASR rules set.
 
 ![Ground Station Operator Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-GSOpBasic-1.0.png)
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 * **Use Case #3: Pre-Scheduled Satellite Operation Use Case.** This use case defines how network clients must use the N-System for sending and receiving data to and from spacecraft, after they have reach an agreement about the operations plan to be executed. In this case, both clients have to be authenticated and check for the availability of the other one as a first step. After that, they start exchanging data messages either through the upstream or through the downstream. Once the remote operation of the spacecraft has finished, they close their communications sessions. In case any error occurs during the data messages exchange, there are mechanisms for reporting those incidents to the N-System. This cloud system will provide coordination to solve this issue on both communication ends.
 
 ![Pre-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-SatelliteOperation-1.0.png)
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 * **Use Case #4: Non-scheduled Satellite Operations Use Case.** In this case, a remote ground station client receives data from a spacecraft without having previously undergone a process of operation plan agreement after a SOR request. Ground station clients may report this data to the N-System together with metadata that defines the context of the data reception.
 
 ![Non-SCS Use Case](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/polysat.gs.satnet-NonScheduledOperation-1.0.png)
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 # User Requirements Baseline
 
@@ -266,7 +266,7 @@ The following are the main cases considered for the design:
 | USR-GEN-140 | **Network Validation** |
 | | The implementation of each of the releases of the SATNet network shall be validated in accordance with an Integration and Validation Plan. |
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## System Access and Security Requirements
 
@@ -308,7 +308,7 @@ The following are the main cases considered for the design:
 | USR-ACC-150 | **Data Authenticity - Communications** |
 |             | The SATNet network shall guarantee the authenticity of the data exchanged through the communications carried out along the network. |
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## Service Provision Requirements
 
@@ -343,7 +343,7 @@ The following are the main cases considered for the design:
 | USR-SRV-010 | **Backwards Compatibility** |
 |             | The implementation of new definitions or updates of the network services shall preserve the compatibility with previous versions. |
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## Implementation Requirements
 
@@ -372,7 +372,7 @@ The following are the main cases considered for the design:
 |             | The G-Client-IF implemented by the N-System shall permit a lightweight access to the services provided. |
 |             | __This will permit embedded systems to access to the network services.__ |
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## Use Case Requirements
 
