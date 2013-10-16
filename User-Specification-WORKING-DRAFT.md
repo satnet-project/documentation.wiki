@@ -48,8 +48,10 @@
 | **TBW**           | To Be Written |
 | **UHF**           | Ultra High Frequency |
 
-<!-- \subsection{Table of Contents} -->
-<!-- \tableofcontents -->
+<!-- %%%%tex:\newpage -->
+<!-- %%%%tex:\subsection{Table of Contents} -->
+<!-- %%%%tex:\tableofcontents -->
+<!-- %%%%tex:\newpage -->
 
 ## Applicable Documents
 
@@ -71,6 +73,7 @@
 | RD-03 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
 | RD-04 | www.genso.org | GENSO | N/A |
 
+<!-- %%%%tex:\newpage -->
 ## Object & Scope
 
 * The object for this document is to establish a high-level specification of the interaction between users and the SATNet network. It also contains the definitions of the different actors that will utilize the network. 
