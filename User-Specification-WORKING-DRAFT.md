@@ -74,6 +74,7 @@
 | RD-04 | www.genso.org | GENSO | N/A |
 
 <!-- %%%%tex:\newpage -->
+
 ## Object & Scope
 
 * The object for this document is to establish a high-level specification of the interaction between users and the SATNet network. It also contains the definitions of the different actors that will utilize the network. 
@@ -82,6 +83,8 @@
     1. A first section in which a network concept is provided, together with the actors and use cases involved in its operation.
     2. A second section that contains the user requirements baseline. This is a definition, in terms of user requirements, of the network concept provided in the previous section.
 * The contents of this document are applicable along all the design and implementation cycle of the project. However, the final implementation of each of the features here proposed is subjected to the specific goals for each of the planned releases of the software.
+
+<!-- %%%%tex:\newpage -->
 
 # Identification of User Needs
 
@@ -130,13 +133,13 @@ This network is data transport agnostic and it works as a simple message exchang
 
 Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
 
-### Operators Registration
+## Operators Registration
 
 Any entity who would like to share their ground station facilities with the rest of the SATNet community, must register it first in the SATNet network. Once they have registered their facilities for sharing, they will access to the N-System using a G-Client and they will start sharing their facilities with the rest of the community. On the other hand, CubeSat operators who would like to use one a remote ground station for operating their spacecraft, must also register in the network before they can access to the N-System. After a successful registration process, they will access to the available ground stations of the network by using a M-Client.
 
 The operation of the network requires that both the communications capabilities of the ground station facilities and the requirements of the spacecraft be defined in the N-System. This way, the cloud system can match the ground stations that meet the requirements not only of availability for tracking the spacecraft, but also of demodulation and decoding required for data messages transmission and/or reception.
 
-### Operators Network Access
+## Operators Network Access
 
 The different operators involved in the usage of this network are the following (see figure on the following page):
 
@@ -155,7 +158,7 @@ Since the ground communications operator is a maintainer of the N-System, the de
 
 <!-- %%%%tex:\newpage -->
 
-### Communication Services
+## Communication Services
 
 The SATNet network provides the following communications services for exchanging data among G- and M- clients (a detailed definition is provided in the following subsections):
 
@@ -163,7 +166,7 @@ The SATNet network provides the following communications services for exchanging
 * A **Non-Scheduled Communications Service (Non-SCS)** that enables G-Clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
 * **Direct-Client Communications Service (Direct-CS)** that enables an M-Client to receive an incoming connection from a G-Client whenever the former requests this service in the N-System. This service is provided for permitting additional communications services that have especial requirements, as estated in previous section __User Needs Identification__.
 
-#### Pre-Scheduled Communications Service
+### Pre-Scheduled Communications Service
 
 The utilization of the Pre-SCS service requires that the planning for the operation of a spacecraft be based on the usage of the N-System. Spacecraft operators must beforehand, retrieve from the N-System the list of which ground stations will be available for the operation of their spacecraft and for how long (this is known as the **operation slots list**). This list will be computed by the N-System taking into account:
 
@@ -179,17 +182,17 @@ The definition, removal and/or update of both SOR requests and ASR rules can als
 
 In case an unexpected event such as a problem with the ground station occurs, ground station operators can redefine its availability for marking the ground station as unavailable until the problem gets solved. The N-System will be responsible for the notification of this problem to those spacecraft operators that had already received a confirmation for the operation with those ground stations.
 
-#### Non-Scheduled Communications Service
+### Non-Scheduled Communications Service
 
 For the utilization of the Non-SCS service, ground stations will only have to provide both the data gathered and the **reception context metadata** for the cloud N-system to temporary store it. In case the metadata received is enough as for identifying the satellite that originated the transmission, the N-system will associate the data to that satellite. Once the operator of that satellite connects to the system, a notification will be sent and data will be available for retrieval through the M-client.
 
-#### Direct Communications Service
+### Direct Communications Service
 
 The Direct-CS service permits a direct data transmission and ground stations usage after request from a M-Client. Once the N-System gets the request from the M-Client, it sends a petition for this communication to all the ground stations that match the capabilities required by the M-Client and that are still available for operation. These ground stations must connect directly to the M-Client, for starting the negotiation of their direct usage in a subsequent spacecraft operation.
 
 <!-- %%%%tex:\newpage -->
 
-### Intermediate Firewall and NAT Address Translation
+## Intermediate Firewall and NAT Address Translation
 
 The cloud computing approach utilized for this network permits avoiding most of problems that were present in previous networks like GENSO, when it comes to establish the connection in between network nodes. By using the cloud N-System, all network clients (either G- or M- Clients) have to connect by themselves to this system, which must mandatory have a public IP address. This way, regardless of intermediate network nodes and of the kind of IP address that each of the network clients have, the connection with the cloud is always possible.
 
@@ -199,7 +202,7 @@ In case G-Clients do not have a either a public IP address or the redirected IP 
 
 <!-- %%%%tex:\newpage -->
 
-## Use Cases
+# Use Cases
 
 The following are the main cases considered for the design:
 
