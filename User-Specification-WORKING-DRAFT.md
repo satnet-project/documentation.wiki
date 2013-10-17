@@ -176,14 +176,12 @@ For those cases where no direct connection can be established in between both cl
 
 # Network Services
 
-## Services Definition
-
-For meeting the requirements identified from potential users, the SATNet network must provide the services divided in the following categories:
+For implementing the network concept defined in the previous section, the SATNet network must provide the following services (classified in accordance with three categories):
 
 * __Management Services Category__ 
     1. **Registration Service**: this service permits operators of the system to register their G- or M- Clients in the network. 
     2. **Configuration Service**: this service permits the configuration of the spacecraft communication and tracking needs, together with the capabilities and scheduling rules of the ground stations. This service enables the required automatic scheduling as define in section __User Needs Identification__.
-    3. **Information Service**: this service must be used for the clients of the network to obtain information about the registered spacecraft, the available ground stations and its capabilities... etc. Data privacy requirements may apply and, therefore, spacecraft operators must decide which data they will publish in the network as public and which as private.
+    3. **Information Service**: this service must be used for the clients of the network to obtain information about the registered spacecraft, the available ground stations and its capabilities... etc.
 * __Scheduling Services Category__
     1. **Assisted Scheduling Service**: for M-Clients to reserve the ground stations that they require for their operation, this service will provide the possibility of using the N-System as an assistant when it comes to arrange this operation. 
     2. **Private Scheduling Service**: in those cases where privacy concerns apply, the N-System must be utilized for easing the communications in between clients during the scheduling of the ground stations. However, the N-System must not get any direct knowledge of which ground stations will be utilized for commanding each spacecraft.
@@ -194,9 +192,17 @@ For meeting the requirements identified from potential users, the SATNet network
 
 <!-- %%%%tex:  \newpage -->
 
-### Services Detailed Definition
+## Management Services Category
 
-#### Configuration Service
+### Registration Service
+
+This service enables the registration process of the clients and operators in the network. The identity of both software clients and human operators must be verified at this point. Along this process, the exchange of keys and certificates for security issues must be carried out.
+
+No other service will be available if clients or operators have not registered first in the network by invoking this service.
+
+The N-System will implement this service and will provide access to it to human operators, through the user interfaces G-Operator-UI and M-Operator-UI.
+
+### Configuration Service
 
 Spacecraft operators must define the characteristics of the communications link that must be established in between remote ground stations and their satellite. This information will be later utilized for matching the ground stations that can operate this spacecraft from among the available ones.
 
@@ -204,7 +210,17 @@ Each ground station operator can define the **Availability and Scheduling Rules*
 
 This configuration service must be implemented by the N-System and both M-Clients and G-Clients must access it through their software interfaces: G-Client-IF and M-Client-IF. Ground station operators and Mission Operators must also access this service through their respective user interfaces: G-Operator-UI and M-Operator-UI.
 
-#### Assisted Scheduling Service
+### Information Service
+
+The objective of this service is to permit the automatic retrieval of public information concerning spacecraft and ground stations. This way, certain automatic operations and scheduling is permitted on the network, together with direct user access to this information.
+
+Data privacy requirements may apply and, therefore, spacecraft operators must decide which data they will publish in the network as public and which as private.
+
+This service must be implemented by the N-System. Access to this service will be provided through the M-Operator-UI, G-Operator-UI, M-Client-UI and G-Client-UI; both to human operators and to software entities.
+
+## Scheduling Services Category
+
+### Assisted Scheduling Service
 
 The planning for the operation of a spacecraft be based on the usage of the N-System is provided through this service. Spacecraft operators must beforehand, retrieve from the N-System the list of which ground stations will be available for the operation of their spacecraft and for how long (this is known as the **operation slots list**, or **OSL** for short). This list will be computed by the N-System taking into account:
 
@@ -218,7 +234,9 @@ During this process, G-Clients that can be connected through the Internet, can b
 
 In case an unexpected event such as a problem with the ground station occurs, ground station operators can redefine its availability for marking the ground station as unavailable until the problem gets solved. The N-System will be responsible for the notification of this problem to those spacecraft operators that had already received a confirmation for the operation with those ground stations.
 
-#### Private Scheduling Service
+This service must be implemented by the N-System. The access for the human operators must be provided through the user interfaces M-Operator-UI and G-Operator-UI, meanwhile the access for the software clients must be provided through the software interfaces M-Client-IF and G-Client-IF.
+
+### Private Scheduling Service
 
 For preserving privacy at the time of using a set of ground stations, M-Clients must access to the N-System only for the latter to assist them in:
 
@@ -227,7 +245,9 @@ For preserving privacy at the time of using a set of ground stations, M-Clients 
 
 In this case, and depending on the connection capabilities of the clients, the N-System may have to request the connection of a set of ground stations to the initiator M-Client or not.
 
-#### Assisted Communications Service
+## Communications Services Category
+
+### Assisted Communications Service
 
 This communication service enables the exchange of data in between network clients by utilizing the N-System as a message exchanger entity. This will enable a real-time bidirectional communication in between ground stations and mission operation facilities. In this case, G-Clients will push data received from spacecraft on the N-System, and will also pull data that M-Clients had previously pushed. M-Clients will proceed in the same manner.
 
@@ -235,7 +255,7 @@ The usage of this service requires of carrying out a previous scheduling phase b
 
 This service must be implemented by the N-System. G-Clients must access this service through their G-Client-IF and M-Clients through their M-Client-IF.
 
-#### Non-Scheduled Communications Service
+### Non-Scheduled Communications Service
 
 For the utilization of the Non-SCS service, ground stations will only have to provide both the data gathered and the **reception context metadata** for the cloud N-system to temporary store it. In case the metadata received is enough as for identifying the satellite that originated the transmission, the N-system will associate the data to that satellite. Once the operator of that satellite connects to the system, a notification will be sent and data will be available for retrieval through the M-client.
 
@@ -243,7 +263,7 @@ The usage of this communication service does not require a previous scheduling p
 
 This communications service must be implemented by the N-System. G-Clients must access to this service through the G-Client-IF and M-Clients through the M-Client-F.
 
-#### Direct Communications Service
+### Direct Communications Service
 
 The Direct-CS service permits a direct communications service in between G- and M- Clients. In this case, the exchange of data messages that shall be transmitted to the spacecraft or to the M-Client, are not exchanged through the usage of the N-System, but directly in between both communication ends.
 
