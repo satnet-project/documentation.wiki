@@ -107,7 +107,7 @@ In addition to all this user needs, experimental autonomous ground station usage
 
 # Network Concept
 
-## Network Topology
+## Topology
 
 For the user needs identified in the section above, the **SATNet** network is intended to provide a flexible cloud-computing based server solution. This solution will utilize a main cloud facility for enabling CubeSat ground stations sharing through the Internet. Unlike other projects like GENSO (see RD-04) in which only the authentication of ground stations and satellite operators was centralized, the solution here proposed will also transmit data from the ground stations to the mission operators using the new cloud based computing facilities. This way, it will solve problems that existed in previous projects like the establishment of the connection between ground station and mission operation facilities due to intermediate firewalls and/or NAT address translation.
 
@@ -137,13 +137,13 @@ Since this system is expected to provide only interconnection capabilities for t
 
 <!-- %%%%tex: \newpage -->
 
-## Operators Registration
+## Registration
 
 Any entity who would like to share their ground station facilities with the rest of the SATNet community, must register it first in the SATNet network. Once they have registered their facilities for sharing, they will access to the N-System using a G-Client and they will start sharing their facilities with the rest of the community. On the other hand, CubeSat operators who would like to use one a remote ground station for operating their spacecraft, must also register in the network before they can access to the N-System. After a successful registration process, they will access to the available ground stations of the network by using a M-Client.
 
 The operation of the network requires that both the communications capabilities of the ground station facilities and the requirements of the spacecraft be defined in the N-System. This way, the cloud system can match the ground stations that meet the requirements not only of availability for tracking the spacecraft, but also of demodulation and decoding required for data messages transmission and/or reception.
 
-## Operators Network Access
+## Operators Access
 
 The different operators involved in the usage of this network are the following (see figure on the following page):
 
