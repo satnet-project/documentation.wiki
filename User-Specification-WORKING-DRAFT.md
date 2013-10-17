@@ -7,7 +7,7 @@
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
 | 2013.10.08 | DRAFT1 | Ricardo Tubio | Initial DRAFT version. |
-| 2013.10.15 | DRAFT2 | Several authors. | Internal Polysat review. |
+| 2013.10.16 | DRAFT2 | Several authors. | Internal Polysat review. |
 
 <!-- %%%%tex:\newpage -->
 
