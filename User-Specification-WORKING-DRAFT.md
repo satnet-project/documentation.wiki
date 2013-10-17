@@ -176,16 +176,16 @@ For those cases where no direct connection can be established in between both cl
 For implementing the network concept defined in the previous section, the SATNet network must provide the following services (classified in accordance with three categories):
 
 * __Management Services Category__ 
-    1. **Registration Service**: this service permits operators of the system to register their G- or M- Clients in the network. 
-    2. **Configuration Service**: this service permits the configuration of the spacecraft communication and tracking needs, together with the capabilities and scheduling rules of the ground stations. This service enables the required automatic scheduling as define in section __User Needs Identification__.
-    3. **Information Service**: this service must be used for the clients of the network to obtain information about the registered spacecraft, the available ground stations and its capabilities... etc.
+    1. **Registration Service**. 
+    2. **Configuration Service**.
+    3. **Information Service**.
 * __Scheduling Services Category__
-    1. **Assisted Scheduling Service**: for M-Clients to reserve the ground stations that they require for their operation, this service will provide the possibility of using the N-System as an assistant when it comes to arrange this operation. 
-    2. **Private Scheduling Service**: in those cases where privacy concerns apply, the N-System must be utilized for easing the communications in between clients during the scheduling of the ground stations. However, the N-System must not get any direct knowledge of which ground stations will be utilized for commanding each spacecraft.
+    1. **Assisted Scheduling Service**. 
+    2. **Private Scheduling Service**.
 * __Data Exchange Services Category__
-    1. **Pre-Scheduled Communications Service**: this service enables remote spacecraft operations with bi-directional real time communications. This service is defined for permitting the usage of remote ground stations during the __nominal operations phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
-    2. **Non-Scheduled Communications Service**: enables G-Clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
-    3. **Direct-Client Communications Service**: that enables a M-Client to receive an incoming connection from a G-Client whenever the former requests this service in the N-System. This service is provided for permitting additional communications services that have especial requirements, as estated in previous section __User Needs Identification__.
+    1. **Pre-Scheduled Communications Service**.
+    2. **Non-Scheduled Communications Service**.
+    3. **Direct-Client Communications Service**.
 
 ## Management Services Category
 
