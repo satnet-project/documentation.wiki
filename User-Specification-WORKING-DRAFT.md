@@ -282,7 +282,7 @@ This communications service must be implemented by the N-System. G-Clients must 
 
 ## Management Services for Ground Stations
 
-![Management Services used by Ground Station Operator and Clients](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-GroundStationsUseCase-1.0.png)
+![Management Services used by Ground Station Operator and Clients](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-GroundStationUseCase-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
