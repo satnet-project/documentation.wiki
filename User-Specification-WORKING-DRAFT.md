@@ -274,13 +274,13 @@ This communications service must be implemented by the N-System. G-Clients must 
 
 # Use Cases
 
-## Management Services for Mission Operations
+## Management Services
+
+The two use case diagrams contained in this section define the way in which Ground Station and Mission Operations (both software clients and operators) must access to the management services. In addition, it also models the way in which they will coordinate certain system usages with the operator of the N-System.
 
 ![Management Services used by Mission Operator and Clients](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-MissionOperationsUseCase-1.0.png)
 
 <!-- %%%%tex:\newpage -->
-
-## Management Services for Ground Stations
 
 ![Management Services used by Ground Station Operator and Clients](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-GroundStationUseCase-1.0.png)
 
@@ -288,11 +288,15 @@ This communications service must be implemented by the N-System. G-Clients must 
 
 ## Typical Remote Spacecraft Operation
 
+This use case defines how to use this network for the typical remote spacecraft operation. It has been identified as the main communications scenario for this network.
+
 ![Typical Remote Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-AssistedOperation-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
 ## Private Remote Spacecraft Operation
+
+This use case models the usage of this network when it comes to schedule the remote utilization of ground stations, by invoking the assisted scheduling service. The difference with the typical remote spacecraft operation is that the service required for communications is the private communications service.
 
 ![Private Remote Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-AssistedPrivateCommunications-1.0.png)
 
@@ -300,11 +304,20 @@ This communications service must be implemented by the N-System. G-Clients must 
 
 ## Non-Scheduled Spacecraft Operation
 
+This is the typical use case to be utilized during the first phase of operation of CubeSats, when operators cannot distinguish which is their spacecraft and, therefore, do not need a bi-directional communications service.
+
 ![Non-Scheduled Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-NonScheduledOperation-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
 ## Private Scheduling and Remote Operations
+
+For this scenario, users require both to utilize the private scheduling and private communications service. Since the N-System will only provide information during the private scheduling service, two different cases have to be taken into account for the definition of who initiates the starts the connection establishment:
+
+1. In case a M-Client makes this request and it has not a public IP address, this client must try to connect by itself to the G-Clients. The N-System will only provide the list of available G-Clients that have a public IP address. Therefore, the M-Client will be responsible for the establishment of the connection both during the scheduling and the communications phase.
+2. In case a M-Client makes this request and it has a public IP address, G-Clients must establish the connection. For this, the N-System must send a request to all available G-Clients for them to contact the M-Client afterwards.
+
+These two possibilities are graphically defined in the figures below in this section.
 
 ![Private Scheduling and Remote Operations, G-Client with public IP address](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-PrivateCommunications-GIP-1.0.png)
 
