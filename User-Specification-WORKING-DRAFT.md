@@ -93,10 +93,10 @@ The design of this system is focused on addressing the needs of the CubeSat comm
 
 A typical CubeSat mission passes through the following two phases:
 
-1. A first __identification__ phase that takes place just after CubeSats are deployed into space. This phase may last a few weeks and, during that time, all CubeSats launched together are so close, that it is difficult for operators to command their spacecraft without interfering with others. When ground stations gather data from spacecraft that they do not expect to operate, that data is normally discarded or, in the best of cases, an email is sent with the notification of the data received, in case the owner of the spacecraft could be identified.
-2. A second phase of __nominal operations__ starts once the distance in between CubeSats is enough as for operators to command their spacecraft without creating such operational interferences. During this phase, operators utilize orbit predictions based on the two-line elements orbit definitions for tracking their spacecraft. 
+1. A first _identification_ phase that takes place just after CubeSats are deployed into space. This phase may last a few weeks and, during that time, all CubeSats launched together are so close, that it is difficult for operators to command their spacecraft without interfering with others. When ground stations gather data from spacecraft that they do not expect to operate, that data is normally discarded or, in the best of cases, an email is sent with the notification of the data received, in case the owner of the spacecraft could be identified.
+2. A second phase of _nominal operations_ starts once the distance in between CubeSats is enough as for operators to command their spacecraft without creating such operational interferences. During this phase, operators utilize orbit predictions based on the two-line elements orbit definitions for tracking their spacecraft. 
 
-In this scenario, sharing CubeSat ground stations in between mission operators will permit increasing the available exploitation time of spacecraft. For the first __identification phase__, the usage of multiple ground stations may suppose a shorter time of identification for a given spacecraft. In the second case, using more than one ground station will increase the amount of data received and will decrease the percentage of time that the satellite remains operating autonomously in orbit.
+In this scenario, sharing CubeSat ground stations in between mission operators will permit increasing the available exploitation time of spacecraft. For the first _identification phase_, the usage of multiple ground stations may suppose a shorter time of identification for a given spacecraft. In the second case, using more than one ground station will increase the amount of data received and will decrease the percentage of time that the satellite remains operating autonomously in orbit.
 
 Users privacy must be preserved for those spacecraft operators who do not find appropriate that a network entity may track the connections that they make with the ground stations. In this case, no central entity must have a direct knowledge on which connections are established in between entities for remote spacecraft operations.
 
@@ -175,14 +175,14 @@ For those cases where no direct connection can be established in between both cl
 
 For implementing the network concept defined in the previous section, the SATNet network must provide the following services (classified in accordance with three categories):
 
-* __Management Services Category__ 
+* _Management Services Category_ 
     1. **Registration Service**. 
     2. **Configuration Service**.
     3. **Information Service**.
-* __Scheduling Services Category__
+* _Scheduling Services Category_
     1. **Assisted Scheduling Service**. 
     2. **Private Scheduling Service**.
-* __Data Exchange Services Category__
+* _Data Exchange Services Category_
     1. **Pre-Scheduled Communications Service**.
     2. **Non-Scheduled Communications Service**.
     3. **Direct-Client Communications Service**.
@@ -246,7 +246,7 @@ In this case, and depending on the connection capabilities of the clients, the N
 
 This communication service enables the exchange of data in between network clients by utilizing the N-System as a message exchanger entity. This will enable a real-time bidirectional communication in between ground stations and mission operation facilities. In this case, G-Clients will push data received from spacecraft on the N-System, and will also pull data that M-Clients had previously pushed. M-Clients will proceed in the same manner.
 
-The usage of this service requires of carrying out a previous scheduling phase by using the __Assisted Scheduling Service__ of the N-System.
+The usage of this service requires of carrying out a previous scheduling phase by using the _Assisted Scheduling Service_ of the N-System.
 
 This service must be implemented by the N-System. G-Clients must access this service through their G-Client-IF and M-Clients through their M-Client-IF.
 
@@ -262,7 +262,7 @@ This communications service must be implemented by the N-System. G-Clients must 
 
 The Direct-CS service permits a direct communications service in between G- and M- Clients. In this case, the exchange of data messages that shall be transmitted to the spacecraft or to the M-Client, are not exchanged through the usage of the N-System, but directly in between both communication ends.
 
-The usage of this communications service requires that clients undergo a previous scheduling phase in which they must not only arrange the operation time slots, but also which of the clients must establish the connection. During this phase, clients can use either the __Assisted Scheduling Service__ or the __Private Scheduling Service__.
+The usage of this communications service requires that clients undergo a previous scheduling phase in which they must not only arrange the operation time slots, but also which of the clients must establish the connection. During this phase, clients can use either the _Assisted Scheduling Service_ or the _Private Scheduling Service_.
 
 The implementation of this communication service is responsibility of the G- and M- Clients and they must access to this service through the Direct-IF.
 
@@ -318,8 +318,8 @@ The following are the main cases considered for the design:
 |             | The SATNet network shall not have commercial uses. |
 | USR-GEN-060 | **Software Development License** |
 |             | The software developed for the SATNet network shall be licensed in accordance with the version 2.0 of the Apache Software License. |
-|             | __NOTE 1:__ The usage of this software license will guarantee: 1) the preservation of the rights of the original author of the code without concern for royalties, 2) the free distribution of the original software code for its subsequent modification, 3) the possibility of linking from code regardless of its development license, and 4) further license modifications in derivative works. |
-|             | __NOTE 2:__ For more details about the version 2.0 of the Apache Software License, see [http://www.apache.org/licenses/]. |
+|             | _NOTE 1:_ The usage of this software license will guarantee: 1) the preservation of the rights of the original author of the code without concern for royalties, 2) the free distribution of the original software code for its subsequent modification, 3) the possibility of linking from code regardless of its development license, and 4) further license modifications in derivative works. |
+|             | _NOTE 2:_ For more details about the version 2.0 of the Apache Software License, see [http://www.apache.org/licenses/]. |
 | USR-GEN-070 | **Design evolution** |
 |             | The design of the SATNet network shall evolve as new user needs and/or requirements are identified. |
 | USR-GEN-080 | **System Implementation** |
@@ -334,7 +334,7 @@ The following are the main cases considered for the design:
 |             | The exploitation time for the SATNet network shall be 2 years (**TBC**). |
 | USR-GEN-130 | **Releases Schedule** |
 |             | The releases for the network shall follow the schedule defined in section **Roadmap** of document AD-00. |
-|             | __NOTE:__ On this date, the SATNet system shall not be fully operational but shall, at least, permit a regular operation of a CubeSat with a remote compatible Ground Station. |
+|             | _NOTE:_ On this date, the SATNet system shall not be fully operational but shall, at least, permit a regular operation of a CubeSat with a remote compatible Ground Station. |
 | USR-GEN-140 | **Network Validation** |
 | | The implementation of each of the releases of the SATNet network shall be validated in accordance with an Integration and Validation Plan. |
 
@@ -358,7 +358,7 @@ The following are the main cases considered for the design:
 |             | The public definition of the API shall be updated as changes in the access services are required for accessing the network. |
 | USR-ACC-050 | **User Access - API changes** |
 |             | Future changes in the API of the network services shall be announced in advance together with the correspondent API update. |
-|             | __NOTE:__ This guarantees that users will have time enough for adapting their access tools before the network itself implements those changes. |
+|             | _NOTE:_ This guarantees that users will have time enough for adapting their access tools before the network itself implements those changes. |
 | USR-ACC-060 | **User Authorization** |
 |             | The SATNet network shall provide access only to users who have previously registered and whose registration had been approved. |
 | USR-ACC-070 | **User Identification** |
@@ -396,7 +396,7 @@ The following are the main cases considered for the design:
 |             | The Pre-SCS service shall permit the remote operation of spacecraft through a bi-directional message exchanges service in real time. |
 | USR-SRV-010 | **Pre-SCS service - SOR request** |
 |             | M-Clients shall place a SOR request and undergo the process for arranging a spacecraft operation before they can utilize the Pre-SCS service. |
-|             | __NOTE:__ Therefore, spacecraft operators shall take into account when it comes to plan an operation that this process may not be automatic and may take some time. |
+|             | _NOTE:_ Therefore, spacecraft operators shall take into account when it comes to plan an operation that this process may not be automatic and may take some time. |
 | USR-SRV-010 | **Pre-SCS service - G-Client and ASR rules** |
 |             | The usage of a ground station is subjected to the ASR rules set defined by the ground station operator. |
 | USR-SRV-010 | **Pre-SCS service - transmission delay (1)** |
@@ -407,7 +407,7 @@ The following are the main cases considered for the design:
 |             | The Non-SCS service shall permit G-Clients to store data gathered from spacecraft without an scheduled operation to had been arranged beforehand. |
 | USR-SRV-010 | **Non-SCS service - Definition (2)** |
 |             | The SATNet network shall only permit the storage of this data by G-Clients whenever they can also provide the additional metadata required for the identification of the spacecraft that transmitted that data. |
-|             | __NOTE:__ This metadata is composed of information about the reception of the data from the G-Client such as frequency, contact time, antenna elevation... etc. Therefore, it enables the automatic retrieval of this data only by the owners of the satellite that originated it. |
+|             | _NOTE:_ This metadata is composed of information about the reception of the data from the G-Client such as frequency, contact time, antenna elevation... etc. Therefore, it enables the automatic retrieval of this data only by the owners of the satellite that originated it. |
 | USR-SRV-010 | **Pre-SCS service - Definition (3)** |
 |             | The Pre-SCS service shall permit M-Clients to retrieve data gathered from their spacecraft, only if the origin of the data can be unambiguously determined and attributed to that satellite operator. |
 | USR-SRV-010 | **Pre-SCS service - Data Storage** |
@@ -429,7 +429,7 @@ The following are the main cases considered for the design:
 |             | The data transport carried out by the SATNet network shall be independent of the protocol utilized for the communications in between the mission operation facilities and spacecraft. |
 | USR-IMP-020 | **Network Scalability** |
 |             | The design of the SATNet network shall permit the scalability of the service provision. |
-|             | __NOTE:__ This way, increases in the network load can be solved without the need of carrying out a redesign of the architecture of the network. |
+|             | _NOTE:_ This way, increases in the network load can be solved without the need of carrying out a redesign of the architecture of the network. |
 | USR-IMP-020 | **M-Client Implementation (1)** |
 |             | The implementation of the M-Client shall be carried out by each satellite operator. |
 | USR-IMP-030 | **M-Client Implementation (2)** |
@@ -442,6 +442,6 @@ The following are the main cases considered for the design:
 |             | The implementation of the N-System shall meet the requirements for implementing the access interfaces of the services, as per documents TBD and TBD. |
 | USR-IMP-070 | **Embedded G-Client(s)** |
 |             | The G-Client-IF implemented by the N-System shall permit a lightweight access to the services provided. |
-|             | __This will permit embedded systems to access to the network services.__ |
+|             | _This will permit embedded systems to access to the network services._ |
 | USR-IMP-080 | **Use Case Implementation** |
 |             | G-Clients, M-Clients and the N-System shall implement the use cases as defined per section "Use Cases" of this document. |
