@@ -174,13 +174,27 @@ For those cases where no direct connection can be established in between both cl
 
 <!-- %%%%tex:\newpage -->
 
-## Communication Services
+# Network Services
 
-The SATNet network provides the following communications services for exchanging data among G- and M- clients (a detailed definition is provided in the following subsections):
+## Services Definition
 
-* A **Pre-Scheduled Communications Service (Pre-SCS)** that enables remote spacecraft operations with bi-directional real time communications. This service is defined for permitting the usage of remote ground stations during the __nominal operations phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
-* A **Non-Scheduled Communications Service (Non-SCS)** that enables G-Clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
-* **Direct-Client Communications Service (Direct-CS)** that enables an M-Client to receive an incoming connection from a G-Client whenever the former requests this service in the N-System. This service is provided for permitting additional communications services that have especial requirements, as estated in previous section __User Needs Identification__.
+For meeting the requirements identified from potential users, the SATNet network must provide the services divided in the following categories:
+
+* __Management Services Category__ 
+    1. **Registration Service**: this service permits operators of the system to register their G- or M- Clients in the network. 
+    2. **Configuration Service**: this service permits the configuration of the spacecraft communication and tracking needs, together with the capabilities and usage restrictions of the ground stations.
+    3. **Information Service**: this service must be used for the clients of the network to obtain information about the registered spacecraft, the available ground stations and its capabilities... etc. Data privacy requirements may apply and, therefore, spacecraft operators must decide which data they will publish in the network as public and which as private.
+* __Scheduling Services Category__
+    1. **Assisted Scheduling Service**: for M-Clients to reserve the ground stations that they require for their operation, this service will provide the possibility of using the N-System as an assistant when it comes to arrange this operation. 
+    2. **Unassisted Scheduling Service**: in those cases where privacy concerns apply, the N-System must be utilized only for easing the communications in between clients during the scheduling of the ground stations. However, the N-System must not get any direct knowledge of which ground stations will be utilized for commanding each spacecraft.
+* __Data Exchange Services Category__
+    1. **Pre-Scheduled Communications Service**: this service enables remote spacecraft operations with bi-directional real time communications. This service is defined for permitting the usage of remote ground stations during the __nominal operations phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
+    2. **Non-Scheduled Communications Service**: enables G-Clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
+    3. **Direct-Client Communications Service**: that enables a M-Client to receive an incoming connection from a G-Client whenever the former requests this service in the N-System. This service is provided for permitting additional communications services that have especial requirements, as estated in previous section __User Needs Identification__.
+
+### Assisted Scheduling Service
+
+### Unassisted Scheduling Service
 
 ### Pre-Scheduled Communications Service
 
@@ -206,7 +220,10 @@ For the utilization of the Non-SCS service, ground stations will only have to pr
 
 The Direct-CS service permits a direct communications service in between G- and M- Clients. In this case, the exchange of data messages that shall be transmitted to the spacecraft or to the M-Client, are not exchanged through the usage of the N-System, but directly in between both communication ends. 
 
-During the phase for arranging the set of operation slots that are required by a given M-Client, the latter may mark which of the ground stations it will require for a direct connection. 
+For this communications service, there exist two different manners that can be used by M-Clients for arranging the operation slots with G-Clients:
+
+1. In case there is no privacy concern about whether the N-System has a direct knowledge about which G-Clients are used for a given spacecraft operation, M-Clients must utilize the services of the N-System for arranging this operation through the already described SOR request placement. During this process, G-Clients that can be connected through the Internet, can be marked for a direct connection during the negotiation of the operation slots. This way, at the given operation slots, the M-Client will connect to the G-Client and they will exchange data directly. In case the M-Client can be connected through the Internet, G-Clients will connect to it at the arranged time slots.
+2. For preserving privacy at the time of using a set of ground stations, M-Clients must access to the N-System only for the latter to assist them in discovering the available ground stations and in providing the information required for both clients to connect by themselves. In this case, and depending on the connection capabilities of the clients, the N-System may have to request the connection of a set of ground stations to the initiator M-Client or not.
 
 <!-- Once the N-System gets the request from the M-Client, it sends a petition for this communication to all the ground stations that match the capabilities required by the M-Client and that are still available for operation. These ground stations must connect directly to the M-Client, for starting the negotiation of their direct usage in a subsequent spacecraft operation. -->
 
