@@ -448,14 +448,5 @@ The following are the main cases considered for the design:
 | USR-IMP-070 | **Embedded G-Client(s)** |
 |             | The G-Client-IF implemented by the N-System shall permit a lightweight access to the services provided. |
 |             | __This will permit embedded systems to access to the network services.__ |
-
-<!-- %%%%tex:\newpage -->
-
-## Use Case Requirements
-
-<!-- %%%%style:reqTable -->
-
-|   |   |
-|---|---|
-| USR-USC-010 | **Use Case Implementation** |
+| USR-IMP-080 | **Use Case Implementation** |
 |             | G-Clients, M-Clients and the N-System shall implement the use cases as defined per section "Use Cases" of this document. |
