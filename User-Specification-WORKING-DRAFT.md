@@ -96,25 +96,31 @@ A typical CubeSat mission passes through the following two phases:
 1. A first _identification_ phase that takes place just after CubeSats are deployed into space. This phase may last a few weeks and, during that time, all CubeSats launched together are so close, that it is difficult for operators to command their spacecraft without interfering with others. When ground stations gather data from spacecraft that they do not expect to operate, that data is normally discarded or, in the best of cases, an email is sent with the notification of the data received, in case the owner of the spacecraft could be identified.
 2. A second phase of _nominal operations_ starts once the distance in between CubeSats is enough as for operators to command their spacecraft without creating such operational interferences. During this phase, operators utilize orbit predictions based on the two-line elements orbit definitions for tracking their spacecraft. 
 
-In this scenario, sharing CubeSat ground stations in between mission operators will permit increasing the available exploitation time of spacecraft. For the first _identification phase_, the usage of multiple ground stations may suppose a shorter time of identification for a given spacecraft. In the second case, using more than one ground station will increase the amount of data received and will decrease the percentage of time that the satellite remains operating autonomously in orbit.
+In this scenario, sharing CubeSat ground stations in between mission operators will permit increasing the available exploitation time of spacecraft. In the _identification phase_, the usage of multiple ground stations may suppose a shorter time of identification for a given spacecraft.
 
-Users privacy must be preserved for those spacecraft operators who do not find appropriate that a network entity may track the connections that they make with the ground stations. In this case, no central entity must have a direct knowledge on which connections are established in between entities for remote spacecraft operations.
+Users privacy must be preserved for those spacecraft operators who may not find appropriate that a network could track their connections with the ground stations. In this case, no entity but the communication ends involved, must have a direct knowledge on which ground stations are used for commanding a given spacecraft.
 
-Direct connections may also be required by those users who would like to exchange data directly with ground stations. Possible applications may encompass high bandwidth communications (for example, raw baseband audio transmission), operations facilities to ground station facilities additional security requirements, long-term data connections with ground stations... etc. For this communication scenarios, the network to be designed must provide services for the coordination of the nodes involved in this process.
+Direct connections may also be required by those users who would like to exchange data directly with ground stations. Possible applications may encompass high bandwidth communications (for example, raw baseband audio transmission), additional security requirements, long-duration data connections with ground stations... etc. For this communication scenarios, the network to be designed must provide services for the coordination of the nodes involved in this process.
 
-In addition to all this user needs, experimental autonomous ground station usage scheduling and spacecraft operations must be supported by the network. This will permit certain universities to carry out scientific research on this system.
+In addition to all these user needs, support for experimental ground station scheduling and autonomous spacecraft operations, must be implemented on this network. This will permit certain universities to carry out scientific research on this system.
 
 <!-- %%%%tex:\newpage -->
 
 # Network Concept
 
+For the user needs identified in the section above, the SATNet network is intended to provide a flexible cloud-computing based solution. This solution will utilize its main cloud facilities for enabling CubeSat ground stations sharing through the Internet. 
+
+Unlike other projects like GENSO (see RD-04) in which only the authentication of ground stations and satellite operators was centralized, the solution here proposed will permit the exchange of data from the ground stations to the mission operators using the common cloud facilities. This way, it will provide a solution for those problems related to connection establishment due to intermediate firewalls and/or NAT address translation.
+
+In addition to this, the data transmitted in between mission operation facilities and ground stations utilizing the services of the cloud, will be based on the usage of raw bitstream data. This approach permits the usage of a set of common facilities for handling data messages, since bandwidth requirements for these kind of communications can be achieved. In case some users require the exchange of raw audio data, the network will provide services for easing the establishment of direct connections among those nodes. This way, they will not collapse the common cloud facilities.
+
+This network is data transport agnostic and it works as a simple message exchange service. The N-System never access to the data messages exchanged between those clients: it only distributes messages from one data source to a data sink, through the correspondent access interface.
+
+Before start using the services of the network, ground station and mission operators must register in the system, so that they can get the certificates and keys required for authentication. Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between network entities, regardless of whether they connect through the cloud system or through a direct connection.
+
+Registration is also important for operators to define the capabilities of the ground station facilities and the communication needs (bandwidth, modulation, bitrate... etc.) of their spacecraft. This way, the common system can match the ground stations with those spacecraft that it can communicate with. Afterwards, this information will be utilized for presenting an autonomous selection of ground stations through which a given spacecraft can be operated.
+
 ## Topology
-
-For the user needs identified in the section above, the **SATNet** network is intended to provide a flexible cloud-computing based server solution. This solution will utilize a main cloud facility for enabling CubeSat ground stations sharing through the Internet. 
-
-Unlike other projects like GENSO (see RD-04) in which only the authentication of ground stations and satellite operators was centralized, the solution here proposed will permit the exchange of data from the ground stations to the mission operators using the common cloud computing based facilities. This way, it will provide a solution for solving problems that existed in previous projects related to connection establishment due to intermediate firewalls and/or NAT address translation.
-
-In addition to this, the data transmitted in between mission operation facilities and ground stations utilizing the services of the cloud, will be based on the usage of raw bitstream data. This approach permits the usage of a set of common facilities for handling data messages, since bandwidth requirements for these kind of communications can be met by the common cloud system. In case user require the exchange of raw audio data, the network will provide services for easing the establishment of direct connections among those nodes. With this direct connections, nodes may exchange data messages that require a higher bandwidth like, for example, raw audio baseband data. This way, they will not collapse the common cloud facilities.
 
 The elements of the network concept are defined in the list below. This network will be composed of the following elements (concept definition is based on document [RD-03]):
 
@@ -122,7 +128,7 @@ The elements of the network concept are defined in the list below. This network 
 * A set of software clients for providing direct access to the services of the ground station facilities. From now on, **Ground Station Clients** or **G-Clients** for short.
 * A cloud system for the coordination of the communications in between these two types of clients. From now on, **Network Communications System** or **N-System**. It is important to note that the N-System is not a single server but a cloud-computing-based system. This way and depending on further implementation decisions, this cloud system may evolve into a network of interconnected servers that will provide the service required.
 
-The N-System implements the following interfaces for permitting an automatic communication in between the software entities, without the need of human interaction or control:
+The N-System implements the following interfaces for permitting an automatic communication among software entities, without the need of direct human interaction:
 
 * **G-Client Interface (G-Client-IF)**, that permits the ground station clients to connect to the network services.
 * **M-Client Interface (M-Client-IF)**, that permits the mission operations clients to connect to the network services.
@@ -132,17 +138,9 @@ The following diagram provides a graphical definition of the elements of the net
 
 ![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png)
 
-Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients, regardless of whether they use the N-System or they establish a direct connection. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
-
-This network is data transport agnostic and it works as a simple message exchange service. The N-System never access to the data messages exchanged between those clients: it only distributes messages from one data source to a data sink, through the correspondent access interface.
-
 Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
 
-## Registration
-
-Any entity who would like to share their ground station facilities with the rest of the SATNet community, must register it first in the SATNet network. Once they have registered their facilities for sharing, they will access to the N-System using a G-Client and they will start sharing their facilities with the rest of the community. On the other hand, CubeSat operators who would like to use one a remote ground station for operating their spacecraft, must also register in the network before they can access to the N-System. After a successful registration process, they will access to the available ground stations of the network by using a M-Client.
-
-The operation of the network requires that both the communications capabilities of the ground station facilities and the requirements of the spacecraft be defined in the N-System. This way, the cloud system can match the ground stations that meet the requirements not only of availability for tracking the spacecraft, but also of demodulation and decoding required for data messages transmission and/or reception.
+<!-- %%%%tex:\newpage -->
 
 ## Operators Access
 
@@ -161,13 +159,11 @@ Since the ground communications operator is a maintainer of the N-System, the de
 
 ![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/ActorsInteraction/polysat.gs.satnet-ActorsInteraction-1.1.png)
 
-## Connection Establishment, NAT Translation and Intermediate Firewalls
+## Connection Establishment
 
-The cloud computing approach utilized for this network permits avoiding most of problems that were present in previous networks like GENSO, when it comes to establish the connection in between network elements. In the main communications scenario, all network clients (either G- or M-) are required to establish the connect by themselves to this N-System, which must have a public IP address. This way, regardless of firewall(s) set up at intermediate network nodes and of the kind of IP address that each of the network clients have, the connection with the N-System is always possible.
+The cloud computing approach utilized for this network permits avoiding some problems that appear when it comes to establish the connection in between network elements. In the main communications scenario, all network clients (either G- or M-) are required to establish the connect by themselves to this N-System, which must have a public IP address. This way, regardless of firewall(s) set up at intermediate network nodes and of the kind of IP address that each of the network clients have, the connection with the N-System is always possible.
 
-For direct connections between two of the clients of the network, the main scenario considered is the one in which the G-Client has either a public IP address or a IP address and port redirected by its ISP provider. This direct communication must be started by M-Clients, at the time slots agreed during the SOR request process negotiation facilitated by the N-System. 
-
-In case G-Clients do not have a either a public IP address or a redirected IP address and port, the N-System must facilitate the connection of all available and compatible G-Client(s) to the M-Client directly. Afterwards, they must carry out their own process for negotiating the usage of the ground station time slots. G-Clients must connect to the M-Client at the time slots agreed during the negotiation process that they carried out by themselves.
+For direct connections between two of the clients of the network, a process for determining who establishes the connection first, must be carried out. This process will depend on which of the nodes involved in the communication has a public IP address. 
 
 For those cases where no direct connection can be established in between both clients, the N-System must be used for exchanging data through the services that it provides.
 
