@@ -298,6 +298,8 @@ This use case defines how to use this network for the typical remote spacecraft 
 
 This use case models the usage of this network when it comes to schedule the remote utilization of ground stations, by invoking the assisted scheduling service. The difference with the typical remote spacecraft operation is that the service required for communications is the private communications service.
 
+During the usage of the assisted scheduling service, the M-Client must mark the time slots as requested for private communication. This way, and depending on whether the M-Client or the G-Client(s) have a public IP address, the N-System will assist them in arranging also which of the clients must start the connection.
+
 ![Private Remote Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-AssistedPrivateCommunications-1.0.png)
 
 <!-- %%%%tex:\newpage -->
