@@ -183,9 +183,11 @@ For implementing the network concept defined in the previous section, the SATNet
     1. **Assisted Scheduling Service**. 
     2. **Private Scheduling Service**.
 * _Data Exchange Services Category_
-    1. **Pre-Scheduled Communications Service**.
-    2. **Non-Scheduled Communications Service**.
-    3. **Direct-Client Communications Service**.
+    1. **Assisted Communications Service**.
+    2. **Private Communications Service**.
+    3. **Non-Scheduled Communications Service**.
+
+<!-- %%%%tex:\newpage -->
 
 ## Management Services Category
 
@@ -250,6 +252,14 @@ The usage of this service requires of carrying out a previous scheduling phase b
 
 This service must be implemented by the N-System. G-Clients must access this service through their G-Client-IF and M-Clients through their M-Client-IF.
 
+### Private Communications Service
+
+The Private-CS service permits a direct communications service in between G- and M- Clients. In this case, the exchange of data messages that shall be transmitted to the spacecraft or to the M-Client, are not exchanged through the usage of the N-System, but directly in between both communication ends.
+
+The usage of this communications service requires that clients undergo a previous scheduling phase in which they must not only arrange the operation time slots, but also which of the clients must establish the connection. During this phase, clients can use either the _Assisted Scheduling Service_ or the _Private Scheduling Service_.
+
+The implementation of this communication service is responsibility of the G- and M- Clients and they must access to this service through the Direct-IF.
+
 ### Non-Scheduled Communications Service
 
 For the utilization of the Non-SCS service, ground stations will only have to provide both the data gathered and the **reception context metadata** for the cloud N-system to temporary store it. In case the metadata received is enough as for identifying the satellite that originated the transmission, the N-system will associate the data to that satellite. Once the operator of that satellite connects to the system, a notification will be sent and data will be available for retrieval through the M-client.
@@ -257,14 +267,6 @@ For the utilization of the Non-SCS service, ground stations will only have to pr
 The usage of this communication service does not require a previous scheduling phase.
 
 This communications service must be implemented by the N-System. G-Clients must access to this service through the G-Client-IF and M-Clients through the M-Client-F.
-
-### Direct Communications Service
-
-The Direct-CS service permits a direct communications service in between G- and M- Clients. In this case, the exchange of data messages that shall be transmitted to the spacecraft or to the M-Client, are not exchanged through the usage of the N-System, but directly in between both communication ends.
-
-The usage of this communications service requires that clients undergo a previous scheduling phase in which they must not only arrange the operation time slots, but also which of the clients must establish the connection. During this phase, clients can use either the _Assisted Scheduling Service_ or the _Private Scheduling Service_.
-
-The implementation of this communication service is responsibility of the G- and M- Clients and they must access to this service through the Direct-IF.
 
 <!-- %%%%tex:\newpage -->
 
