@@ -51,6 +51,7 @@
 <!-- %%%%tex:\newpage -->
 <!-- %%%%tex:\subsection{Table of Contents} -->
 <!-- %%%%tex:\tableofcontents -->
+
 <!-- %%%%tex:\newpage -->
 
 ## Applicable Documents
@@ -135,8 +136,6 @@ This network is data transport agnostic and it works as a simple message exchang
 
 Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
 
-<!-- %%%%tex: \newpage -->
-
 ## Registration
 
 Any entity who would like to share their ground station facilities with the rest of the SATNet community, must register it first in the SATNet network. Once they have registered their facilities for sharing, they will access to the N-System using a G-Client and they will start sharing their facilities with the rest of the community. On the other hand, CubeSat operators who would like to use one a remote ground station for operating their spacecraft, must also register in the network before they can access to the N-System. After a successful registration process, they will access to the available ground stations of the network by using a M-Client.
@@ -159,8 +158,6 @@ For permitting this interaction of the operators with the network, the following
 Since the ground communications operator is a maintainer of the N-System, the definition of the access to the system that this actor has is a design issue for the specific implementation of that system.
 
 ![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/ActorsInteraction/polysat.gs.satnet-ActorsInteraction-1.1.png)
-
-<!-- %%%%tex:\newpage -->
 
 ## Connection Establishment, NAT Translation and Intermediate Firewalls
 
@@ -189,8 +186,6 @@ For implementing the network concept defined in the previous section, the SATNet
     1. **Pre-Scheduled Communications Service**: this service enables remote spacecraft operations with bi-directional real time communications. This service is defined for permitting the usage of remote ground stations during the __nominal operations phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
     2. **Non-Scheduled Communications Service**: enables G-Clients to store data gathered from spacecraft without a previous request by a spacecraft operator. This service is provided for sharing the usage of ground stations during the typical __identification phase__ of a CubeSat mission, in accordance with previous section __User Needs Identification__.
     3. **Direct-Client Communications Service**: that enables a M-Client to receive an incoming connection from a G-Client whenever the former requests this service in the N-System. This service is provided for permitting additional communications services that have especial requirements, as estated in previous section __User Needs Identification__.
-
-<!-- %%%%tex:  \newpage -->
 
 ## Management Services Category
 
