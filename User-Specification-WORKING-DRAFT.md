@@ -434,6 +434,20 @@ These two possibilities are graphically defined in the figures below in this sec
 |             | The configuration service shall be implemented by the N-System. |
 | USR-SRV-010 | **Information Service - Interfaces ** |
 |             | The configuration service shall be accessed through G-Client-IF and M-Client-IF interfaces. |
+| USR-SRV-010 | **Assisted Scheduling Service - Definition (1)** |
+|             | The assisted scheduling service shall provide a list of available time slots for a given spacecraft, upon a request made a M-Client. |
+| USR-SRV-010 | **Assisted Scheduling Service - Definition (2)** |
+|             | The assisted scheduling service shall permit a M-Client to place a SOR request with the time slots that it requires. |
+| USR-SRV-010 | **Assisted Scheduling Service - Definition (3)** |
+|             | The assisted scheduling service shall confirm the time slots required by a given M-Client with the ground stations. |
+| USR-SRV-010 | **Assisted Scheduling Service - Definition (4)** |
+|             | The assisted scheduling service shall notify to the M-Clients the final time slots that could be reserved in the ground stations. |
+| USR-SRV-010 | **Assisted Scheduling Service - Implementation** |
+|             | The N-System shall implement the assisted scheduling service. |
+| USR-SRV-010 | **Assisted Scheduling Service - Interfaces (1)** |
+|             | The assisted scheduling service shall be accessed through the G-Operator-UI and M-Operator-UI. |
+| USR-SRV-010 | **Assisted Scheduling Service - Interfaces (2)** |
+|             | The assisted scheduling service shall be accessed through the G-Client-IF and M-Client-IF. |
 
 <!-- %%%%tex:\newpage -->
 
