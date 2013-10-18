@@ -191,11 +191,7 @@ For implementing the network concept defined in the previous section, the SATNet
 
 ### Registration Service
 
-This service enables the registration process of the clients and operators in the network. The identity of both software clients and human operators must be verified at this point. Along this process, the exchange of keys and certificates for security issues must be carried out.
-
-No other service will be available if clients or operators have not registered first in the network by invoking this service.
-
-The N-System will implement this service and will provide access to it to human operators, through the user interfaces G-Operator-UI and M-Operator-UI.
+This service enables the registration of clients and operators in the network. The identity of both software clients and human operators must be verified at this point. Along this process, the exchange of keys and certificates for security issues must be carried out.
 
 ### Configuration Service
 
@@ -203,15 +199,11 @@ Spacecraft operators must define the characteristics of the communications link 
 
 Each ground station operator can define the **Availability and Scheduling Rules** or **ASR rules** for short, in the N-System. These rules define, in terms of time slots, the temporal availability of the ground station for remote operations. In addition to this, ground station operators may define additional rules that restrict the usage of their ground station facilities in terms different than the availability time. 
 
-This configuration service must be implemented by the N-System and both M-Clients and G-Clients must access it through their software interfaces: G-Client-IF and M-Client-IF. Ground station operators and Mission Operators must also access this service through their respective user interfaces: G-Operator-UI and M-Operator-UI.
-
 ### Information Service
 
-The objective of this service is to permit the automatic retrieval of public information concerning spacecraft and ground stations. This way, certain automatic operations and scheduling is permitted on the network, together with direct user access to this information.
+The objective of this service is to permit the automatic retrieval of public information concerning spacecraft and ground stations. This way, this service enables certain automatic scheduling and operations.
 
 Data privacy requirements may apply and, therefore, spacecraft operators must decide which data they will publish in the network as public and which as private.
-
-This service must be implemented by the N-System. Access to this service will be provided through the M-Operator-UI, G-Operator-UI, M-Client-UI and G-Client-UI; both to human operators and to software entities.
 
 ## Scheduling Services Category
 
@@ -223,17 +215,15 @@ The planning for the operation of a spacecraft be based on the usage of the N-Sy
 2. ground stations availability, 
 3. and communications compatibility between ground stations and spacecraft.
 
-Once the available operation slots list is received by mission operators, they must select which of those slots they will need. The selection of the required operation slots must be sent back to the N-System for it to confirm whether this facilities are still available or not (other operators might have reserved them in the time elapse since the reception of the first list). The N-System will confirm the reservation of the ground stations required and will also coordinate those reservations with each of the ground stations. This process is known as the **Spacecraft Operation Request** or **SOR request** for short.
+Once the available operation slots list is received by mission operators, they must select which of those slots they will need. The selection of the required operation slots must be sent back to the N-System for it to confirm whether this facilities are still available or not (other operators might have reserved them in the time elapse since the reception of the first list). The N-System will confirm the reservation of the ground stations required and will also coordinate those reservations with each of the ground stations. This is known as the **Spacecraft Operation Request** or **SOR request** for short.
 
-During this process, G-Clients that can be connected through the Internet, can be marked for a direct connection during the negotiation of the operation slots. This way, at the given operation slots, the M-Client will connect to the G-Client and they will exchange data directly. In case the M-Client can be connected through the Internet, G-Clients will connect to it at the arranged time slots.
+During this process, G-Clients that can be connected through the Internet, can be marked for a direct connection. This way, at the given operation slots, the M-Client will connect directly to the ground station. In case the M-Client can be connected through the Internet, G-Clients will connect to it at the arranged time slots.
 
 In case an unexpected event such as a problem with the ground station occurs, ground station operators can redefine its availability for marking the ground station as unavailable until the problem gets solved. The N-System will be responsible for the notification of this problem to those spacecraft operators that had already received a confirmation for the operation with those ground stations.
 
-This service must be implemented by the N-System. The access for the human operators must be provided through the user interfaces M-Operator-UI and G-Operator-UI, meanwhile the access for the software clients must be provided through the software interfaces M-Client-IF and G-Client-IF.
-
 ### Private Scheduling Service
 
-For preserving privacy at the time of using a set of ground stations, M-Clients must access to the N-System only for the latter to assist them in:
+For preserving privacy during the scheduling of the ground stations, this service will assist the M-Clients in:
 
 1. discovering the available ground stations,
 2. in providing the information required for both clients to connect by themselves afterwards.
@@ -244,27 +234,17 @@ In this case, and depending on the connection capabilities of the clients, the N
 
 ### Assisted Communications Service
 
-This communication service enables the exchange of data in between network clients by utilizing the N-System as a message exchanger entity. This will enable a real-time bidirectional communication in between ground stations and mission operation facilities. In this case, G-Clients will push data received from spacecraft on the N-System, and will also pull data that M-Clients had previously pushed. M-Clients will proceed in the same manner.
-
-The usage of this service requires of carrying out a previous scheduling phase by using the _Assisted Scheduling Service_ of the N-System.
-
-This service must be implemented by the N-System. G-Clients must access this service through their G-Client-IF and M-Clients through their M-Client-IF.
+This communication service enables the exchange of data in between network clients by utilizing the N-System as a message exchanger. This will enable a real-time bidirectional communication in between ground stations and mission operation facilities. In this case, G-Clients will push data received from spacecraft on the N-System, and will also pull data that M-Clients had previously pushed. M-Clients will proceed in the same manner.
 
 ### Private Communications Service
 
 The Private-CS service permits a direct communications service in between G- and M- Clients. In this case, the exchange of data messages that shall be transmitted to the spacecraft or to the M-Client, are not exchanged through the usage of the N-System, but directly in between both communication ends.
 
-The usage of this communications service requires that clients undergo a previous scheduling phase in which they must not only arrange the operation time slots, but also which of the clients must establish the connection. During this phase, clients can use either the _Assisted Scheduling Service_ or the _Private Scheduling Service_.
-
-The implementation of this communication service is responsibility of the G- and M- Clients and they must access to this service through the Direct-IF.
+The usage of this communications service requires that clients undergo a previous scheduling phase in which they must not only arrange the operation time slots, but also define which of them must establish the connection. During this phase, clients can use either the _Assisted Scheduling Service_ or the _Private Scheduling Service_.
 
 ### Non-Scheduled Communications Service
 
 For the utilization of the Non-SCS service, ground stations will only have to provide both the data gathered and the **reception context metadata** for the cloud N-system to temporary store it. In case the metadata received is enough as for identifying the satellite that originated the transmission, the N-system will associate the data to that satellite. Once the operator of that satellite connects to the system, a notification will be sent and data will be available for retrieval through the M-client.
-
-The usage of this communication service does not require a previous scheduling phase.
-
-This communications service must be implemented by the N-System. G-Clients must access to this service through the G-Client-IF and M-Clients through the M-Client-F.
 
 <!-- %%%%tex:\newpage -->
 
@@ -302,7 +282,7 @@ During the usage of the assisted scheduling service, the M-Client must mark the 
 
 ## Non-Scheduled Spacecraft Operation
 
-This is the typical use case to be utilized during the first phase of operation of CubeSats, when operators cannot distinguish which is their spacecraft and, therefore, do not need a bi-directional communications service.
+This is the typical use case to be utilized during the first phase of the operation of a CubeSat, when operators cannot distinguish which is their spacecraft and, therefore, do not need a bi-directional communications service.
 
 ![Non-Scheduled Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-NonScheduledOperation-1.0.png)
 
@@ -310,7 +290,7 @@ This is the typical use case to be utilized during the first phase of operation 
 
 ## Private Scheduling and Remote Operations
 
-For this scenario, users require both to utilize the private scheduling and private communications service. Since the N-System will only provide information during the private scheduling service, two different cases have to be taken into account for the definition of who initiates the starts the connection establishment:
+In this scenario, users both utilize the private scheduling and private communications service. Since the N-System will only provide information during the private scheduling service, two different cases have to be taken into account for the definition of who initiates the starts the connection establishment:
 
 1. In case a M-Client makes this request and it has not a public IP address, this client must try to connect by itself to the G-Clients. The N-System will only provide the list of available G-Clients that have a public IP address. Therefore, the M-Client will be responsible for the establishment of the connection both during the scheduling and the communications phase.
 2. In case a M-Client makes this request and it has a public IP address, G-Clients must establish the connection. For this, the N-System must send a request to all available G-Clients for them to contact the M-Client afterwards.
