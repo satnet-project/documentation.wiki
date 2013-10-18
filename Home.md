@@ -5,8 +5,8 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 | Network Concept | Software Releases | Organization | Contact Info |
 |:-:|:-:|:-:|:-:|
 | |  |  | |
-| [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] |  |
-| | | [[Design|Design]] | |
+| [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] |  Ricardo Tubio-Pardavila|
+| | | [[Design|Design]] | rtubiopa@calpoly.edu |
 | | | [[Implementation|Implementation]] | |
 
 <img src="https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png" alt="Network Concept" width="75%" align="middle"/>
