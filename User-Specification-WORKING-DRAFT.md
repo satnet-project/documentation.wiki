@@ -178,7 +178,7 @@ For implementing the network concept defined in the previous section, the SATNet
 * _Scheduling Services Category_
     1. **Assisted Scheduling Service**. 
     2. **Private Scheduling Service**.
-* _Data Exchange Services Category_
+* _Communication Services Category_
     1. **Assisted Communications Service**.
     2. **Private Communications Service**.
     3. **Non-Scheduled Communications Service**.
@@ -463,6 +463,20 @@ These two possibilities are graphically defined in the figures below in this sec
 |             | The private scheduling service shall be carried out after authentication in between entities. |
 | USR-SRV-010 | **Private Scheduling Service - Definition (3)** |
 |             | The private scheduling service shall permit the negotiation of the operation time slots in between a G-Client and a M-Client. |
+| USR-SRV-010 | **Private Scheduling Service - Implementation** |
+|             | G-Clients and M-Clients shall implement the private scheduling service. |
+| USR-SRV-010 | **Private Scheduling Service - Interfaces** |
+|             | The assisted scheduling service shall be accessed through the Direct-IF. |
+| USR-SRV-010 | **Assisted Communications Service - Definition (1)** |
+|             | The assisted communications service shall provide bi-directional and real time data message exchange between G- and M- Clients. |
+| USR-SRV-010 | **Assisted Communications Service - Definition (2)** |
+|             | The assisted communications service shall permit M-Clients to check whether G-Clients have already connected to the N-System, before they start the remote communications. |
+| USR-SRV-010 | **Assisted Communications Service - Definition (3)** |
+|             | The assisted communications service shall permit M- and G- Clients to notify to the other end of the communication, any error that may occur during the remote operation. |
+| USR-SRV-010 | **Assisted Communications Service - Implementation** |
+|             | The assisted communications service shall be implemented by the N-System. |
+| USR-SRV-010 | **Assisted Communications Service - Interfaces** |
+|             | The assisted communications service shall be accessed through the M-Client-IF and G-Client-IF. |
 
 <!-- %%%%tex:\newpage -->
 
