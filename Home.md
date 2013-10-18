@@ -5,7 +5,7 @@ The documentation resources for the project can be found structured in the table
 
 | Network Concept | Software Releases | Technical Documentation | Contact Info |
 |:-:|:-:|:-:|:-:|
-| <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="80px" align="middle"/> |  |  | |
+| <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/> |  |  | |
 | [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] |  Ricardo Tubio-Pardavila|
 | | | [[Design|Design]] | rtubiopa@calpoly.edu |
 | | | [[Implementation|Implementation]] | |
