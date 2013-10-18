@@ -411,27 +411,27 @@ These two possibilities are graphically defined in the figures below in this sec
 |             | The implementation of new definitions or updates of the network services shall preserve the compatibility with previous versions. |
 | USR-SRV-010 | **Registration Service - Definition** |
 |             | The registration service shall permit mission and ground station operators to register them in the network. |
-| USR-SRV-010 | **Registration Service - Implementation ** |
+| USR-SRV-010 | **Registration Service - Implementation** |
 |             | The registration service shall be implemented by the N-System. |
-| USR-SRV-010 | **Registration Service - Interfaces ** |
+| USR-SRV-010 | **Registration Service - Interfaces** |
 |             | The registration service shall be accessed through the G-Operator-UI and M-Operator-UI interfaces. |
-| USR-SRV-010 | **Configuration Service - Definition (1) ** |
+| USR-SRV-010 | **Configuration Service - Definition (1)** |
 |             | The configuration service shall permit the definition of the capabilities of ground station facilities. |
-| USR-SRV-010 | **Configuration Service - Definition (2) ** |
+| USR-SRV-010 | **Configuration Service - Definition (2)** |
 |             | The configuration service shall permit the definition of the communication needs of spacecraft. |
-| USR-SRV-010 | **Configuration Service - Definition (3) ** |
+| USR-SRV-010 | **Configuration Service - Definition (3)** |
 |             | The configuration service shall permit the definition of the ASR rules for a given ground station. |
-| USR-SRV-010 | **Configuration Service - Implementation ** |
+| USR-SRV-010 | **Configuration Service - Implementation** |
 |             | The configuration service shall be implemented by the N-System. |
-| USR-SRV-010 | **Configuration Service - Interfaces (1) ** |
+| USR-SRV-010 | **Configuration Service - Interfaces (1)** |
 |             | The configuration service shall be accessed through G-Operator-UI and M-Operator-UI interfaces. |
-| USR-SRV-010 | **Configuration Service - Interfaces (2) ** |
+| USR-SRV-010 | **Configuration Service - Interfaces (2)** |
 |             | The configuration service shall be accessed through G-Client-IF and M-Client-IF interfaces. |
-| USR-SRV-010 | **Information Service - Definition ** |
+| USR-SRV-010 | **Information Service - Definition** |
 |             | The information service shall permit users to retrieve information about registered ground stations and spacecraft . |
-| USR-SRV-010 | **Information Service - Implementation ** |
+| USR-SRV-010 | **Information Service - Implementation** |
 |             | The configuration service shall be implemented by the N-System. |
-| USR-SRV-010 | **Information Service - Interfaces ** |
+| USR-SRV-010 | **Information Service - Interfaces** |
 |             | The configuration service shall be accessed through G-Client-IF and M-Client-IF interfaces. |
 | USR-SRV-010 | **Assisted Scheduling Service - Definition (1)** |
 |             | The assisted scheduling service shall provide a list of available time slots for a given spacecraft, upon a request made a M-Client. |
