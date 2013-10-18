@@ -1,8 +1,9 @@
 The **SATNet** network is intended to provide a set of cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
+The documentation resources for the project can be found structured in the table below.
 <center>
 
-| Network Concept | Software Releases | Organization | Contact Info |
+| Network Concept | Software Releases | Technical Documentation | Contact Info |
 |:-:|:-:|:-:|:-:|
 | |  |  | |
 | [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] |  Ricardo Tubio-Pardavila|
