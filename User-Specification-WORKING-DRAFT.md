@@ -183,8 +183,6 @@ For implementing the network concept defined in the previous section, the SATNet
     2. **Private Communications Service**.
     3. **Non-Scheduled Communications Service**.
 
-<!-- %%%%tex:\newpage -->
-
 ## Management Services Category
 
 ### Registration Service
