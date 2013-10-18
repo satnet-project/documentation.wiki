@@ -140,9 +140,7 @@ The following diagram provides a graphical definition of the elements of the net
 
 Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
 
-<!-- %%%%tex:\newpage -->
-
-## Operators Access
+## Human Operators
 
 The different operators involved in the usage of this network are the following (see figure on the following page):
 
