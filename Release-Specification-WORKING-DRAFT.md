@@ -6,7 +6,7 @@
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
-| YYYY.MM.DD | VVVV | AAAA | XXXX |
+| 2013.10.21 | 1.0 | Ricardo Tubio - rtubiopa@calpoly.edu | Initial version (R1). |
 
 <!-- \newpage -->
 
