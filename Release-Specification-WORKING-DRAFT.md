@@ -56,8 +56,9 @@
 
 | **ID**   | **Title**               | **Reference**              | **Author**                   | **Issue**      |
 |---|---|---|---|---|
-| [AD-02] | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
-| [AD-01] | User Specification | satnet-2-UserSpecification | CalPoly - rtubiopa@calpoly.edu | 1 |
+| [AD-0] | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| [AD-1] | User Specification | satnet-1-UserSpecification | CalPoly - rtubiopa@calpoly.edu | 1 |
+| [AD-3] | Software Architecture | satnet-3-SoftwareArchitecture | CalPoly - rtubiopa@calpoly.edu | 1 |
 
 ## Reference Documents
 
@@ -86,13 +87,27 @@ The contents of this document are applicable for the development of the first re
 
 <!-- %%%%tex: \newpage -->
 
-# Requirements Selection
+# Features Selection
+
+## Selected Use Cases
+
+## Selected Requirements
 
 * General Requirements
-    * 
+    * USR-GEN-010, USR-GEN-020, USR-GEN-040, USR-GEN-050
+    * USR-GEN-060, USR-GEN-070, USR-GEN-080, USR-GEN-090
+    * USR-GEN-100, USR-GEN-110, USR-GEN-120, USR-GEN-130
 * System Access and Security Requirements
-    * 
+    * USR-ACC-010, USR-ACC-020, USR-ACC-060
 * Service Provision Requirements
-    *
+    * USR-SRV-010, ONLY services 1, 2, 4, 6
+    * Registration: USR-SRV-020, USR-SRV-050, USR-SRV-060, USR-SRV-070
+    * Configuration (1): USR-SRV-080, USR-SRV-090, USR-SRV-100, USR-SRV-110
+    * Configuration (2): USR-SRV-120
+    * Assisted Scheduling (1): USR-SRV-170, USR-SRV-180, USR-SRV-190, USR-SRV-200
+    * Assisted Scheduling (2): USR-SRV-240, USR-SRV-250
+    * Assisted Communications: USR-SRV-320, USR-SRV-350, USR-SRV-360
 * Implementation Requirements
-    *
+    * USR-IMP-010, USR-IMP-030, USR-IMP-050, USR-IMP-090
+    * The applicable interface definition for this requirements can be found at [AD-3]:
+        * USR-IMP-040, USR-IMP-060, USR-IMP-070
