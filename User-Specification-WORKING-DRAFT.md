@@ -27,6 +27,7 @@
 |                     | Communications interface provided by the SATNet network to the G-Clients. |
 | **G-Operator-UI** | Ground Station Operator User Interface |
 |                     | User interface for ground station operators to access to the services of the SATNet network. |
+| **ISP** | Internet Service Provider |
 | **M-Client**      | Mission Operation Client |
 |                     | Software component of the SATNet network for satellite operators to utilize remote ground station facilities.
 | **M-Client-IF**   | Ground Station Client |
