@@ -3,12 +3,12 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 The documentation resources for the project can be found structured in the table below.
 <center>
 
-| Network Concept | Software Releases | Technical Documentation | Contact Info |
-|:-:|:-:|:-:|:-:|
-| <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/> |
-| [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] |  Ricardo Tubio-Pardavila|
-| | | [[Design|Design]] | rtubiopa@calpoly.edu |
-| | | [[Implementation|Implementation]] | |
+| Network Concept | Software Releases | Organization | Documentation | Contact Info |
+|:-:|:-:|:-:|:-:|:-:|
+| <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/> | | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/> |
+| [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] | | Ricardo Tubio-Pardavila |
+| | | [[Design|Design]] | | rtubiopa@calpoly.edu |
+| | | [[Implementation|Implementation]] | | |
 
 <img src="https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png" alt="Network Concept" width="75%" align="middle"/>
 
