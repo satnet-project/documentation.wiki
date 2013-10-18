@@ -2,17 +2,17 @@
 
 ## Change History Log
 
-<!-- %%%%style::logTable -->
+<!-- %%%%style:logTable -->
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
 | 2013.10.21 | 1.0 | Ricardo Tubio - rtubiopa@calpoly.edu | Initial version (R1). |
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## List of Acronyms
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 | | |
 |:-:|---|
@@ -47,12 +47,15 @@
 | **TBW**           | To Be Written |
 | **UHF**           | Ultra High Frequency |
 
-<!-- \subsection{Table of Contents} -->
-<!-- \tableofcontents -->
+<!-- %%%%tex:\newpage -->
+<!-- %%%%tex:\subsection{Table of Contents} -->
+<!-- %%%%tex:\tableofcontents -->
+
+<!-- %%%%tex:\newpage -->
 
 ## Applicable Documents
 
-<!-- %%%%style::docTable -->
+<!-- %%%%style:docTable -->
 
 | **ID**   | **Title**               | **Reference**              | **Author**                   | **Issue**      |
 |---|---|---|---|---|
@@ -62,7 +65,7 @@
 
 ## Reference Documents
 
-<!-- %%%%style::docTable -->
+<!-- %%%%style:docTable -->
 
 | **ID** | **Title**                  | **Reference** | **Author**       | **Issue**    |
 |---|---|---|---|---|
@@ -77,7 +80,7 @@ The first section of this document briefly describes the release objectives and 
 
 The contents of this document are applicable for the development of the first release of the software.
 
-<!-- %%%%tex: \newpage -->
+<!-- %%%%tex:\newpage -->
 
 # Software Release
 
