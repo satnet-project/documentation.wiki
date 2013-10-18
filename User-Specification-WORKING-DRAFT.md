@@ -538,18 +538,18 @@ These two possibilities are graphically defined in the figures below in this sec
 | USR-IMP-020 | **Network Scalability** |
 |             | The design of the SATNet network shall permit the scalability of the service provision. |
 |             | _NOTE:_ This way, increases in the network load can be solved without the need of carrying out a redesign of the architecture of the network. |
-| USR-IMP-020 | **M-Client Implementation (1)** |
+| USR-IMP-030 | **M-Client Implementation (1)** |
 |             | The implementation of the M-Client shall be carried out by each satellite operator. |
-| USR-IMP-030 | **M-Client Implementation (2)** |
+| USR-IMP-040 | **M-Client Implementation (2)** |
 |             | The implementation of the M-Client shall meet the requirements to access the services of the SATNet network, as per document TBD. |
-| USR-IMP-040 | **G-Client Implementation** |
+| USR-IMP-050 | **G-Client Implementation** |
 |             | The implementation of the G-Client shall be carried out by each ground station operator. |
-| USR-IMP-050 | **G-Client Implementation (2)** |
+| USR-IMP-060 | **G-Client Implementation (2)** |
 |             | The implementation of the G-Client shall meet the requirements to access the services of the SATNet network, as per document TBD. |
-| USR-IMP-060 | **N-System Implementation** |
+| USR-IMP-070 | **N-System Implementation** |
 |             | The implementation of the N-System shall meet the requirements for implementing the access interfaces of the services, as per documents TBD and TBD. |
-| USR-IMP-070 | **Embedded G-Client(s)** |
+| USR-IMP-080 | **Embedded G-Client(s)** |
 |             | The G-Client-IF implemented by the N-System shall permit a lightweight access to the services provided. |
 |             | _This will permit embedded systems to access to the network services._ |
-| USR-IMP-080 | **Use Case Implementation** |
+| USR-IMP-090 | **Use Case Implementation** |
 |             | G-Clients, M-Clients and the N-System shall implement the use cases as defined per section "Use Cases" of this document. |
