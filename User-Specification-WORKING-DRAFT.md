@@ -197,6 +197,35 @@ Spacecraft operators must define the characteristics of the communications link 
 
 Each ground station operator can define the **Availability and Scheduling Rules** or **ASR rules** for short, in the N-System. These rules define, in terms of time slots, the temporal availability of the ground station for remote operations. In addition to this, ground station operators may define additional rules that restrict the usage of their ground station facilities in terms different than the availability time. 
 
+#### Communications Channel Model
+
+For matching the communications requirements of each spacecraft and the available capabilities of the ground stations, the following **Communications Channel** data structure is defined:
+
+* Frequency range (in kilohertzs).
+* Bandwidth range (in kilohertzs).
+* Modulation (name).
+* Bitrate range (in bits per second).
+* Antenna polarization(s) (either LHCP, RHCP or linear).
+
+This data structure is to be defined more precisely in the interfaces documents to be released.
+
+#### Spacecraft Configuration Data
+
+Mission Operators must provide the following data that defines the communication and tracking needs for a given spacecraft:
+
+* Spacecraft Callsign
+* Spacecraft TLE's Identification Code
+* A list of the communication channels supported by the spacecraft, as defined in section above.
+
+#### Ground Station Configuration Data
+
+Mission Operators must provide the following data that defines the communication capabilities for a given ground station:
+
+* Coordinates of the Ground Station location (latitude and longitude in degrees).
+* Minimum elevation angle for contact (degrees).
+* A list of the available communication channels supported by the spacecraft, as defined in section above.
+* A list with the ASR rules that define how to share this ground station in the network.
+
 ### Information Service
 
 The objective of this service is to permit the automatic retrieval of public information concerning spacecraft and ground stations. This way, this service enables certain automatic scheduling and operations.
