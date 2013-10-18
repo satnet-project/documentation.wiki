@@ -2,17 +2,17 @@
 
 ## Change History Log
 
-<!-- %%%%style::logTable -->
+<!-- %%%%style:logTable -->
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
-| YYYY.MM.DD | VVVV | AAAA | XXXX |
+| YYYY.MM.DD | VVVV | AAAA | VVVV |
 
-<!-- \newpage -->
+<!-- %%%%tex:\newpage -->
 
 ## List of Acronyms
 
-<!-- %%%%style::reqTable -->
+<!-- %%%%style:reqTable -->
 
 | | |
 |:-:|---|
@@ -26,12 +26,13 @@
 |                     | Communications interface provided by the SATNet network to the G-Clients. |
 | **G-Operator-UI** | Ground Station Operator User Interface |
 |                     | User interface for ground station operators to access to the services of the SATNet network. |
+| **ISP** | Internet Service Provider |
 | **M-Client**      | Mission Operation Client |
 |                     | Software component of the SATNet network for satellite operators to utilize remote ground station facilities.
 | **M-Client-IF**   | Ground Station Client |
 |                     | Communications interface provided by the SATNet network to the M-Clients. |
 | **N-System**      | Network Communications System |
-|                     | Central cloud-computing based component of the SATNet network for interconnecting G-Client(s) and M-Client(s). |
+|                     | Cloud-computing based component of the SATNet network for interconnecting G-Client(s) and M-Client(s). |
 | **Non-SCS**       | Non-Scheduled Communications Service |
 |                     | Communications service provided by the SATNet network for permitting ground stations to store data received without previous request by spacecraft operators. |
 | **Pre-SCS**       | Pre-Scheduled Communications Service |
@@ -47,22 +48,25 @@
 | **TBW**           | To Be Written |
 | **UHF**           | Ultra High Frequency |
 
-<!-- \subsection{Table of Contents} -->
-<!-- \tableofcontents -->
+<!-- %%%%tex:\newpage -->
+<!-- %%%%tex:\subsection{Table of Contents} -->
+<!-- %%%%tex:\tableofcontents -->
+
+<!-- %%%%tex:\newpage -->
 
 ## Applicable Documents
 
-<!-- %%%%style::docTable -->
+<!-- %%%%style:docTable -->
 
-| **ID**   | **Title**               | **Reference**              | **Author**                   | **Issue**      |
+| **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
-| AD-00 | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| AD-0 | SATNet Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
 
 ## Reference Documents
 
-<!-- %%%%style::docTable -->
+<!-- %%%%style:docTable -->
 
-| **ID** | **Title**                  | **Reference** | **Author**       | **Issue**    |
+| **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
 | RD-00 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
 | RD-01 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
@@ -70,4 +74,8 @@
 | RD-03 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
 | RD-04 | www.genso.org | GENSO | N/A |
 
+<!-- %%%%tex:\newpage -->
+
 ## Object & Scope
+
+<!-- %%%%tex:\newpage -->
