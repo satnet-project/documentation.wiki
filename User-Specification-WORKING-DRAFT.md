@@ -487,16 +487,14 @@ These two possibilities are graphically defined in the figures below in this sec
 |             | G-Clients and M-Clients shall implement the private communications service. |
 | USR-SRV-010 | **Private Communications Service - Interfaces** |
 |             | The private communications service shall be accessed through the Direct-IF. |
-| USR-SRV-010 | **Non-Scheduled Communications Service - Definition** |
-|             | The non-scheduled communications service shall be carried out by G- and M- Clients without the usage of the services implemented by the N-System. |
-| USR-SRV-010 | **Private Communications Service - Definition (2)** |
-|             | The private communications service shall be carried out after authentication in between entities. |
-| USR-SRV-010 | **Private Communications Service - Definition (3)** |
-|             | The private communications service shall permit data exchange between a G-Client and a M-Client. |
-| USR-SRV-010 | **Private Communications Service - Implementation** |
-|             | G-Clients and M-Clients shall implement the private communications service. |
-| USR-SRV-010 | **Private Communications Service - Interfaces** |
-|             | The private communications service shall be accessed through the Direct-IF. |
+| USR-SRV-010 | **Non-Scheduled Communications Service - Definition (1)** |
+|             | The non-scheduled communications service shall permit ground stations to store data gathered from an unknown spacecraft, together with the metadata describing the reception context. |
+| USR-SRV-010 | **Non-Scheduled Communications Service - Definition (2)** |
+|             | The non-scheduled communications service shall permit mission operators to retrieve the data that a ground station stored in the network, only from a spacecraft that they own. |
+| USR-SRV-010 | **Non-Scheduled Communications Service - Implementation** |
+|             | The non-scheduled communications service shall be implemented by the N-System. |
+| USR-SRV-010 | **Non-Scheduled Communications Service - Interfaces** |
+|             | The non-scheduled communications service shall be accessed through interfaces G-Client-IF and M-Client-IF. |
 
 <!-- %%%%tex:\newpage -->
 
