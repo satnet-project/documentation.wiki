@@ -409,7 +409,6 @@ These two possibilities are graphically defined in the figures below in this sec
 |             | 8. Non-Scheduled Communications Service |
 | USR-SRV-010 | **Backwards Compatibility** |
 |             | The implementation of new definitions or updates of the network services shall preserve the compatibility with previous versions. |
-
 | USR-SRV-010 | **Registration Service - Definition** |
 |             | The registration service shall permit mission and ground station operators to register them in the network. |
 | USR-SRV-010 | **Registration Service - Implementation ** |
