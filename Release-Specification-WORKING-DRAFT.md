@@ -56,7 +56,8 @@
 
 | **ID**   | **Title**               | **Reference**              | **Author**                   | **Issue**      |
 |---|---|---|---|---|
-| AD-00 | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| [AD-02] | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| [AD-01] | User Specification | satnet-2-UserSpecification | CalPoly - rtubiopa@calpoly.edu | 1 |
 
 ## Reference Documents
 
@@ -64,10 +65,34 @@
 
 | **ID** | **Title**                  | **Reference** | **Author**       | **Issue**    |
 |---|---|---|---|---|
-| RD-00 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
-| RD-01 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
-| RD-02 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
-| RD-03 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
-| RD-04 | www.genso.org | GENSO | N/A |
+| [RD-00] | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
+| [RD-01] | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
 
 ## Object & Scope
+
+The object of this document is to contain a selection of the features defined in document [AD-01] which must be implemented for the release 1 of the software.
+
+The first section of this document briefly describes the release objectives and the planned scheduled. The second section contains the selection of the applicable requirements for the release 1 of the software.
+
+The contents of this document are applicable for the development of the first release of the software.
+
+<!-- %%%%tex: \newpage -->
+
+# Software Release
+
+## Objectives
+
+## Schedule
+
+<!-- %%%%tex: \newpage -->
+
+# Requirements Selection
+
+* General Requirements
+    * 
+* System Access and Security Requirements
+    * 
+* Service Provision Requirements
+    *
+* Implementation Requirements
+    *
