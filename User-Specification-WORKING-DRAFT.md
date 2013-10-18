@@ -434,93 +434,93 @@ These two possibilities are graphically defined in the figures below in this sec
 |             | 6. Assisted Communications Service |
 |             | 7. Private Communications Service |
 |             | 8. Non-Scheduled Communications Service |
-| USR-SRV-010 | **Backwards Compatibility** |
+| USR-SRV-020 | **Backwards Compatibility** |
 |             | The implementation of new definitions or updates of the network services shall preserve the compatibility with previous versions. |
-| USR-SRV-010 | **Authentication** |
+| USR-SRV-030 | **Authentication** |
 |             | Service provision shall only start after both communication ends had been authenticated. |
-| USR-SRV-010 | **Security** |
+| USR-SRV-040 | **Security** |
 |             | Service provision shall be provided only through ciphered communication channels. |
-| USR-SRV-010 | **Registration Service - Definition** |
+| USR-SRV-050 | **Registration Service - Definition** |
 |             | The registration service shall permit mission and ground station operators to register them in the network. |
-| USR-SRV-010 | **Registration Service - Implementation** |
+| USR-SRV-060 | **Registration Service - Implementation** |
 |             | The registration service shall be implemented by the N-System. |
-| USR-SRV-010 | **Registration Service - Interfaces** |
+| USR-SRV-070 | **Registration Service - Interfaces** |
 |             | The registration service shall be accessed through the G-Operator-UI and M-Operator-UI interfaces. |
-| USR-SRV-010 | **Configuration Service - Definition (1)** |
+| USR-SRV-080 | **Configuration Service - Definition (1)** |
 |             | The configuration service shall permit the definition of the capabilities of ground station facilities. |
-| USR-SRV-010 | **Configuration Service - Definition (2)** |
+| USR-SRV-090 | **Configuration Service - Definition (2)** |
 |             | The configuration service shall permit the definition of the communication needs of spacecraft. |
-| USR-SRV-010 | **Configuration Service - Definition (3)** |
+| USR-SRV-100 | **Configuration Service - Definition (3)** |
 |             | The configuration service shall permit the definition of the ASR rules for a given ground station. |
-| USR-SRV-010 | **Configuration Service - Implementation** |
+| USR-SRV-110 | **Configuration Service - Implementation** |
 |             | The configuration service shall be implemented by the N-System. |
-| USR-SRV-010 | **Configuration Service - Interfaces (1)** |
+| USR-SRV-120 | **Configuration Service - Interfaces (1)** |
 |             | The configuration service shall be accessed through G-Operator-UI and M-Operator-UI interfaces. |
-| USR-SRV-010 | **Configuration Service - Interfaces (2)** |
+| USR-SRV-130 | **Configuration Service - Interfaces (2)** |
 |             | The configuration service shall be accessed through G-Client-IF and M-Client-IF interfaces. |
-| USR-SRV-010 | **Information Service - Definition** |
+| USR-SRV-140 | **Information Service - Definition** |
 |             | The information service shall permit users to retrieve information about registered ground stations and spacecraft . |
-| USR-SRV-010 | **Information Service - Implementation** |
+| USR-SRV-150 | **Information Service - Implementation** |
 |             | The configuration service shall be implemented by the N-System. |
-| USR-SRV-010 | **Information Service - Interfaces** |
+| USR-SRV-160 | **Information Service - Interfaces** |
 |             | The configuration service shall be accessed through G-Client-IF and M-Client-IF interfaces. |
-| USR-SRV-010 | **Assisted Scheduling Service - Definition (1)** |
+| USR-SRV-170 | **Assisted Scheduling Service - Definition (1)** |
 |             | The assisted scheduling service shall provide a list of available time slots for a given spacecraft, upon a request made a M-Client. |
-| USR-SRV-010 | **Assisted Scheduling Service - Definition (2)** |
+| USR-SRV-180 | **Assisted Scheduling Service - Definition (2)** |
 |             | The assisted scheduling service shall permit a M-Client to place a SOR request with the time slots that it requires. |
-| USR-SRV-010 | **Assisted Scheduling Service - Definition (3)** |
+| USR-SRV-190 | **Assisted Scheduling Service - Definition (3)** |
 |             | The assisted scheduling service shall confirm the time slots required by a given M-Client with the ground stations. |
-| USR-SRV-010 | **Assisted Scheduling Service - Definition (4)** |
+| USR-SRV-200 | **Assisted Scheduling Service - Definition (4)** |
 |             | The assisted scheduling service shall notify to the M-Clients the final time slots that could be reserved in the ground stations. |
-| USR-SRV-010 | **Assisted Scheduling Service - Definition (5)** |
+| USR-SRV-210 | **Assisted Scheduling Service - Definition (5)** |
 |             | The assisted scheduling service shall permit M-Clients to mark the requested slots as private, whenever they would like to establish a private communication with the ground station. |
-| USR-SRV-010 | **Assisted Scheduling Service - Definition (6)** |
+| USR-SRV-220 | **Assisted Scheduling Service - Definition (6)** |
 |             | The assisted scheduling service shall provide a list of the available ground stations that have a public IP address. |
-| USR-SRV-010 | **Assisted Scheduling Service - Definition (7)** |
+| USR-SRV-230 | **Assisted Scheduling Service - Definition (7)** |
 |             | The assisted scheduling service shall request the connection of a G-Client back to a M-Client for a private scheduling service to be established. |
-| USR-SRV-010 | **Assisted Scheduling Service - Implementation** |
+| USR-SRV-240 | **Assisted Scheduling Service - Implementation** |
 |             | The N-System shall implement the assisted scheduling service. |
-| USR-SRV-010 | **Assisted Scheduling Service - Interfaces (1)** |
+| USR-SRV-250 | **Assisted Scheduling Service - Interfaces (1)** |
 |             | The assisted scheduling service shall be accessed through the G-Operator-UI and M-Operator-UI. |
-| USR-SRV-010 | **Assisted Scheduling Service - Interfaces (2)** |
+| USR-SRV-260 | **Assisted Scheduling Service - Interfaces (2)** |
 |             | The assisted scheduling service shall be accessed through the G-Client-IF and M-Client-IF. |
-| USR-SRV-010 | **Private Scheduling Service - Definition (1)** |
+| USR-SRV-270 | **Private Scheduling Service - Definition (1)** |
 |             | The private scheduling service shall be carried out by G- and M- Clients without the usage of the services implemented by the N-System. |
-| USR-SRV-010 | **Private Scheduling Service - Definition (2)** |
+| USR-SRV-280 | **Private Scheduling Service - Definition (2)** |
 |             | The private scheduling service shall be carried out after authentication in between entities. |
-| USR-SRV-010 | **Private Scheduling Service - Definition (3)** |
+| USR-SRV-290 | **Private Scheduling Service - Definition (3)** |
 |             | The private scheduling service shall permit the negotiation of the operation time slots in between a G-Client and a M-Client. |
-| USR-SRV-010 | **Private Scheduling Service - Implementation** |
+| USR-SRV-300 | **Private Scheduling Service - Implementation** |
 |             | G-Clients and M-Clients shall implement the private scheduling service. |
-| USR-SRV-010 | **Private Scheduling Service - Interfaces** |
+| USR-SRV-310 | **Private Scheduling Service - Interfaces** |
 |             | The private scheduling service shall be accessed through the Direct-IF. |
-| USR-SRV-010 | **Assisted Communications Service - Definition (1)** |
+| USR-SRV-320 | **Assisted Communications Service - Definition (1)** |
 |             | The assisted communications service shall provide bi-directional and real time data message exchange between G- and M- Clients. |
-| USR-SRV-010 | **Assisted Communications Service - Definition (2)** |
+| USR-SRV-330 | **Assisted Communications Service - Definition (2)** |
 |             | The assisted communications service shall permit M-Clients to check whether G-Clients have already connected to the N-System, before they start the remote communications. |
-| USR-SRV-010 | **Assisted Communications Service - Definition (3)** |
+| USR-SRV-340 | **Assisted Communications Service - Definition (3)** |
 |             | The assisted communications service shall permit M- and G- Clients to notify to the other end of the communication, any error that may occur during the remote operation. |
-| USR-SRV-010 | **Assisted Communications Service - Implementation** |
+| USR-SRV-350 | **Assisted Communications Service - Implementation** |
 |             | The assisted communications service shall be implemented by the N-System. |
-| USR-SRV-010 | **Assisted Communications Service - Interfaces** |
+| USR-SRV-360 | **Assisted Communications Service - Interfaces** |
 |             | The assisted communications service shall be accessed through the M-Client-IF and G-Client-IF. |
-| USR-SRV-010 | **Private Communications Service - Definition (1)** |
+| USR-SRV-370 | **Private Communications Service - Definition (1)** |
 |             | The private communications service shall be carried out by G- and M- Clients without the usage of the services implemented by the N-System. |
-| USR-SRV-010 | **Private Communications Service - Definition (2)** |
+| USR-SRV-380 | **Private Communications Service - Definition (2)** |
 |             | The private communications service shall be carried out after authentication in between entities. |
-| USR-SRV-010 | **Private Communications Service - Definition (3)** |
+| USR-SRV-390 | **Private Communications Service - Definition (3)** |
 |             | The private communications service shall permit data exchange between a G-Client and a M-Client. |
-| USR-SRV-010 | **Private Communications Service - Implementation** |
+| USR-SRV-400 | **Private Communications Service - Implementation** |
 |             | G-Clients and M-Clients shall implement the private communications service. |
-| USR-SRV-010 | **Private Communications Service - Interfaces** |
+| USR-SRV-410 | **Private Communications Service - Interfaces** |
 |             | The private communications service shall be accessed through the Direct-IF. |
-| USR-SRV-010 | **Non-Scheduled Communications Service - Definition (1)** |
+| USR-SRV-420 | **Non-Scheduled Communications Service - Definition (1)** |
 |             | The non-scheduled communications service shall permit ground stations to store data gathered from an unknown spacecraft, together with the metadata describing the reception context. |
-| USR-SRV-010 | **Non-Scheduled Communications Service - Definition (2)** |
+| USR-SRV-430 | **Non-Scheduled Communications Service - Definition (2)** |
 |             | The non-scheduled communications service shall permit mission operators to retrieve the data that a ground station stored in the network, only from a spacecraft that they own. |
-| USR-SRV-010 | **Non-Scheduled Communications Service - Implementation** |
+| USR-SRV-440 | **Non-Scheduled Communications Service - Implementation** |
 |             | The non-scheduled communications service shall be implemented by the N-System. |
-| USR-SRV-010 | **Non-Scheduled Communications Service - Interfaces** |
+| USR-SRV-450 | **Non-Scheduled Communications Service - Interfaces** |
 |             | The non-scheduled communications service shall be accessed through interfaces G-Client-IF and M-Client-IF. |
 
 <!-- %%%%tex:\newpage -->
