@@ -397,30 +397,43 @@ These two possibilities are graphically defined in the figures below in this sec
 
 |   |   |
 |---|---|
-| USR-SRV-010 | **Network Communications Services** |
-|             | The SATNet network shall provide the following services: 1. Non-Scheduled Communications Service **(Non-SCS service)** and 2. Pre-Scheduled Communications Service **(Pre-SCS service)** |
-| USR-SRV-010 | **Pre-SCS service - Definition** |
-|             | The Pre-SCS service shall permit the remote operation of spacecraft through a bi-directional message exchanges service in real time. |
-| USR-SRV-010 | **Pre-SCS service - SOR request** |
-|             | M-Clients shall place a SOR request and undergo the process for arranging a spacecraft operation before they can utilize the Pre-SCS service. |
-|             | _NOTE:_ Therefore, spacecraft operators shall take into account when it comes to plan an operation that this process may not be automatic and may take some time. |
-| USR-SRV-010 | **Pre-SCS service - G-Client and ASR rules** |
-|             | The usage of a ground station is subjected to the ASR rules set defined by the ground station operator. |
-| USR-SRV-010 | **Pre-SCS service - transmission delay (1)** |
-|             | The maximum time for a message to arrive at its destination (either a M- or a G- Client) once its origin (either a M- or a G- Client) has transmitted it, must be smaller than 100 miliseconds. (TBC) |
-| USR-SRV-010 | **Pre-SCS service - transmission delay (2)** |
-|             | The real time requirement on communications delay shall be met regardless of the load of the network. |
-| USR-SRV-010 | **Non-SCS service - Definition (1)** |
-|             | The Non-SCS service shall permit G-Clients to store data gathered from spacecraft without an scheduled operation to had been arranged beforehand. |
-| USR-SRV-010 | **Non-SCS service - Definition (2)** |
-|             | The SATNet network shall only permit the storage of this data by G-Clients whenever they can also provide the additional metadata required for the identification of the spacecraft that transmitted that data. |
-|             | _NOTE:_ This metadata is composed of information about the reception of the data from the G-Client such as frequency, contact time, antenna elevation... etc. Therefore, it enables the automatic retrieval of this data only by the owners of the satellite that originated it. |
-| USR-SRV-010 | **Pre-SCS service - Definition (3)** |
-|             | The Pre-SCS service shall permit M-Clients to retrieve data gathered from their spacecraft, only if the origin of the data can be unambiguously determined and attributed to that satellite operator. |
-| USR-SRV-010 | **Pre-SCS service - Data Storage** |
-|             | Spacecraft data temporary stored at the N-System shall be deleted from the system after 7 days. (TBC) |
+| USR-SRV-010 | **Network Services** |
+|             | The SATNet network shall provide the following services: |
+|             | 1. Registration service |
+|             | 2. Configuration service |
+|             | 3. Information service |
+|             | 4. Assisted Scheduling Service |
+|             | 5. Private Scheduling Service |
+|             | 6. Assisted Communications Service |
+|             | 7. Private Communications Service |
+|             | 8. Non-Scheduled Communications Service |
 | USR-SRV-010 | **Backwards Compatibility** |
 |             | The implementation of new definitions or updates of the network services shall preserve the compatibility with previous versions. |
+
+| USR-SRV-010 | **Registration Service - Definition** |
+|             | The registration service shall permit mission and ground station operators to register them in the network. |
+| USR-SRV-010 | **Registration Service - Implementation ** |
+|             | The registration service shall be implemented by the N-System. |
+| USR-SRV-010 | **Registration Service - Interfaces ** |
+|             | The registration service shall be accessed through the G-Operator-UI and M-Operator-UI interfaces. |
+| USR-SRV-010 | **Configuration Service - Definition (1) ** |
+|             | The configuration service shall permit the definition of the capabilities of ground station facilities. |
+| USR-SRV-010 | **Configuration Service - Definition (2) ** |
+|             | The configuration service shall permit the definition of the communication needs of spacecraft. |
+| USR-SRV-010 | **Configuration Service - Definition (3) ** |
+|             | The configuration service shall permit the definition of the ASR rules for a given ground station. |
+| USR-SRV-010 | **Configuration Service - Implementation ** |
+|             | The configuration service shall be implemented by the N-System. |
+| USR-SRV-010 | **Configuration Service - Interfaces (1) ** |
+|             | The configuration service shall be accessed through G-Operator-UI and M-Operator-UI interfaces. |
+| USR-SRV-010 | **Configuration Service - Interfaces (2) ** |
+|             | The configuration service shall be accessed through G-Client-IF and M-Client-IF interfaces. |
+| USR-SRV-010 | **Information Service - Definition ** |
+|             | The information service shall permit users to retrieve information about registered ground stations and spacecraft . |
+| USR-SRV-010 | **Information Service - Implementation ** |
+|             | The configuration service shall be implemented by the N-System. |
+| USR-SRV-010 | **Information Service - Interfaces ** |
+|             | The configuration service shall be accessed through G-Client-IF and M-Client-IF interfaces. |
 
 <!-- %%%%tex:\newpage -->
 
