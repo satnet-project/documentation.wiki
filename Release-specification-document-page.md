@@ -9,6 +9,7 @@
 * Current [[Working Draft|Release-Specification-WORKING-DRAFT]]
 * **VVVV**, YYYY.MM.DD, [.pdf]()
 
+<hr/>
 <div class="footer">
 <center>
 <br/>
