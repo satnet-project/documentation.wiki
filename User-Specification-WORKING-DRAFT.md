@@ -1,5 +1,9 @@
 # Document Control Data
 
+<!-- %%%%tex:\newpage -->
+<!-- %%%%tex:\subsection{Distribution License} -->
+<!-- %%%%tex:\distribution -->
+
 ## Change History Log
 
 <!-- %%%%style:logTable -->
