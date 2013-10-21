@@ -28,8 +28,8 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
         <td>[[Brief Description|Network-Concept]]</td>
         <td>[[Licensing|Licenses]]</td>
         <td>[[Coordination|Coordination]]</td>
-        <td><a rel="license" href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf">User Spec (DRAFT-2)</a></td>
-        <td>rtubiopa@calpoly.edu</td>
+        <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf">User Spec (DRAFT-2)</a></td>
+        <td><a href="rtubiopa@calpoly.edu">Ricardo Tubio</a></td>
     </tr>
 </table>
 
