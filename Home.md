@@ -4,6 +4,30 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 
 <center>
 
+<table class="fixed">
+    <col width="50px"/>
+    <col width="50px"/>
+    <col width="50px"/>
+    <col width="50px"/>
+    <col width="50px"/>
+    <tr>
+        <td>Concept</td>
+        <td>Software</td>
+        <td>Organization</td>
+        <td>Documentation</td>
+        <td>Contact</td>
+    </tr>
+    <tr>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/></td>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/></td>
+        <td> <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/></td>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/></td>
+    </tr>
+</table>
+
+<hr>
+
 | Concept | Software | Organization | Documentation | Contact |
 |:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/> |
