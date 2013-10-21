@@ -13,7 +13,7 @@
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
-| 2013.10.21 | 1.0 | Ricardo Tubio - rtubiopa@calpoly.edu | Initial version (R1). |
+| 2013.10.21 | 1.0 | Ricardo Tubio | Initial version (R1). |
 
 <!-- %%%%tex:\newpage -->
 
@@ -66,9 +66,8 @@
 
 | **ID**   | **Title**               | **Reference**              | **Author**                   | **Issue**      |
 |---|---|---|---|---|
-| [AD-0] | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
-| [AD-1] | User Specification | satnet-1-UserSpecification | CalPoly - rtubiopa@calpoly.edu | 1 |
-| [AD-3] | Software Architecture | satnet-3-SoftwareArchitecture | CalPoly - rtubiopa@calpoly.edu | 1 |
+| AD-0 | SATNet Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| AD-1 | User Specification | satnet-1-UserSpecification | CalPoly - rtubiopa@calpoly.edu | 1 |
 
 ## Reference Documents
 
@@ -76,8 +75,8 @@
 
 | **ID** | **Title**                  | **Reference** | **Author**       | **Issue**    |
 |---|---|---|---|---|
-| [RD-00] | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
-| [RD-01] | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
+| RD-00 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
+| RD-01 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
 
 ## Object & Scope
 
