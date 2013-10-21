@@ -349,8 +349,9 @@ These two possibilities are graphically defined in the figures below in this sec
 |             | The SATNet network shall permit a monitoring of its execution, performance and user access. |
 | USR-GEN-040 | **Hardware and Software Support** |
 |             | The SATNet network shall neither provide hardware nor software support to ground station operators or to satellite operators. |
-| USR-GEN-050 | **Commercial Uses** |
-|             | The SATNet network shall not have commercial uses. |
+| USR-GEN-050 | **Documentation License** |
+|             | The documentation for the SATNet project shall be distributed under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0) license. |
+|             | _NOTE:_ For further details on the usage of this license, see [http://creativecommons.org/licenses/by-sa/3.0/deed.en_US]. |
 | USR-GEN-060 | **Software Development License** |
 |             | The software developed for the SATNet network shall be licensed in accordance with the version 2.0 of the Apache Software License. |
 |             | _NOTE 1:_ The usage of this software license will guarantee: 1) the preservation of the rights of the original author of the code without concern for royalties, 2) the free distribution of the original software code for its subsequent modification, 3) the possibility of linking from code regardless of its development license, and 4) further license modifications in derivative works. |
