@@ -2,7 +2,7 @@
 
 <!-- %%%%var:doc_reference='satnet-2-ReleaseSpecification' -->
 <!-- %%%%var:doc_title='Release Specification' -->
-<!-- %%%%var:doc_issue='1.0 (R1)' -->
+<!-- %%%%var:doc_issue='DRAFT (R1)' -->
 
 <!-- %%%%tex:\distributionpage -->
 <!-- %%%%tex:\contactpage -->
@@ -13,7 +13,7 @@
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
-| 2013.10.21 | 1.0 | Ricardo Tubio | Initial version (R1). |
+| 2013.10.21 | DRAFT | Ricardo Tubio | Initial version for release 1. |
 
 <!-- %%%%tex:\newpage -->
 
