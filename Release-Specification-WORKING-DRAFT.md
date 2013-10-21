@@ -115,11 +115,23 @@ For meeting these objectives, from among all the features given in document [AD-
 
 ## Selected Use Cases
 
+### Management Services
+
+These are the very simple management services that will permit the registration of new software clients in the system. In addition, it will also permit the configuration of spacecraft and ground stations.
+
 ![Registration and configuration, mission operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-MissionOperationsUseCase-1.0.png)
 
 ![Registration and configuration, ground station operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-GroundStationUseCase-1.0.png)
 
+<!-- %%%%tex: \newpage -->
+
+### Typical Remote Spacecraft Operation
+
+This is the typical remote spacecraft operation with no security or privacy mechanism. Besides, a simple error management mechanism is to be implemented.
+
 ![Assisted Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-AssistedOperation-1.0.png)
+
+<!-- %%%%tex: \newpage -->
 
 ## Selected Requirements
 
