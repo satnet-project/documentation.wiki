@@ -2,7 +2,7 @@
 
 <!-- %%%%tex:\newpage -->
 <!-- %%%%tex:\subsection{Distribution License} -->
-<!-- %%%%tex:\distribution -->
+<!-- %%%%tex:\distributionpage -->
 
 ## Change History Log
 
