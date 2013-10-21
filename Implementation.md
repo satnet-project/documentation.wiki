@@ -1,6 +1,7 @@
 * Development Tools 
 * Planned Software Releases
 
+<hr/>
 <div class="footer">
 <center>
 <br/>
