@@ -3,14 +3,15 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 The documentation resources for the project can be found structured in the table below.
 <center>
 
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
-
 | Network Concept | Software Releases | Organization | Documentation | Contact Info |
 |:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/> |
 | [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] | [User Spec (DRAFT-2)](https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf) | Ricardo Tubio-Pardavila |
 | | | [[Design|Design]] | | rtubiopa@calpoly.edu |
 | | | [[Implementation|Implementation]] | | |
+
+
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
 
 <img src="https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png" alt="Network Concept" width="75%" align="middle"/>
 
