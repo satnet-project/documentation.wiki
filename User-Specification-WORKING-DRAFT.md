@@ -1,8 +1,8 @@
 # Document Control Data
 
-<!-- %%%%bash:reference='satnet-1-UserSpecification' -->
-<!-- %%%%bash:title='User Specification' -->
-<!-- %%%%bash:issue='DRAFT 2' -->
+<!-- %%%%bash:doc_reference='satnet-1-UserSpecification' -->
+<!-- %%%%bash:doc_title='User Specification' -->
+<!-- %%%%bash:doc_issue='DRAFT 2' -->
 
 <!-- %%%%tex:\distributionpage -->
 <!-- %%%%tex:\contactpage -->
