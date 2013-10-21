@@ -115,6 +115,7 @@ The contents of this document are applicable for the development of the first re
     * The applicable interface definition for this requirements can be found at [AD-3]:
         * USR-IMP-040, USR-IMP-060, USR-IMP-070
 
+<hr/>
 <div class="footer">
 <center>
 <br/>
