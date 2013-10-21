@@ -9,7 +9,7 @@
 * Current [[Working Draft|TTTT-WORKING-DRAFT]]
 * **VVVV**, YYYY.MM.DD, [.pdf](https://github.com/satnet-project/satnet-main/raw/master/doc-rN/satnet-N-TTTT-VVVV-YYYY.MM.DD.pdf)
 
-
+<hr/>
 <div class="footer">
 <center>
 <br/>
