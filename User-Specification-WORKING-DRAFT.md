@@ -555,6 +555,7 @@ These two possibilities are graphically defined in the figures below in this sec
 | USR-IMP-090 | **Use Case Implementation** |
 |             | G-Clients, M-Clients and the N-System shall implement the use cases as defined per section "Use Cases" of this document. |
 
+<hr/>
 <div class="footer">
 <center>
 <br/>
