@@ -24,6 +24,13 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
         <td> <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/></td>
     </tr>
+    <tr>
+        <td>[[Brief Description|Network-Concept]]</td>
+        <td>[[Licensing|Licenses]]</td>
+        <td>[[Coordination|Coordination]]</td>
+        <td>[User Spec (DRAFT-2)](https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf)</td>
+        <td>rtubiopa@calpoly.edu</td>
+    </tr>
 </table>
 
 <hr>
