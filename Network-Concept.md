@@ -11,7 +11,9 @@ For providing these services, the N-System implements the following interfaces:
 
 The following diagram provides a graphical definition of the elements of the network and how they are interconnected with the given interfaces.
 
-![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/wiki/polysat.gs.satnet-NetworkConcept-1.0.png)
+<center>
+<img src="https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png" alt="Network Concept" width="75%" align="middle"/>
+</center>
 
 Authentication, security and communications privacy is implemented by using a secure transport layer for ensuring that a private communications link is established in between G- and M- clients. The registration process of the clients in the cloud N-System is the first step for the secure distribution of keys and certificates along the clients of this network.
 
