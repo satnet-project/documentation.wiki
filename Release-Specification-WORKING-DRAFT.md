@@ -115,11 +115,11 @@ For meeting these objectives, from among all the features given in document [AD-
 
 ## Selected Use Cases
 
-![Registration and configuration, release 1](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-MissionOperationsUseCase-1.0.png)
+![Registration and configuration, mission operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-MissionOperationsUseCase-1.0.png)
 
-![Registration and configuration, release 1](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-GroundStationUseCase-1.0.png)
+![Registration and configuration, ground station operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-GroundStationUseCase-1.0.png)
 
-![Registration and configuration, release 1](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-AssistedOperation-1.0.png)
+![Assisted Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-AssistedOperation-1.0.png)
 
 ## Selected Requirements
 
