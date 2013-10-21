@@ -33,15 +33,6 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
     </tr>
 </table>
 
-<hr>
-
-| Concept | Software | Organization | Documentation | Contact |
-|:-:|:-:|:-:|:-:|:-:|
-| <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/> |
-| [[Brief Description|Network-Concept]] | [[Licensing|Licenses]] | [[Coordination|Coordination]] | [User Spec (DRAFT-2)](https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf) | rtubiopa@calpoly.edu |
-| | | [[Design|Design]] | |  |
-| | | [[Implementation|Implementation]] | | |
-
 </center>
 
 <div class="footer">
