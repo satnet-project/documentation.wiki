@@ -11,10 +11,6 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 | | | [[Design|Design]] | | rtubiopa@calpoly.edu |
 | | | [[Implementation|Implementation]] | | |
 
-<hr>
-
-<img src="https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png" alt="Network Concept" width="75%" align="middle"/>
-
 </center>
 
 <div class="footer">
