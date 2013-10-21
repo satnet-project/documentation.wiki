@@ -5,11 +5,11 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 <center>
 
 <table class="fixed">
-    <col width="200px"/>
-    <col width="200px"/>
-    <col width="200px"/>
-    <col width="200px"/>
-    <col width="200px"/>
+    <col width="175px"/>
+    <col width="175px"/>
+    <col width="175px"/>
+    <col width="175px"/>
+    <col width="175px"/>
     <tr>
         <td>Concept</td>
         <td>Software</td>
