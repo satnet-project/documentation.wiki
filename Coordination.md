@@ -8,6 +8,7 @@
     * Document releases (PDF):
 * Meeting's Minutes
 
+<hr/>
 <div class="footer">
 <center>
 <br/>
