@@ -1,8 +1,11 @@
 # Document Control Data
 
-<!-- %%%%tex:\newpage -->
-<!-- %%%%tex:\subsection{Distribution License} -->
+<!-- %%%%bash:reference='satnet-1-UserSpecification' -->
+<!-- %%%%bash:title='User Specification' -->
+<!-- %%%%bash:issue='DRAFT 2' -->
+
 <!-- %%%%tex:\distributionpage -->
+<!-- %%%%tex:\contactpage -->
 
 ## Change History Log
 
