@@ -11,7 +11,7 @@
     * Document development page: [[satnet-3-SoftwareArchitecture|Software-Architecture-Document-Page]]
     * Document releases (PDF):
 
-
+<hr/>
 <div class="footer">
 <center>
 <br/>
