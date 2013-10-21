@@ -1,5 +1,12 @@
 # Document Control Data
 
+<!-- %%%%var:doc_reference='satnet-2-ReleaseSpecification' -->
+<!-- %%%%var:doc_title='Release Specification' -->
+<!-- %%%%var:doc_issue='1.0 (R1)' -->
+
+<!-- %%%%tex:\distributionpage -->
+<!-- %%%%tex:\contactpage -->
+
 ## Change History Log
 
 <!-- %%%%style:logTable -->
@@ -107,6 +114,12 @@ For meeting these objectives, from among all the features given in document [AD-
 # Features Selection
 
 ## Selected Use Cases
+
+![Registration and configuration, release 1](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-MissionOperationsUseCase-1.0.png)
+
+![Registration and configuration, release 1](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-GroundStationUseCase-1.0.png)
+
+![Registration and configuration, release 1](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-AssistedOperation-1.0.png)
 
 ## Selected Requirements
 
