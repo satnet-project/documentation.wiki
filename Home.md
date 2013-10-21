@@ -7,7 +7,7 @@ The documentation resources for the project can be found structured in the table
 | Network Concept | Software Releases | Organization | Documentation | Contact Info |
 |:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/> | <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/> |
-| [[Brief concept description|Network-Concept]] | Not available. | [[Coordination|Coordination]] | [User Spec (DRAFT-2)](https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf) | Ricardo Tubio-Pardavila |
+| [[Brief concept description|Network-Concept]] | [[Licenses|Licenses]] | [[Coordination|Coordination]] | [User Spec (DRAFT-2)](https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf) | Ricardo Tubio-Pardavila |
 | | | [[Design|Design]] | | rtubiopa@calpoly.edu |
 | | | [[Implementation|Implementation]] | | |
 
