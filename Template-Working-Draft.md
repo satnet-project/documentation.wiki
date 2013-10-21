@@ -80,6 +80,7 @@
 
 <!-- %%%%tex:\newpage -->
 
+<hr/>
 <div class="footer">
 <center>
 <br/>
