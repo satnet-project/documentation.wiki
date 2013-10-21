@@ -19,7 +19,7 @@ Authentication, security and communications privacy is implemented by using a se
 
 For further details on the design and implementation of the system, go to [[Design|Design]].
 
-
+<hr/>
 <div class="footer">
 <center>
 <br/>
