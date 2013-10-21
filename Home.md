@@ -1,8 +1,11 @@
 The **SATNet** network is intended to provide a set of cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
-The documentation and the work of the website and Wiki of the project is released under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
+## Documentation and Source Code Licenses
 
-The source code of the software is released under <a rel="license" href="http://www.apache.org/licenses/LICENSE-2.0.html">Apache 2.0 License</a>.
+* The documentation and the work of the website and Wiki of the project is released under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
+* The source code of the software is released under <a rel="license" href="http://www.apache.org/licenses/LICENSE-2.0.html">Apache 2.0 License</a>.
+
+## Project Structure
 
 The documentation resources for the project can be found structured in the table below.
 
