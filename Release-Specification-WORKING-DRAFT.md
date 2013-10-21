@@ -86,7 +86,21 @@ The contents of this document are applicable for the development of the first re
 
 ## Objectives
 
+The main objective for this software release (R1) is to provide a first software version of a system that permits:
+
+1) Mission Operators registering.
+2) Spacecraft Configuration.
+3) Ground Station Operators registering.
+4) Ground Station Configuration (no need for ASR rules).
+5) Spacecraft remote commanding through scheduled ground stations.
+
+There is also to bear in mind that no security or privacy system is going to be implemented for this software release. This way, this first implementation can focus on providing a set of basic communications features between spacecraft and ground stations.
+
+For meeting these objectives, from among all the features given in document [AD-1], a set of minimum requirements has been selected. This subset of requirements is described in subsections below.
+
 ## Schedule
+
+* The software release R1 shall be completed by mid-December 2013.
 
 <!-- %%%%tex: \newpage -->
 
