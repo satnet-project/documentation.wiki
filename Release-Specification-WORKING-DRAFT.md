@@ -1,8 +1,8 @@
 # Document Control Data
 
-<!-- %%%%var:doc_reference='satnet-2-ReleaseSpecification' -->
+<!-- %%%%var:doc_reference='satnet-2-R1-ReleaseSpecification' -->
 <!-- %%%%var:doc_title='Release Specification' -->
-<!-- %%%%var:doc_issue='DRAFT (R1)' -->
+<!-- %%%%var:doc_issue='DRAFT' -->
 
 <!-- %%%%tex:\distributionpage -->
 <!-- %%%%tex:\contactpage -->
@@ -26,23 +26,14 @@
 | **AD**            | Applicable Document |
 | **G-Client**      | Ground Station Client |
 |                     | Software component of the SATNet network for ground station operators to share their facilities.
-| **G-Client-IF**   | Ground Station Client Interface |
-|                     | Communications interface provided by the SATNet network to the G-Clients. |
-| **G-Operator-UI** | Ground Station Operator User Interface |
-|                     | User interface for ground station operators to access to the services of the SATNet network. |
 | **M-Client**      | Mission Operation Client |
 |                     | Software component of the SATNet network for satellite operators to utilize remote ground station facilities.
-| **M-Client-IF**   | Ground Station Client |
-|                     | Communications interface provided by the SATNet network to the M-Clients. |
 | **N-System**      | Network Communications System |
 |                     | Central cloud-computing based component of the SATNet network for interconnecting G-Client(s) and M-Client(s). |
 | **RD**            | Reference Document |
-| **S-Operator-UI** | Spacecraft Operator User Interface |
 |                     | User interface for spacecraft operators to access to the services of the SATNet network. |
 | **SATNet**        | SATellite Network |
 | **TBC**           | To Be Confirmed |
-| **TBD**           | To Be Determined |
-| **TBW**           | To Be Written |
 
 <!-- %%%%tex:\newpage -->
 <!-- %%%%tex:\subsection{Table of Contents} -->
