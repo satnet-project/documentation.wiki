@@ -108,9 +108,45 @@ The issue 5) defines the direct data messages exchange without the need of a sch
 
 For meeting these objectives, from among all the features given in document [AD-1], a set of minimum requirements has been selected. This subset of requirements is described in subsections below.
 
+<!-- %%%%tex: \newpage -->
+
 ## Schedule
 
-* The software release R1 shall be completed by mid-December 2013.
+The development of this release is structured in the following 3 phases:
+
+* *Initial implementation* and release 1 review:
+    * Finalizes on 15th November 2013.
+    * Objectives:
+        * Review requirements, design and schedule for the release 1.
+        * Start the implementation of the software.
+    * Deliverables:
+        * Documents: satnet-2-ReleaseSpecification-1.0, satnet-3-SoftwareArchitecture-1.0
+* *R1-Integration* implementation:
+    * Finalizes on 6th December 2013.
+    * Objectives:
+        * Update documentation whenever required.
+        * Carry out component-level implementation and testing.
+        * Develop the R1-Integration version of the software. This release must include:
+            * N-System-R1-INTEGRATION: software tested at component level for the N-System.
+            * M-Client-TESTING: software for testing the integration of the N-System.
+            * G-Client-TESTING: software for testing the integration of the N-System.
+    * Deliverables:
+        * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
+        * Software: N-System-R1-INTEGRATION, M-Client-TESTING, G-Client-TESTING
+* *R1-CANDIDATE* implementation:
+    * Finalizes on 22nd December 2013.
+    * Objectives:
+        * Update documentation whenever required.
+        * Carry out component-level implementation and component integration testing.
+        * Develop the R1-CANDIDATE version of the software. This release must include:
+            * N-System-R1-CANDIDATE: software fully tested for the N-System.
+            * M-Client-TESTING: software for testing the N-System.
+            * G-Client-TESTING: software for testing the N-System.
+    * Deliverables:
+        * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
+        * Software: N-System-R1-CANDIDATE, M-Client-TESTING, G-Client-TESTING
+
+The following figure illustrates the roadmap for this software release.
 
 <!-- %%%%tex: \newpage -->
 
