@@ -43,7 +43,6 @@
 | **TBC**           | To Be Confirmed |
 | **TBD**           | To Be Determined |
 | **TBW**           | To Be Written |
-| **UHF**           | Ultra High Frequency |
 
 <!-- %%%%tex:\newpage -->
 <!-- %%%%tex:\subsection{Table of Contents} -->
@@ -66,8 +65,8 @@
 
 | **ID** | **Title**                  | **Reference** | **Author**       | **Issue**    |
 |---|---|---|---|---|
-| RD-00 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
-| RD-01 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
+| RD-0 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
+| RD-1 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
 
 <!-- %%%%tex:\newpage -->
 
@@ -87,15 +86,15 @@ The contents of this document are applicable for the development of the first re
 
 The main objective for this software release (R1) is to provide a first software version of a system that permits:
 
-1) Mission Operators registering.
-2) Spacecraft Configuration.
-3) Ground Station Operators registering.
-4) Ground Station Configuration (no need for ASR rules).
-5) Spacecraft remote commanding through direct matching of compatible ground stations.
+1. Mission Operators registering.
+2. Spacecraft Configuration.
+3. Ground Station Operators registering.
+4. Ground Station Configuration (no need for ASR rules).
+5. Spacecraft remote commanding through direct matching of compatible ground stations.
 
 There is also to bear in mind that no security or privacy system is going to be implemented for this software release. This way, this first implementation can focus on providing a set of basic communications features between spacecraft and ground stations.
 
-The issue 5) defines the direct data messages exchange without the need of a scheduling phase. In this case, the M-Clients must retrieve the list of compatible ground stations that are already connected to the system and, afterwards, start exchanging messages with them without having previously scheduled the usage of this ground station.
+Feature 5 defines the direct data messages exchange without the need of a scheduling phase. In this case, the M-Clients must retrieve the list of compatible ground stations that are already connected to the system and, afterwards, start exchanging messages with them without having previously scheduled the usage of this ground station.
 
 For meeting these objectives, from among all the features given in document [AD-1], a set of minimum requirements has been selected. This subset of requirements is described in subsections below.
 
