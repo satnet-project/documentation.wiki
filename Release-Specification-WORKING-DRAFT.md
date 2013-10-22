@@ -109,16 +109,16 @@ The development of this release is structured in the 3 phases described in the s
 
 <!-- %%%%tex: \newpage -->
 
-### Initial Implementation and Release Review
+### R1-A: Design Review
 
 * Finalizes on 15th November 2013.
 * Objectives:
     * Review requirements, design and schedule for the release 1.
     * Start the implementation of the software.
 * Deliverables:
-    * Documents: satnet-2-ReleaseSpecification-1.0, satnet-3-SoftwareArchitecture-1.0
+    * Documents: satnet-2-R1-ReleaseSpecification, satnet-3-R1-SoftwareArchitecture
 
-### R1-Integration Implementation
+### R1B: Integration
 
 * Finalizes on 6th December 2013.
 * Objectives:
@@ -129,10 +129,11 @@ The development of this release is structured in the 3 phases described in the s
         * M-Client-TESTING: software for testing the integration of the N-System.
         * G-Client-TESTING: software for testing the integration of the N-System.
 * Deliverables:
-    * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
+    * Documents: satnet-2-R1-ReleaseSpecification (update), satnet-3-R1-SoftwareArchitecture (update)
+    * Documents: satnet-4-R1-TestReport (components)
     * Software: N-System-R1-INTEGRATION, M-Client-TESTING, G-Client-TESTING
 
-### R1-CANDIDATE implementation
+### R1-C: Candidate
 
 * Finalizes on 22nd December 2013.
 * Objectives:
@@ -143,8 +144,21 @@ The development of this release is structured in the 3 phases described in the s
         * M-Client-TESTING: software for testing the N-System.
         * G-Client-TESTING: software for testing the N-System.
 * Deliverables:
-    * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
+    * Documents: satnet-4-R1-TestReport (system)
     * Software: N-System-R1-CANDIDATE, M-Client-TESTING, G-Client-TESTING
+
+### R1-D: Operational Testing
+
+* Finalizes on 22nd January 2014.
+* Objectives:
+    * Carry out operational testing with the release candidate software.
+    * Develop the R1-FINAL version of the software. This release must include:
+        * N-System-R1-FINAL: software operationally tested for the N-System.
+        * M-Client-TESTING: software for testing the N-System.
+        * G-Client-TESTING: software for testing the N-System.
+* Deliverables:
+    * Documents: satnet-4-R1-TestReport (system)
+    * Software: N-System-R1-FINAL, M-Client-TESTING, G-Client-TESTING
 
 <!-- %%%%tex: \newpage -->
 
