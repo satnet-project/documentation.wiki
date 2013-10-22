@@ -24,9 +24,6 @@
 | | |
 |:-:|---|
 | **AD**            | Applicable Document |
-| **API**           | Application Programming Interface |
-| **ASR**           | Availability and Scheduling Rules |
-|                     | Set of rules that define the availability and scheduling for sharing a given ground station. |
 | **G-Client**      | Ground Station Client |
 |                     | Software component of the SATNet network for ground station operators to share their facilities.
 | **G-Client-IF**   | Ground Station Client Interface |
@@ -39,16 +36,10 @@
 |                     | Communications interface provided by the SATNet network to the M-Clients. |
 | **N-System**      | Network Communications System |
 |                     | Central cloud-computing based component of the SATNet network for interconnecting G-Client(s) and M-Client(s). |
-| **Non-SCS**       | Non-Scheduled Communications Service |
-|                     | Communications service provided by the SATNet network for permitting ground stations to store data received without previous request by spacecraft operators. |
-| **Pre-SCS**       | Pre-Scheduled Communications Service |
-|                     | Communications service provided by the SATNet network for enabling the data messages exchange between spacecraft operators and ground stations. |
 | **RD**            | Reference Document |
 | **S-Operator-UI** | Spacecraft Operator User Interface |
 |                     | User interface for spacecraft operators to access to the services of the SATNet network. |
 | **SATNet**        | SATellite Network |
-| **SOR**           | Spacecraft Operation Request |
-|                     | Request placed on the N-System by satellite operators for requesting the utilization of certain ground stations. |
 | **TBC**           | To Be Confirmed |
 | **TBD**           | To Be Determined |
 | **TBW**           | To Be Written |
@@ -112,41 +103,48 @@ For meeting these objectives, from among all the features given in document [AD-
 
 ## Schedule
 
-The development of this release is structured in the following 3 phases:
+The development of this release is structured in the 3 phases described in the sections below. The following figure describes the roadmap for this release.
 
-* *Initial implementation* and release 1 review:
-    * Finalizes on 15th November 2013.
-    * Objectives:
-        * Review requirements, design and schedule for the release 1.
-        * Start the implementation of the software.
-    * Deliverables:
-        * Documents: satnet-2-ReleaseSpecification-1.0, satnet-3-SoftwareArchitecture-1.0
-* *R1-Integration* implementation:
-    * Finalizes on 6th December 2013.
-    * Objectives:
-        * Update documentation whenever required.
-        * Carry out component-level implementation and testing.
-        * Develop the R1-Integration version of the software. This release must include:
-            * N-System-R1-INTEGRATION: software tested at component level for the N-System.
-            * M-Client-TESTING: software for testing the integration of the N-System.
-            * G-Client-TESTING: software for testing the integration of the N-System.
-    * Deliverables:
-        * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
-        * Software: N-System-R1-INTEGRATION, M-Client-TESTING, G-Client-TESTING
-* *R1-CANDIDATE* implementation:
-    * Finalizes on 22nd December 2013.
-    * Objectives:
-        * Update documentation whenever required.
-        * Carry out component-level implementation and component integration testing.
-        * Develop the R1-CANDIDATE version of the software. This release must include:
-            * N-System-R1-CANDIDATE: software fully tested for the N-System.
-            * M-Client-TESTING: software for testing the N-System.
-            * G-Client-TESTING: software for testing the N-System.
-    * Deliverables:
-        * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
-        * Software: N-System-R1-CANDIDATE, M-Client-TESTING, G-Client-TESTING
+![Release 1 roadmap](https://raw.github.com/satnet-project/satnet-main/master/diagrams/Roadmaps/png/satnet-R1-Roadmap-1.0.png)
 
-The following figure illustrates the roadmap for this software release.
+<!-- %%%%tex: \newpage -->
+
+### Initial Implementation and Release Review
+
+* Finalizes on 15th November 2013.
+* Objectives:
+    * Review requirements, design and schedule for the release 1.
+    * Start the implementation of the software.
+* Deliverables:
+    * Documents: satnet-2-ReleaseSpecification-1.0, satnet-3-SoftwareArchitecture-1.0
+
+### R1-Integration Implementation
+
+* Finalizes on 6th December 2013.
+* Objectives:
+    * Update documentation whenever required.
+    * Carry out component-level implementation and testing.
+    * Develop the R1-Integration version of the software. This release must include:
+        * N-System-R1-INTEGRATION: software tested at component level for the N-System.
+        * M-Client-TESTING: software for testing the integration of the N-System.
+        * G-Client-TESTING: software for testing the integration of the N-System.
+* Deliverables:
+    * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
+    * Software: N-System-R1-INTEGRATION, M-Client-TESTING, G-Client-TESTING
+
+### R1-CANDIDATE implementation
+
+* Finalizes on 22nd December 2013.
+* Objectives:
+    * Update documentation whenever required.
+    * Carry out component-level implementation and component integration testing.
+    * Develop the R1-CANDIDATE version of the software. This release must include:
+        * N-System-R1-CANDIDATE: software fully tested for the N-System.
+        * M-Client-TESTING: software for testing the N-System.
+        * G-Client-TESTING: software for testing the N-System.
+* Deliverables:
+    * Documents: satnet-2-ReleaseSpecification-1.1 (TBC), satnet-3-SoftwareArchitecture-1.1 (TBC)
+    * Software: N-System-R1-CANDIDATE, M-Client-TESTING, G-Client-TESTING
 
 <!-- %%%%tex: \newpage -->
 
