@@ -105,7 +105,7 @@ For meeting these objectives, from among all the features given in document [AD-
 
 The development of this release is structured in the 3 phases described in the sections below. The following figure describes the roadmap for this release.
 
-![Release 1 roadmap](https://raw.github.com/satnet-project/satnet-main/master/diagrams/Roadmaps/png/satnet-R1-Roadmap-1.0.png)
+![Release 1 roadmap](https://raw.github.com/satnet-project/satnet-main/master/diagrams/Roadmaps/png/satnet-R1-Roadmap.png)
 
 <!-- %%%%tex: \newpage -->
 
