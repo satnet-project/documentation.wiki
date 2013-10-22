@@ -78,6 +78,8 @@
 | RD-00 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
 | RD-01 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
 
+<!-- %%%%tex:\newpage -->
+
 ## Object & Scope
 
 The object of this document is to contain a selection of the features defined in document [AD-01] which must be implemented for the release 1 of the software.
@@ -98,9 +100,11 @@ The main objective for this software release (R1) is to provide a first software
 2) Spacecraft Configuration.
 3) Ground Station Operators registering.
 4) Ground Station Configuration (no need for ASR rules).
-5) Spacecraft remote commanding through scheduled ground stations.
+5) Spacecraft remote commanding through direct matching of compatible ground stations.
 
 There is also to bear in mind that no security or privacy system is going to be implemented for this software release. This way, this first implementation can focus on providing a set of basic communications features between spacecraft and ground stations.
+
+The issue 5) defines the direct data messages exchange without the need of a scheduling phase. In this case, the M-Clients must retrieve the list of compatible ground stations that are already connected to the system and, afterwards, start exchanging messages with them without having previously scheduled the usage of this ground station.
 
 For meeting these objectives, from among all the features given in document [AD-1], a set of minimum requirements has been selected. This subset of requirements is described in subsections below.
 
@@ -145,8 +149,6 @@ This is the typical remote spacecraft operation with no security or privacy mech
     * Registration: USR-SRV-020, USR-SRV-050, USR-SRV-060, USR-SRV-070
     * Configuration (1): USR-SRV-080, USR-SRV-090, USR-SRV-100, USR-SRV-110
     * Configuration (2): USR-SRV-120
-    * Assisted Scheduling (1): USR-SRV-170, USR-SRV-180, USR-SRV-190, USR-SRV-200
-    * Assisted Scheduling (2): USR-SRV-240, USR-SRV-250
     * Assisted Communications: USR-SRV-320, USR-SRV-350, USR-SRV-360
 * Implementation Requirements
     * USR-IMP-010, USR-IMP-030, USR-IMP-050, USR-IMP-090
