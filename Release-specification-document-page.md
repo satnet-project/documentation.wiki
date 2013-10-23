@@ -7,7 +7,7 @@
 ###  Document Issues
 
 * Current [[Working Draft|Release-Specification-WORKING-DRAFT]]
-* **VVVV**, YYYY.MM.DD, [.pdf]()
+* **DRAFT**, 2013.10.22, [satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.22.pdf]()
 
 <hr/>
 <div class="footer">
