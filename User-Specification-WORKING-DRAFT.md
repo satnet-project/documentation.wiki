@@ -15,6 +15,7 @@
 |---|---|---|---|
 | 2013.10.08 | DRAFT1 | Ricardo Tubio | Initial DRAFT version. |
 | 2013.10.16 | DRAFT2 | Several authors. | Internal Polysat review. |
+| 2013.10.22 | DRAFT | Ricardo Tubio | Minor changes and typo corrections. |
 
 <!-- %%%%tex:\newpage -->
 
@@ -68,7 +69,7 @@
 
 | **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
-| AD-00 | SATNet Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| AD-0 | SATNet Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
 
 ## Reference Documents
 
@@ -76,11 +77,11 @@
 
 | **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
-| RD-00 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
-| RD-01 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
-| RD-02 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
-| RD-03 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
-| RD-04 | www.genso.org | GENSO | N/A |
+| RD-0 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
+| RD-1 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
+| RD-2 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
+| RD-3 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
+| RD-4 | www.genso.org | GENSO | N/A |
 
 <!-- %%%%tex:\newpage -->
 
