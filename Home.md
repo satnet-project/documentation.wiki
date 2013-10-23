@@ -35,7 +35,7 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
         <td></td>
         <td>[[Roadmap|Roadmap]]</td>
         <td>[[Design|Design]]</td>
-        <td></td>
+        <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.22.pdf">R1 Spec (DRAFT)</a></td>
         <td></td>
     </tr>
     <tr>
