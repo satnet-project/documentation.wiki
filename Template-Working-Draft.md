@@ -1,5 +1,12 @@
 # Document Control Data
 
+<!-- %%%%var:doc_reference='satnet-2-R1-ReleaseSpecification' -->
+<!-- %%%%var:doc_title='Release Specification' -->
+<!-- %%%%var:doc_issue='DRAFT' -->
+
+<!-- %%%%tex:\distributionpage -->
+<!-- %%%%tex:\contactpage -->
+
 ## Change History Log
 
 <!-- %%%%style:logTable -->
