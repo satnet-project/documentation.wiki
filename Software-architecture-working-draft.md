@@ -91,6 +91,22 @@ The object of this document is to provide a software architecture for meeting th
 
 The contents of this document apply during the development phase of the phase 1 for the software.
 
+# Network Architecture
+
+## Network Components
+
+### N-System Architecture
+
+### G-Client Architecture
+
+### M-Client Architecture
+
+## Interaction
+
+## Interfaces
+
+# Integration and Verification
+
 # Annex A: RPC technologies comparison
 
 The object of this annex is to provide a comparison of the main RPC technologies available nowadays that meet the following requirements:
@@ -148,8 +164,6 @@ _ZeroMQ_ is a very fast protocol for data messaging in between nodes of a distri
 _gevents_ is neither a RPC library, nor a message exchanging system: is a very fast and light libevent adaptation to Python that permits the execution of concurrent Greenlets, as a response to the events detected on an underneath socket connection. This way, the usage of such a technology would involve either to impose the usage of Python as network clients (for re-using the same gevents based library both on clients and servers), or to carry out an independent development on the client-side.
 
 _Twisted with AMP_ permits a fast events based development and has support for multiple languages. It has a good performance (see link [Twisted benchmarks](http://nichol.as/asynchronous-servers-in-python)), good support and documentation. It only lacks of some flexibility when it comes to select the serialization and RPC protocol, and it might be hard to use in embedded systems with few hardware resources.
-
-<!-- %%%%tex:\newpage -->
 
 <hr/>
 <div class="footer">
