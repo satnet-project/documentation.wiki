@@ -109,8 +109,8 @@ As per the requirements of the architecture proposed for this first software rel
 
 ## Comparison Table
 
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | | | | | | | | | |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | | | | | | | | | |
 
 <!-- %%%%tex:\newpage -->
