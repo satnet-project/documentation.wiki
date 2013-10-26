@@ -158,21 +158,17 @@ The development of this release is structured in the 3 phases described in the s
 
 ## Selected Use Cases
 
-### Management Services
+### Management and Scheduling Services
 
 These are the very simple management services that will permit the registration of new software clients in the system. In addition, it will also permit the configuration of spacecraft and ground stations.
+
+The usage of the simple booking service for scheduling is also illustrated in the figures below.
 
 ![Registration and configuration, mission operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-MissionOperationsUseCase-1.0.png)
 
 ![Registration and configuration, ground station operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-GroundStationUseCase-1.0.png)
 
 <!-- %%%%tex: \newpage -->
-
-### Ground Stations Simple Reservation
-
-For the first release, no scheduling service is to be implemented due to the complexity that such implementation involves: spacecraft orbit simulation, simulation of ground stations tracking, update in accordance to latests TLE's... etc. Therefore, a simple "I want this ground station during this slot" reservation mechanism is to be implemented. In this reservations, the N-System will reserve the utilization of the ground stations during the requested slots and will show to the Ground Station Operators the slots on which their facilities must be connected to the network.
-
-![Slot Reservation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-SlotReservation-1.0.png)
 
 ### Typical Remote Spacecraft Operation
 
