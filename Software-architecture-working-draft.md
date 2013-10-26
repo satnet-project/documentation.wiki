@@ -111,7 +111,22 @@ As per the requirements of the architecture proposed for this first software rel
 
 | | | | | | | | | |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| | | | | | | | | |
+|             | Latest  | Docs   | Transp. | Serial.      | Sec. | Compl. | Sym. | Lang.  |
+| xmlrpclib   | Py3x    | Py3x   | HTTP    | XML          | TLS  | Low    | No   | ?      |
+| json-symm   | >2y     | Poor   | TCP     | JSON-RPC     | TLS  | Low    | Yes  | ?      |
+| json-rpclib | (dev)   | Poor   | HTTP    | JSON-RPC     | TLS  | Low    | No   | ?      |
+| django-jrpc | Django  | Django | HTTP    | JSON-RPC     | TLS  | Low    | No   | ?      |
+| gevents     | 2012/09 | Fair   | TCP     | Agnostic     | TLS  | High   | -    | Python |
+| RPyC        | 2012/12 | Fair   | TCP     | Own          | TLS(*1) | Med.| Yes  | Python |
+| Pythomnic3k | 2012/08 | Fair   | TCP     | Many         | TLS  | Med.   | Yes  | Python |
+| Twisted AMP | 2013/06 | Good   | TCP     | AMP          | TLS  | Low    | Yes  | Many   |
+| txjsonrpc   | >1y     | Poor   | Twisted | JSON-RPC     | TLS  | Low    | Yes  | Many   |
+| ZeroMQ      | 2013/10 | Good   | TCP     | Agnostic     | No   | High   | -    | Many   |
+| ZeroRPC     | (dev)   | Fair   | ZeroMQ  | MessagePack  | No   | Low    | No   | Python |
+| Spyne       | 2013/07 | Fair   | ZeroMQ  | Many         | No   | Low    | No   | Python |
+
+
+(*1) TLS support for RPyC is based in a no-longer supported Python library.
 
 <!-- %%%%tex:\newpage -->
 
