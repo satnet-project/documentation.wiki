@@ -13,7 +13,7 @@
 
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
-| 2013.10.21 | DRAFT | Ricardo Tubio | Initial version for release 1. |
+| 2013.10.26 | DRAFT | Ricardo Tubio | Initial version for release 1. |
 
 <!-- %%%%tex:\newpage -->
 
@@ -85,7 +85,9 @@ The main objective for this software release (R1) is to provide a first software
 
 There is also to bear in mind that no security or privacy system is going to be implemented for this software release. This way, this first implementation can focus on providing a set of basic communications features between spacecraft and ground stations.
 
-Feature 5 defines the direct data messages exchange without the need of a scheduling phase. In this case, the M-Clients must retrieve the list of compatible ground stations that are already connected to the system and, afterwards, start exchanging messages with them without having previously scheduled the usage of this ground station.
+This first release will implement a very simple booking system for clients to directly make a reservation on the compatible ground stations that they required. This is more or less the definition for the scheduling services described in [AD-1], but the difference is that the N-System must not check whether the ground station will contact the spacecraft of the mission operator. Therefore, the planning and contact simulation for a given spacecraft is a task up to the spacecraft operators.
+
+Feature 5 defines the direct data messages exchange after booking the remote utilization of a given ground station. In this case, M-Clients will start sending messages to the N-System, using as destination address the identifier of the ground station that they had previously booked. In case the ground station is not available or the booked operation sloted has not started yet, the N-System will report an error to this communication attempt. This protocol shall be defined in detail in docuemnt [AD-3].
 
 For meeting these objectives, from among all the features given in document [AD-1], a set of minimum requirements has been selected. This subset of requirements is described in subsections below.
 
@@ -193,6 +195,7 @@ This is the typical remote spacecraft operation with no security or privacy mech
     * Registration: USR-SRV-020, USR-SRV-050, USR-SRV-060, USR-SRV-070
     * Configuration (1): USR-SRV-080, USR-SRV-090, USR-SRV-100, USR-SRV-110
     * Configuration (2): USR-SRV-120
+    * Scheduling: a new easy scheduling service for simple booking shall be defined in [AD-3].
     * Assisted Communications: USR-SRV-320, USR-SRV-350, USR-SRV-360
 * Implementation Requirements
     * USR-IMP-010, USR-IMP-030, USR-IMP-050, USR-IMP-090
