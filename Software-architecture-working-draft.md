@@ -109,18 +109,29 @@ As per the requirements of the architecture proposed for this first software rel
 
 ## Comparison Table
 
-| Protocol | Latest  | Support  | Transport | Serialization | Security | Complexity | Symmetry | Languages |
+In the following table, a comparison of some of the RPC/messaging systems available is shown. The following is a list with the definition of some terms that, in the opinion of the author, required of a previous definition:
+
+* Latest: the date for the latest *stable* available release.
+    * (dev) means under development.
+    * Py3x means that is part of the library distributed together with Python 3.x.
+    * Django means that is part of the Django Web Framework.
+    * >Xy means that the latest available release was made more than X years ago.
+* Support: this term refers to the support in terms of documentation and other resources available for carrying out a development with this technology.
+* Complexity: estimation of how complex would it be to develop the required system with this technology.
+* Symmetry: evaluates whether the initial connection made by a client can be utilized for exchanging messages in both directions without the need of creating a new connection.
+
+| Protocol | Latest  | Support  | Transport | Marshalling | Security | Complexity | Symmetry | Languages |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | xmlrpclib   | Py3x    | Py3x   | HTTP    | XML          | TLS  | Low    | No   | ?      |
 | json-symm   | >2y     | Poor   | TCP     | JSON-RPC     | TLS  | Low    | Yes  | ?      |
 | json-rpclib | (dev)   | Poor   | HTTP    | JSON-RPC     | TLS  | Low    | No   | ?      |
 | django-jrpc | Django  | Django | HTTP    | JSON-RPC     | TLS  | Low    | No   | ?      |
-| gevents     | 2012/09 | Fair   | TCP     | Agnostic     | TLS  | High   | -    | Python |
+| gevents     | 2012/09 | Fair   | TCP     | Agnostic     | TLS  | High   | Yes  | Python |
 | RPyC        | 2012/12 | Fair   | TCP     | Own          | TLS(*1) | Med.| Yes  | Python |
 | Pythomnic3k | 2012/08 | Fair   | TCP     | Many         | TLS  | Med.   | Yes  | Python |
 | Twisted AMP | 2013/06 | Good   | TCP     | AMP          | TLS  | Low    | Yes  | Many   |
 | txjsonrpc   | >1y     | Poor   | Twisted | JSON-RPC     | TLS  | Low    | Yes  | Many   |
-| ZeroMQ      | 2013/10 | Good   | TCP     | Agnostic     | No   | High   | -    | Many   |
+| ZeroMQ      | 2013/10 | Good   | TCP     | Agnostic     | No   | High   | Yes  | Many   |
 | ZeroRPC     | (dev)   | Fair   | ZeroMQ  | MessagePack  | No   | Low    | No   | Python |
 | Spyne       | 2013/07 | Fair   | ZeroMQ  | Many         | No   | Low    | No   | Python |
 
@@ -132,11 +143,11 @@ In accordance with the table above, the only protocol stack that meets the requi
 
 The optimal solution would be a RPC protocol that is transport agnostic (or, at least, that it could use TLS/SSL TCP sockets), serialization agnostic (or, at least, that it supported the usage of light and fast serialization libraries like MessagePack) and capable of sending requests to/from clients through a single connection established by the remote client (NAT/firewall issues).
 
-__ZeroMQ__ is a very fast protocol for data messaging in between nodes of a distributed system. It supports sending messages through a socket-like programming interface and is capable of exchanging this information across multiple different topologies. However, it lacks of a method for Remote Procedure Calls and, therefore, it would involve the implementation of a custom messaging system with any of the available serialization libraries. Besides, it does not support encryption by October 2013.
+_ZeroMQ_ is a very fast protocol for data messaging in between nodes of a distributed system. It supports sending messages through a socket-like programming interface and is capable of exchanging this information across multiple different topologies. However, it lacks of a method for Remote Procedure Calls and, therefore, it would involve the implementation of a custom messaging system with any of the available serialization libraries. Besides, it does not support encryption by October 2013.
 
-__gevents__ is neither a RPC library, nor a message exchanging system: is a very fast and light libevent adaptation to Python that permits the execution of concurrent Greenlets, as a response to the events detected on an underneath socket connection. This way, the usage of such a technology would involve either to impose the usage of Python as network clients (for re-using the same gevents based library both on clients and servers), or to carry out an independent development on the client-side.
+_gevents_ is neither a RPC library, nor a message exchanging system: is a very fast and light libevent adaptation to Python that permits the execution of concurrent Greenlets, as a response to the events detected on an underneath socket connection. This way, the usage of such a technology would involve either to impose the usage of Python as network clients (for re-using the same gevents based library both on clients and servers), or to carry out an independent development on the client-side.
 
-__Twisted with AMP__ permits a fast events based development and has support for multiple languages. It has a good performance (see link [Twisted benchmarks](http://nichol.as/asynchronous-servers-in-python)), good support and documentation. It only lacks of some flexibility when it comes to select the serialization and RPC protocol, and it might be hard to use in embedded systems with few hardware resources.
+_Twisted with AMP_ permits a fast events based development and has support for multiple languages. It has a good performance (see link [Twisted benchmarks](http://nichol.as/asynchronous-servers-in-python)), good support and documentation. It only lacks of some flexibility when it comes to select the serialization and RPC protocol, and it might be hard to use in embedded systems with few hardware resources.
 
 <!-- %%%%tex:\newpage -->
 
