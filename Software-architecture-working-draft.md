@@ -126,6 +126,18 @@ As per the requirements of the architecture proposed for this first software rel
 
 (*1) TLS support for RPyC is based in a no-longer supported Python library.
 
+## Result: Twisted AMP
+
+In accordance with the table above, the only protocol stack that meets the requirements imposed is **Twisted AMP**. The author of the analysis would like to notice that it is quite difficult to find out a bidirectional RPC protocol that has not been oriented to be used in the MVC model for web applications. Therefore, a task that beforehand could seem simple, became a big comparison and documentation effort on the different alternatives available nowadays. 
+
+The optimal solution would be a RPC protocol that is transport agnostic (or, at least, that it could use TLS/SSL TCP sockets), serialization agnostic (or, at least, that it supported the usage of light and fast serialization libraries like MessagePack) and capable of sending requests to/from clients through a single connection established by the remote client (NAT/firewall issues).
+
+__ZeroMQ__ is a very fast protocol for data messaging in between nodes of a distributed system. It supports sending messages through a socket-like programming interface and is capable of exchanging this information across multiple different topologies. However, it lacks of a method for Remote Procedure Calls and, therefore, it would involve the implementation of a custom messaging system with any of the available serialization libraries. Besides, it does not support encryption by October 2013.
+
+__gevents__ is neither a RPC library, nor a message exchanging system: is a very fast and light libevent adaptation to Python that permits the execution of concurrent Greenlets, as a response to the events detected on an underneath socket connection. This way, the usage of such a technology would involve either to impose the usage of Python as network clients (for re-using the same gevents based library both on clients and servers), or to carry out an independent development on the client-side.
+
+__Twisted with AMP__ permits a fast events based development and has support for multiple languages. It has a good performance (see link [Twisted benchmarks](http://nichol.as/asynchronous-servers-in-python)), good support and documentation. It only lacks of some flexibility when it comes to select the serialization and RPC protocol, and it might be hard to use in embedded systems with few hardware resources.
+
 <!-- %%%%tex:\newpage -->
 
 <hr/>
