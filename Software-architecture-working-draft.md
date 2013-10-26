@@ -1,0 +1,126 @@
+# Document Control Data
+
+<!-- %%%%var:doc_reference='satnet-3-R1-SoftwareArchitecture' -->
+<!-- %%%%var:doc_title='R1 Software Architecture' -->
+<!-- %%%%var:doc_issue='DRAFT' -->
+
+<!-- %%%%tex:\distributionpage -->
+<!-- %%%%tex:\contactpage -->
+
+## Change History Log
+
+<!-- %%%%style:logTable -->
+
+| **Date** | **Revision** | **Author** | **Description of Changes** |
+|---|---|---|---|
+| 2013.10.28 | DRAFT | rtubiopa@calpoly.edu | Initial edition |
+
+<!-- %%%%tex:\newpage -->
+
+## List of Acronyms
+
+<!-- %%%%style:reqTable -->
+
+| | |
+|:-:|---|
+| **AD**            | Applicable Document |
+| **API**           | Application Programming Interface |
+| **ASR**           | Availability and Scheduling Rules |
+|                     | Set of rules that define the availability and scheduling for sharing a given ground station. |
+| **G-Client**      | Ground Station Client |
+|                     | Software component of the SATNet network for ground station operators to share their facilities.
+| **G-Client-IF**   | Ground Station Client Interface |
+|                     | Communications interface provided by the SATNet network to the G-Clients. |
+| **G-Operator-UI** | Ground Station Operator User Interface |
+|                     | User interface for ground station operators to access to the services of the SATNet network. |
+| **ISP** | Internet Service Provider |
+| **M-Client**      | Mission Operation Client |
+|                     | Software component of the SATNet network for satellite operators to utilize remote ground station facilities.
+| **M-Client-IF**   | Ground Station Client |
+|                     | Communications interface provided by the SATNet network to the M-Clients. |
+| **N-System**      | Network Communications System |
+|                     | Cloud-computing based component of the SATNet network for interconnecting G-Client(s) and M-Client(s). |
+| **Non-SCS**       | Non-Scheduled Communications Service |
+|                     | Communications service provided by the SATNet network for permitting ground stations to store data received without previous request by spacecraft operators. |
+| **Pre-SCS**       | Pre-Scheduled Communications Service |
+|                     | Communications service provided by the SATNet network for enabling the data messages exchange between spacecraft operators and ground stations. |
+| **RD**            | Reference Document |
+| **S-Operator-UI** | Spacecraft Operator User Interface |
+|                     | User interface for spacecraft operators to access to the services of the SATNet network. |
+| **SATNet**        | SATellite Network |
+| **SOR**           | Spacecraft Operation Request |
+|                     | Request placed on the N-System by satellite operators for requesting the utilization of certain ground stations. |
+| **TBC**           | To Be Confirmed |
+| **TBD**           | To Be Determined |
+| **TBW**           | To Be Written |
+| **UHF**           | Ultra High Frequency |
+
+<!-- %%%%tex:\newpage -->
+<!-- %%%%tex:\subsection{Table of Contents} -->
+<!-- %%%%tex:\tableofcontents -->
+
+<!-- %%%%tex:\newpage -->
+
+## Applicable Documents
+
+<!-- %%%%style:docTable -->
+
+| **ID** | **Title** | **Reference** | **Author** | **Issue** |
+|---|---|---|---|---|
+| AD-0 | Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| AD-1 | User Specification | satnet-1-UserSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
+| AD-2 | R1 Release Specification | satnet-2-R1-ReleaseSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
+
+## Reference Documents
+
+<!-- %%%%style:docTable -->
+
+| **ID** | **Title** | **Reference** | **Author** | **Issue** |
+|---|---|---|---|---|
+| RD-0 | Space Engineering - System Engineering General Requirements | ECSS-E-ST-10C | ECSS - www.ecss.nl | C |
+| RD-1 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
+| RD-2 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
+| RD-3 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
+| RD-4 | UML Specification | http://www.omg.org/spec/UML/ | www.omg.org | 2.4.1 |
+
+<!-- %%%%tex:\newpage -->
+
+## Object & Scope
+
+The object of this document is to provide a software architecture for meeting the objectives of the release 1, as per document AD-2 (R1). Therefore, this document must include a clear definition of the software components that the software for the release 1 must be composed of, together with the main requirements for the development methodology to be used. All implementation decisions made along this document must be dully justified.
+
+The contents of this document apply during the development phase of the phase 1 for the software.
+
+# Annex A: RPC technologies comparison
+
+The object of this annex is to provide a comparison of the main RPC technologies available nowadays that meet the following requirements:
+
+1. Support for C and Python programming languages is mandatory.
+2. Support authentication and ciphering suites for establishing a secure communications channel.
+3. Provide a bidirectional communications channel for RPC commands to be invoked, through the same TCP connection.
+    * Server is not required to establish a new connection to the client for invoking a remote procedure that is hosted at client's machine.
+4. The communications protocol is based on a simple TCP transport layer.
+    * This ensures a small overhead that usually occurs when utilizing much more complex communication stacks like HTTP/TCP or similar.
+5. Serialization must be fast and efficient.
+
+As per the requirements of the architecture proposed for this first software release, the RPC framework required must be capable of directly invoking the methods of the models library to be developed under Django for accessing the database.
+
+<!-- %%%%tex:\newpage -->
+
+## Comparison Table
+
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| | | | | | | | | |
+| | | | | | | | | |
+
+<!-- %%%%tex:\newpage -->
+
+<hr/>
+<div class="footer">
+<center>
+<br/>
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png"/>
+<br/>
+</a>This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
+</center>
+</div>
