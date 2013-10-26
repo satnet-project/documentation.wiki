@@ -109,9 +109,8 @@ As per the requirements of the architecture proposed for this first software rel
 
 ## Comparison Table
 
-| | | | | | | | | |
+| Protocol | Latest  | Documentation  | Transport | Serialization | Security | Complexity | Symmetry | Languages |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|             | Latest  | Docs   | Transp. | Serial.      | Sec. | Compl. | Sym. | Lang.  |
 | xmlrpclib   | Py3x    | Py3x   | HTTP    | XML          | TLS  | Low    | No   | ?      |
 | json-symm   | >2y     | Poor   | TCP     | JSON-RPC     | TLS  | Low    | Yes  | ?      |
 | json-rpclib | (dev)   | Poor   | HTTP    | JSON-RPC     | TLS  | Low    | No   | ?      |
@@ -124,7 +123,6 @@ As per the requirements of the architecture proposed for this first software rel
 | ZeroMQ      | 2013/10 | Good   | TCP     | Agnostic     | No   | High   | -    | Many   |
 | ZeroRPC     | (dev)   | Fair   | ZeroMQ  | MessagePack  | No   | Low    | No   | Python |
 | Spyne       | 2013/07 | Fair   | ZeroMQ  | Many         | No   | Low    | No   | Python |
-
 
 (*1) TLS support for RPyC is based in a no-longer supported Python library.
 
