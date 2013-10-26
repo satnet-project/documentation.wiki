@@ -109,7 +109,7 @@ As per the requirements of the architecture proposed for this first software rel
 
 ## Comparison Table
 
-| Protocol | Latest  | Documentation  | Transport | Serialization | Security | Complexity | Symmetry | Languages |
+| Protocol | Latest  | Support  | Transport | Serialization | Security | Complexity | Symmetry | Languages |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | xmlrpclib   | Py3x    | Py3x   | HTTP    | XML          | TLS  | Low    | No   | ?      |
 | json-symm   | >2y     | Poor   | TCP     | JSON-RPC     | TLS  | Low    | Yes  | ?      |
