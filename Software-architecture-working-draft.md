@@ -136,6 +136,8 @@ In the following table, a comparison of some of the RPC/messaging systems availa
 * Complexity: estimation of how complex would it be to develop the required system with this technology.
 * Symmetry: evaluates whether the initial connection made by a client can be utilized for exchanging messages in both directions without the need of creating a new connection.
 
+<!-- %%%%style:compTable -->
+
 | Protocol | Latest  | Support  | Transport | Marshalling | Security | Complexity | Symmetry | Languages |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | xmlrpclib   | Py3x    | Py3x   | HTTP    | XML          | TLS  | Low    | No   | ?      |
