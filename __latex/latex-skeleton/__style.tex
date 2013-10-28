@@ -34,6 +34,7 @@
 \usepackage{etoolbox}
 \usepackage{tabularx}
 \usepackage{gensymb}
+\usepackage{rotating}
 
 \numberwithin{equation}{section}
 \AtBeginEnvironment{array}{\renewcommand\arraystretch{1.75}}
@@ -170,6 +171,29 @@
 	    \nopagebreak
 	\end{longtable}
     \end{small}
+}
+
+\newenvironment{sideTable9}
+{
+	\newpage
+    \begin{small}
+	\centering
+	\sffamily
+	\renewcommand\arraystretch{1.5}
+	\setlength{\abovecaptionskip}{15pt}
+	\setlength{\belowcaptionskip}{0pt}
+	\begin{sidewaystable}
+	\begin{longtable}{|p{0.09\textwidth}|p{0.09\textwidth}|p{0.09\textwidth}|p{0.09\textwidth}|p{0.09\textwidth}|p{0.09\textwidth}|p{0.09\textwidth}|p{0.09\textwidth}|p{0.09\textwidth}|}
+	    \thline
+}
+{
+	    \nopagebreak
+	    \thline
+	    \nopagebreak
+	\end{longtable}
+    \end{sidewaystable}
+    \end{small}
+	\newpage
 }
 
 \newcommand{\req}[3]
