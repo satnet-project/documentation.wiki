@@ -32,7 +32,7 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
         <td><a href="mailto:rtubiopa@calpoly.edu">Ricardo Tubio</a></td>
     </tr>
     <tr>
-        <td></td>
+        <td>[[R1 Architecture|R1-Architecture]]</td>
         <td>[[Roadmap|Roadmap]]</td>
         <td>[[Design|Design]]</td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf">R1 Spec (DRAFT)</a></td>
