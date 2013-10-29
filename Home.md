@@ -16,7 +16,7 @@ The project will be composed of a **general documentation** that acts as a backb
     <col width="175px"/>
 
     <tr>
-        <td/>
+        <td rowspan="2"/>
         <td><center><b>Concept</b></center></td>
         <td><center>[[Coordination|Coordination]]</center></td>
         <td><center>[[Design|Design]]</center></td>
