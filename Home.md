@@ -33,22 +33,21 @@ The project will be composed of a **general documentation** that acts as a backb
     <tr>
         <td rowspan="3">General</td>
         <td>[[Network|Network-Concept]]</td>
-        <td>[[Licensing|Licenses]]</td>
-        <td>[[Roadmap|Roadmap]]
-        </td>
+        <td></td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf">User Spec (DRAFT)</a></td>
+        <td></td>
         <td><a href="mailto:rtubiopa@calpoly.edu">Ricardo Tubio</a></td>
     </tr>
     <tr>
         <td></td>
-        <td></td>
+        <td>[[Roadmap|Roadmap]]</td>
         <td></td>
         <td></td>
         <td><a href="mailto:jpuigsua@calpoly.edu">Jordi Puig</a></td>
     </tr>
     <tr>
         <td></td>
-        <td></td>
+        <td>[[Licensing|Licenses]]</td>
         <td></td>
         <td></td>
         <td><a href="mailto:bellardo@calpoly.edu">John Bellardo</a></td>
@@ -57,8 +56,8 @@ The project will be composed of a **general documentation** that acts as a backb
         <td>Release 1</td>
         <td>[[Architecture|R1-Architecture]]</td>
         <td/>
-        <td/>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf">R1 Spec (DRAFT)</a></td>
+        <td/>
         <td/>
     </tr>
 </table>
