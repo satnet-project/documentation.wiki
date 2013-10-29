@@ -40,7 +40,6 @@ The project will be composed of a **general documentation** that acts as a backb
         <td><a href="mailto:rtubiopa@calpoly.edu">Ricardo Tubio</a></td>
     </tr>
     <tr>
-        <td rowspan="2"><center><b>Concept</b></center></td>
         <td>[[R1 Architecture|R1-Architecture]]</td>
         <td></td>
         <td>[[Design|Design]]</td>
