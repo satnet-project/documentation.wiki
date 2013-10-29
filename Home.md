@@ -46,12 +46,10 @@ The project will be composed of a **general documentation** that acts as a backb
         <td></td>
         <td>[[Roadmap|Roadmap]]</td>
         <td></td>
-        <td></td>
     </tr>
     <tr>
         <td></td>
         <td>[[Licensing|Licenses]]</td>
-        <td></td>
         <td></td>
     </tr>
     <tr>
@@ -59,7 +57,6 @@ The project will be composed of a **general documentation** that acts as a backb
         <td>[[Architecture|R1-Architecture]]</td>
         <td>[[Roadmap|R1-Roadmap]]</td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf"><font size="2.125">R1 Specification (DRAFT)</font></a></td>
-        <td/>
         <td/>
     </tr>
 </table>
