@@ -18,9 +18,9 @@ The project will be composed of a **general documentation** that acts as a backb
     <tr>
         <td/>
         <td><center><b>Concept</b></center></td>
-        <td><center><b>Management</b></center></td>
-        <td><center><b>Design</b></center></td>
-        <td><center><b>Implementation</b></center></td>
+        <td><center>[[Coordination|Coordination]]</center></td>
+        <td><center>[[Design|Design]]</center></td>
+        <td><center>[[Implementation|Implementation]]</center></td>
         <td><center><b>Contact</b></center></td>
     </tr>
     <tr>
@@ -35,8 +35,7 @@ The project will be composed of a **general documentation** that acts as a backb
         <td rowspan="3">General</td>
         <td>[[Network|Network-Concept]]</td>
         <td>[[Licensing|Licenses]]</td>
-        <td>[[Coordination|Coordination]]<br/>
-              <ul><li>[[Roadmap|Roadmap]]</li></ul>
+        <td>[[Roadmap|Roadmap]]
         </td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf">User Spec (DRAFT)</a></td>
         <td><a href="mailto:rtubiopa@calpoly.edu">Ricardo Tubio</a></td>
@@ -44,14 +43,14 @@ The project will be composed of a **general documentation** that acts as a backb
     <tr>
         <td></td>
         <td></td>
-        <td>[[Design|Design]]</td>
+        <td></td>
         <td></td>
         <td><a href="mailto:jpuigsua@calpoly.edu">Jordi Puig</a></td>
     </tr>
     <tr>
         <td></td>
         <td></td>
-        <td>[[Implementation|Implementation]]</td>
+        <td></td>
         <td></td>
         <td><a href="mailto:bellardo@calpoly.edu">John Bellardo</a></td>
     </tr>
