@@ -8,12 +8,15 @@ The project will be composed of a **general documentation** that acts as a backb
 
 <table class="fixed">
 
+    <col width="50px"/>
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
     <col width="250px"/>
     <col width="175px"/>
+
     <tr>
+        <td/>
         <td><center><b>Concept</b></center></td>
         <td><center><b>Software</b></center></td>
         <td><center><b>Development</b></center></td>
@@ -21,6 +24,7 @@ The project will be composed of a **general documentation** that acts as a backb
         <td><center><b>Contact</b></center></td>
     </tr>
     <tr>
+        <td/>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/></td>
@@ -28,6 +32,7 @@ The project will be composed of a **general documentation** that acts as a backb
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/></td>
     </tr>
     <tr>
+        <td rowspan="2">General</td>
         <td>[[Brief Description|Network-Concept]]</td>
         <td>[[Licensing|Licenses]]</td>
         <td>[[Coordination|Coordination]]<br/>
