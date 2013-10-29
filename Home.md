@@ -12,7 +12,7 @@ The project will be composed of a **general documentation** that acts as a backb
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
-    <col width="250px"/>
+    <col width="175px"/>
     <col width="175px"/>
 
     <tr>
