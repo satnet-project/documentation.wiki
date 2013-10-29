@@ -24,7 +24,6 @@ The project will be composed of a **general documentation** that acts as a backb
         <td><center><b>Contact</b></center></td>
     </tr>
     <tr>
-        <td/>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/></td>
