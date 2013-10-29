@@ -36,7 +36,7 @@ The project will be composed of a **general documentation** that acts as a backb
         <td></td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf"><font size="2.125">User Specification (DRAFT)</font></a></td>
         <td></td>
-        <td><a href="mailto:rtubiopa@calpoly.edu">Ricardo Tubio</a></td>
+        <td rowspan="3"><ul><li><a href="mailto:rtubiopa@calpoly.edu">Ricardo Tubio</a></li></ul></td>
     </tr>
     <tr>
         <td></td>
