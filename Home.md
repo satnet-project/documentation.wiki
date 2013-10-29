@@ -33,7 +33,7 @@ The project will be composed of a **general documentation** that acts as a backb
     <tr>
         <td rowspan="3"><b>General</b></td>
         <td>[[Network|Network-Concept]]</td>
-        <td></td>
+        <td>[[Licensing|Licenses]]</td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf"><font size="2.125">User Specification (DRAFT)</font></a></td>
         <td></td>
         <td rowspan="4">
@@ -49,7 +49,7 @@ The project will be composed of a **general documentation** that acts as a backb
     </tr>
     <tr>
         <td></td>
-        <td>[[Licensing|Licenses]]</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
