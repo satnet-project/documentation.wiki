@@ -8,7 +8,7 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
-    <col width="175px"/>
+    <col width="250px"/>
     <col width="175px"/>
     <tr>
         <td><center><b>Concept</b></center></td>
