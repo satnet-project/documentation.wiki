@@ -14,7 +14,6 @@ The project will be composed of a **general documentation** that acts as a backb
     <col width="250px"/>
     <col width="175px"/>
     <tr>
-        <td></td>
         <td><center><b>Concept</b></center></td>
         <td><center><b>Software</b></center></td>
         <td><center><b>Development</b></center></td>
