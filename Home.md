@@ -33,7 +33,7 @@ The project will be composed of a **general documentation** that acts as a backb
     </tr>
     <tr>
         <td rowspan="3">General</td>
-        <td>[[Network Architecture|Network-Concept]]</td>
+        <td>[[Network|Network-Concept]]</td>
         <td>[[Licensing|Licenses]]</td>
         <td>[[Coordination|Coordination]]<br/>
               <ul><li>[[Roadmap|Roadmap]]</li></ul>
