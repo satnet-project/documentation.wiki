@@ -12,10 +12,10 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
     <col width="175px"/>
     <tr>
         <td><center><b>Concept</b></center></td>
-        <td><b>Software</b></td>
-        <td><b>Development</b></td>
-        <td><b>Documentation</b></td>
-        <td><b>Contact</b></td>
+        <td><center><b>Software</b></center></td>
+        <td><center><b>Development</b></center></td>
+        <td><center><b>Documentation</b></center></td>
+        <td><center><b>Contact</b></center></td>
     </tr>
     <tr>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
