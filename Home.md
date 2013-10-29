@@ -43,6 +43,7 @@ The project will be composed of a **general documentation** that acts as a backb
     </tr>
     <tr>
         <td></td>
+        <td></td>
         <td>[[Design|Design]]</td>
         <td><font size="2.5"><p>Release 1:</p>
              <ul><li><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf">R1 Spec (DRAFT)</a></li></ul>
