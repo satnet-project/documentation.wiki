@@ -1,3 +1,14 @@
+<style type="text/css">
+    #rotate {
+                width:5em; word-wrap:break-word; margin:2em;
+                font:700 3em/1.2 'myriad pro', sans-serif;
+                transform:rotate(90deg);
+                -o-transform:rotate(90deg);
+                -moz-transform:rotate(90deg);
+                -webkit-transform:rotate(90deg);
+            }
+</style>
+
 The **SATNet** network is intended to provide a set of cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
 The project will be composed of a **general documentation** that acts as a backbone for the whole system, in which the final objectives and features are defined. For achieving those final objectives, a set of releases are to be developed, each of them consisting of a set of design/implementation documents and some software applications.
