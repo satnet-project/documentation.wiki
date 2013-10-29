@@ -18,9 +18,9 @@ The project will be composed of a **general documentation** that acts as a backb
     <tr>
         <td/>
         <td><center><b>Concept</b></center></td>
-        <td><center><b>Software</b></center></td>
-        <td><center><b>Development</b></center></td>
-        <td><center><b>Documentation</b></center></td>
+        <td><center><b>Coordination</b></center></td>
+        <td><center><b>Design</b></center></td>
+        <td><center><b>Implementation</b></center></td>
         <td><center><b>Contact</b></center></td>
     </tr>
     <tr>
@@ -32,7 +32,7 @@ The project will be composed of a **general documentation** that acts as a backb
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/></td>
     </tr>
     <tr>
-        <td rowspan="2">General</td>
+        <td rowspan="3">General</td>
         <td>[[Brief Description|Network-Concept]]</td>
         <td>[[Licensing|Licenses]]</td>
         <td>[[Coordination|Coordination]]<br/>
