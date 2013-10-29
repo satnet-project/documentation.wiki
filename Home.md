@@ -8,7 +8,6 @@ The project will be composed of a **general documentation** that acts as a backb
 
 <table class="fixed">
 
-    <col width="50px"/>
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
