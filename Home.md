@@ -27,7 +27,9 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
     <tr>
         <td>[[Brief Description|Network-Concept]]</td>
         <td>[[Licensing|Licenses]]</td>
-        <td>[[Coordination|Coordination]]<br/>[[Roadmap|Roadmap]]</td>
+        <td>[[Coordination|Coordination]]<br/>
+              <ul><li>[[Roadmap|Roadmap]]</li></ul>
+        </td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf">User Spec (DRAFT)</a></td>
         <td><a href="mailto:rtubiopa@calpoly.edu">Ricardo Tubio</a></td>
     </tr>
