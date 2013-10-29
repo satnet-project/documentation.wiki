@@ -59,7 +59,7 @@ The project will be composed of a **general documentation** that acts as a backb
     </tr>
     <tr>
         <td>Release 1</td>
-        <td>[[R1 Architecture|R1-Architecture]]</td>
+        <td>[[Architecture|R1-Architecture]]</td>
         <td/>
         <td/>
         <td/>
