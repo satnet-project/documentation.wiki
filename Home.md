@@ -11,7 +11,7 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
     <col width="175px"/>
     <col width="175px"/>
     <tr>
-        <td><b>Concept</b></td>
+        <td><b><center>Concept</b></center></td>
         <td><b>Software</b></td>
         <td><b>Development</b></td>
         <td><b>Documentation</b></td>
