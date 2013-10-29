@@ -6,7 +6,7 @@ The project will be composed of a **general documentation** that acts as a backb
 
 <center>
 
-<table class="fixed">
+<table boder="0">
 
     <col width="50px"/>
     <col width="175px"/>
