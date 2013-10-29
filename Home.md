@@ -39,9 +39,9 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
         <td>[[R1 Architecture|R1-Architecture]]</td>
         <td></td>
         <td>[[Design|Design]]</td>
-        <td><p>Release 1:</p>
-             <ul><li><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf"><font size="2.5">R1 Spec (DRAFT)</font></a></li></ul>
-        </td>
+        <td><font size="2.5"><p>Release 1:</p>
+             <ul><li><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf">R1 Spec (DRAFT)</a></li></ul>
+        </font></td>
         <td><a href="mailto:jpuigsua@calpoly.edu">Jordi Puig</a></td>
     </tr>
     <tr>
