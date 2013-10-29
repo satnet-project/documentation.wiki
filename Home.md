@@ -31,7 +31,7 @@ The project will be composed of a **general documentation** that acts as a backb
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/contact.png" width="50px" align="middle"/></td>
     </tr>
     <tr>
-        <td rowspan="3">General</td>
+        <td rowspan="3"><b>General</b></td>
         <td>[[Network|Network-Concept]]</td>
         <td></td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf"><font size="2.125">User Specification (DRAFT)</font></a></td>
@@ -55,7 +55,7 @@ The project will be composed of a **general documentation** that acts as a backb
         <td></td>
     </tr>
     <tr>
-        <td>Release 1</td>
+        <td><b>Release 1</b></td>
         <td>[[Architecture|R1-Architecture]]</td>
         <td>[[Roadmap|R1-Roadmap]]</td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf"><font size="2.125">R1 Specification (DRAFT)</font></a></td>
