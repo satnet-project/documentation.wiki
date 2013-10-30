@@ -1,6 +1,11 @@
 The **SATNet** network is intended to provide a set of cloud-computing based server facilities for enabling CubeSats Ground Stations sharing through the Internet. The main objective for this software is to implement these functionalities through a set of API's than can be invoked remotely. 
 
-The project will be composed of a **general documentation** that acts as a backbone for the whole system, in which the final objectives and features are defined. For achieving those final objectives, a set of releases are to be developed, each of them consisting of a set of design/implementation documents and some software applications.
+The development of the required software will be based on an agile software development management plan. This plan will involve the incremental implementation of the features required in a set of defined releases. This way, the project will be managed by using:
+
+1. A main "general" management and design baseline, that will include the overall project objectives, design requirements and coordination rules.
+2. A set of releases which will permit the incremental addition of features for getting the required final software, as per the general design baseline.
+
+Tables below summarize this management concept.
 
 <hr/>
 
