@@ -97,6 +97,8 @@ This document is divided in the following main sections:
 
 2. A second section that contains the previous definitions in terms of requirements for each of the software components to be implemented. This will be the input for the Integration document ([AD-4]), that will focus its contents on the definition of the verification of the requirements from this section.
 
+<!-- %%%%tex:\newpage -->
+
 # System Architecture
 
 ## Network Elements
@@ -153,6 +155,8 @@ The protocol defined for the adequate invokation of these remote calls is define
 
 ![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoACK-1.0.png)
 
+<!-- %%%%tex:\newpage -->
+
 ## Activity Diagrams
 
 The following flowcharts represent the implementation of the activities that the software components must carry out for implementing the required functionalities, as per [AD-2]. The diagrams here included are the following:
@@ -165,8 +169,6 @@ The following flowcharts represent the implementation of the activities that the
     * _Configuration_: defines the tasks to be performed for users to configure spacecraft and ground stations through the WebServices component.
     * _Slot Booking_: defines the tasks for M- and G- clients to arrange the remote operation slots through the N-Server.
     * _View Slots_: operations for a given client to view the current state of the operation slots in which it is involved.
-
-<!-- %%%%tex:\newpage -->
 
 ### Client-IF Daemon Flowcharts
 
@@ -194,7 +196,11 @@ The following flowcharts represent the implementation of the activities that the
 
 ![View Slots](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ViewSlots-1.0.png)
 
+<!-- %%%%tex:\newpage -->
+
 # Design Requirements
+
+<!-- %%%%tex:\newpage -->
 
 # Annex A: RPC technologies comparison
 
