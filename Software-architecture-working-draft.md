@@ -89,7 +89,7 @@
 
 The object of this document is to provide a software architecture for meeting the objectives of the release 1, as per document AD-2 (R1). Therefore, this document must include a clear definition of the software components that the software for the release 1 must be composed of, together with the main requirements for the development methodology to be used. All implementation decisions made along this document must be dully justified.
 
-The contents of this document apply during the development phase of the phase 1 for the software.
+The contents of this document apply during the development phase for the release 1 of the software.
 
 # Network Architecture
 
