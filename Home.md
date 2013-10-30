@@ -45,7 +45,18 @@ The project will be composed of a **general documentation** that acts as a backb
         <td/>
         <td/>
     </tr>
+</table>
+
 <hr/>
+
+<table boder="0">
+
+    <col width="50px"/>
+    <col width="175px"/>
+    <col width="175px"/>
+    <col width="175px"/>
+    <col width="175px"/>
+
     <tr>
         <td><b>Release 1</b></td>
         <td>[[Architecture|R1-Architecture]]</td>
