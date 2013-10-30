@@ -40,7 +40,8 @@ The project will be composed of a **general documentation** that acts as a backb
         <td/>
     </tr>
     <tr>
-        <td></td>
+        <td><font size="2.125">Management Plan<br/>N/A</font>
+        </td>
         <td></td>
         <td></td>
         <td/>
