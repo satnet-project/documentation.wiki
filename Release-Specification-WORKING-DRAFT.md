@@ -97,7 +97,7 @@ For meeting these objectives, from among all the features given in document [AD-
 
 The development of this release is structured in the 3 phases described in the sections below. The following figure describes the roadmap for this release.
 
-![Release 1 roadmap](https://raw.github.com/satnet-project/satnet-main/master/diagrams/Roadmaps/png/satnet-R1-Roadmap.png)
+![Release 1 roadmap](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Roadmap/png/satnet-R1-Roadmap.png)
 
 <!-- %%%%tex: \newpage -->
 
@@ -164,9 +164,9 @@ These are the very simple management services that will permit the registration 
 
 The usage of the simple booking service for scheduling is also illustrated in the figures below.
 
-![Registration and configuration, mission operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-MissionOperationsUseCase-1.0.png)
+![Registration and configuration, mission operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/UseCases/png/satnet-r1-MissionOperationsUseCase-1.0.png)
 
-![Registration and configuration, ground station operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-GroundStationUseCase-1.0.png)
+![Registration and configuration, ground station operators](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/UseCases/png/satnet-r1-GroundStationUseCase-1.0.png)
 
 <!-- %%%%tex: \newpage -->
 
@@ -174,7 +174,7 @@ The usage of the simple booking service for scheduling is also illustrated in th
 
 This is the typical remote spacecraft operation with no security or privacy mechanism. Besides, a simple error management mechanism is to be implemented.
 
-![Assisted Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/release-1/png/satnet-r1-AssistedOperation-1.0.png)
+![Assisted Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/UseCases/png/satnet-r1-AssistedOperation-1.0.png)
 
 <!-- %%%%tex: \newpage -->
 

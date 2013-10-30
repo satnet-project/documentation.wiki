@@ -87,25 +87,62 @@
 
 ## Object & Scope
 
-The object of this document is to provide a software architecture for meeting the objectives of the release 1, as per document AD-2 (R1). Therefore, this document must include a clear definition of the software components that the software for the release 1 must be composed of, together with the main requirements for the development methodology to be used. All implementation decisions made along this document must be dully justified.
+The object of this document is to provide a software architecture for meeting the objectives of the release 1, as per document AD-2 (R1). Therefore, this document must include a clear definition of the software components that the software for the release 1 must be composed of, together with the main requirements for the development methodology to be used. All implementation decisions made along this document must be dully justified. In addition to this, the technologies for this implementation must also be selected.
 
-The contents of this document apply during the development phase of the phase 1 for the software.
+The contents of this document apply during the development phase for the release 1 of the software.
 
-# Network Architecture
+This document is divided in the following main sections:
+
+1. A first section in where the components-based architecture for the software is depicted. In this section, the functionalities that each component must carry-out, the associated activity diagram and the interaction with the rest of the system, are described.
+
+2. A second section that contains the previous definitions in terms of requirements for each of the software components to be implemented. This will be the input for the Integration document ([AD-4]), that will focus its contents on the definition of the verification of the requirements from this section.
+
+# System Architecture
 
 ## Network Components
 
-### N-System Architecture
+For the release 1, the network components considered are the following:
 
-### G-Client Architecture
+1. The cloud N-System will be composed of a single central server known as the **Network Server** or **N-Server** for short.
+2. Spacecraft operators (M-Operators) will use the **M-Client** application to access to the services provided by the central N-Server.
+3. Ground Station operators (G-Operators) will use the **G-Client** application to access to the services provided by the central N-Server.
 
-### M-Client Architecture
+Since the objective for this project (in accordance with requirements from AD-1) is to develop only the network definition and implement the required infrastructure, none of the clients will be implemented for this release. Only testing applications will be developed for performing testing on the final N-Server. These testing clients will be distributed with the final application, but only with testing-oriented capabilities. Therefore, final users of the network must develop their own clients, even though they may use these testing applications as a starting point.
 
-## Interaction
+Figure below depicts this topology for the release 1.
+
+![Network topology](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-NetworkArchitecture-1.0.png)
+
+<!-- %%%%tex:\newpage -->
+
+### N-Server Architecture
+
+The proposed software architecture for the release 1 of the N-Server is depicted in the figure below. This software architecture is based, mainly, in the following ideas:
+
+* Usage of the Django Framework for the implementation of the **web services**. This web services provide a Graphical User Interface (GUI) to all the users of the N-Server: M-Operators, G-Operators and N-Operator.
+* Usage of Python for implementing a *Client-IF daemon* that exchanges data in between G- and M- software clients. This way, the models generated for the web applications to access to the database can be utilized also in this application. 
+
+The utilization of a separated daemon for implementing the Client-IF services is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of AMP RPC protocol, provided by the Twisted Network Framework (see Annex A of this document for further details on the protocol selection).
+
+The utilization of a Web Development Framework like Django will ease the implementation of the user interfaces and the information storage in a database like MySQL. Native database access libraries included in Python will permit an easy-access also to the information of the database by the daemon application. 
+
+![N-Server architecture](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Architecture-NServer-1.0.png)
+
+<!-- %%%%tex:\newpage -->
+
+## Web Services
+
+![Users registration through web services](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-RegistrationWeb-1.0.png)
+
+## Application Services
+
+![Software clients connection](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolConnection-1.0.png)
+
+![Data messages exchange](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolData-1.0.png)
 
 ## Interfaces
 
-# Integration and Verification
+# Design Requirements
 
 # Annex A: RPC technologies comparison
 
