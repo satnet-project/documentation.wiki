@@ -3,7 +3,7 @@ The **SATNet** network is intended to provide a set of cloud-computing based ser
 The development of the required software will be based on an agile software development management plan. This plan will involve the incremental implementation of the features required in a set of defined releases. This way, the project will be managed by using:
 
 * A main **overall** management and design baseline, which describes the final project objectives, design requirements and coordination rules (first table below in this page).
-* A **set of releases** which will permit the incremental addition of features for getting the required final software, as per the general design baseline (tables below the _General_ table).
+* A **set of releases** which will permit the incremental addition of features for getting the required final software, as per the general design baseline (tables below the _Overall_ table).
 
 <hr/>
 
@@ -18,7 +18,7 @@ The development of the required software will be based on an agile software deve
     <col width="175px"/>
 
     <tr>
-        <td rowspan="5"><font size="120pt" color="grey">O</font><b><br/>Overall</b></td>
+        <td rowspan="5"><br/><b>Overall</b></td>
         <td><center><b>Concept</b></center></td>
         <td><center>[[Coordination|Coordination]]</center></td>
         <td><center>[[Design|Design]]</center></td>
