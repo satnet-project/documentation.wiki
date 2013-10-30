@@ -103,9 +103,15 @@ The contents of this document apply during the development phase for the release
 
 ### M-Client Architecture
 
-## Interaction
+## Web Services
 
-![N-Server architecture](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-NSystemArchitecture-1.0.png)
+![Users registration through web services](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-RegistrationWeb-1.0.png)
+
+## Application Services
+
+![Software clients connection](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolConnection-1.0.png)
+
+![Data messages exchange](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolData-1.0.png)
 
 ## Interfaces
 
