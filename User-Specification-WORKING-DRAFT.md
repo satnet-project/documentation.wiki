@@ -335,7 +335,7 @@ These two possibilities are graphically defined in the figures below in this sec
 
 <!-- %%%%tex:\newpage -->
 
-![Private Scheduling and Remote Operations, M-Client with public IP address](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-PrivateCommunications-MIP-1.0.png)
+![Private Scheduling and Remote Operations, M-Client with public IP address](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/UseCases/png/polysat.gs.satnet-PrivateCommunications-MIP-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
