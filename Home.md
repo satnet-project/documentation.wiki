@@ -73,7 +73,6 @@ The development of the required software will be based on an agile software deve
     <tr>
         <td>[[Architecture|R1-Architecture]]</td>
         <td/>
-        </td>
         <td><font size="2.125">R1 Architecture<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-3-R1-SoftwareArchitecture-DRAFT-2013.11.01.pdf">DRAFT (.pdf)</a></font>
         </td>
         <td/>
