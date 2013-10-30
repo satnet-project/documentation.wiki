@@ -18,7 +18,7 @@ The development of the required software will be based on an agile software deve
     <col width="175px"/>
 
     <tr>
-        <td rowspan="5"><font size="16" color="grey">O</font><b><br/>Overall</b></td>
+        <td rowspan="5"><font size="32" color="grey">O</font><b><br/>Overall</b></td>
         <td><center><b>Concept</b></center></td>
         <td><center>[[Coordination|Coordination]]</center></td>
         <td><center>[[Design|Design]]</center></td>
