@@ -15,7 +15,7 @@ The project will be composed of a **general documentation** that acts as a backb
     <col width="175px"/>
 
     <tr>
-        <td rowspan="2"/>
+        <td rowspan="5"><b>General</b></td>
         <td><center><b>Concept</b></center></td>
         <td><center>[[Coordination|Coordination]]</center></td>
         <td><center>[[Design|Design]]</center></td>
@@ -28,7 +28,6 @@ The project will be composed of a **general documentation** that acts as a backb
         <td> <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/></td>
     </tr>
     <tr>
-        <td rowspan="3"><b>General</b></td>
         <td>[[Network|Network-Concept]]</td>
         <td>[[Contact|Contact]]</td>
         <td><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf"><font size="2.125">User Specification (DRAFT)</font></a></td>
