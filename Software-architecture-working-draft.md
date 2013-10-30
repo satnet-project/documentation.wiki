@@ -163,18 +163,36 @@ The following flowcharts represent the implementation of the activities that the
 * WebServices Flowcharts:
     * _Users Registration_: a flowchart depicting what tasks are performed for registering new system users.
     * _Configuration_: defines the tasks to be performed for users to configure spacecraft and ground stations through the WebServices component.
+    * _Slot Booking_: defines the tasks for M- and G- clients to arrange the remote operation slots through the N-Server.
+    * _View Slots_: operations for a given client to view the current state of the operation slots in which it is involved.
+
+<!-- %%%%tex:\newpage -->
 
 ### Client-IF Daemon Flowcharts
 
 ![Software Clients Connection](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolConnection-1.0.png)
 
+<!-- %%%%tex:\newpage -->
+
 ![Data Messages Exchange](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolData-1.0.png)
+
+<!-- %%%%tex:\newpage -->
 
 ### Web Services Flowcharts
 
 ![Users Registration](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-RegistrationWeb-1.0.png)
 
+<!-- %%%%tex:\newpage -->
+
 ![Ground Stations and Spacecraft Configuration](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-Configuration-1.0.png)
+
+<!-- %%%%tex:\newpage -->
+
+![Slot Booking](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-SlotBooking-1.0.png)
+
+<!-- %%%%tex:\newpage -->
+
+![View Slots](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ViewSlots-1.0.png)
 
 # Design Requirements
 
