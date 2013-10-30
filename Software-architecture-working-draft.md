@@ -130,24 +130,51 @@ The utilization of a Web Development Framework like Django will ease the impleme
 
 ![N-Server architecture](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Architecture-NServer-1.0.png)
 
-<!-- %%%%tex:\newpage -->
+### Interfaces
 
-## Interaction
+## Client-IF Daemon Protocol
+
+This section contains the definition of the remote procedure calls to be invoked by either by client elements or by the server, for a bidirectional communication across the network. The remote procedure calls to be implemented by servers are the following:
+
+* connect(remote-id, slot-id), synchronous: whenever a client (either G- or M-) wants to connect to the central server for starting a remote spacecraft operation, with the remote client whose identifier is "remote-id".
+    ** Returns a code indicating whether the slot has ended or not, and whether the other client required for the remote operation is still connected or not.
+* sendMsg(remote-id, msg), asynchronous: invoked for a client to send a message to the remote entity.
+* endRemote(), asynchronous: invoked by a client whenever this one wants to finalize the remote operation.
+
+The remote procedure calls to be implemented by clients are the following:
+
+* notifyConnection(remote-id), asynchronous: used by the N-Server for notifying to a given client the connection of the additional remote client.
+* notifyError("Description"), asynchronous: used by the N-Server for notifying clients about an error in the network.
+* notifySlotEnd(), asynchronous: notifies to a client the end of the operations slot.
+
+A more detailed and precise information of these remote procedures and the data types involved is provided in the requirements section.
+
+The protocol defined for the adequate invokation of these remote calls is defined in the figure below, in which the set of messages to be exchanged is illustrated through a typical remote operations example.
+
+![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoAck-1.0.png)
+
+## Activity Diagrams
+
+The following flowcharts represent the implementation of the activities that the software components must carry out for implementing the required functionalities, as per [AD-2]. The diagrams here included are the following:
+
+* Client-IF Daemon Flowcharts:
+    * _Software Clients Connection_: activities for when software clients connect to the N-Server.
+    * _Data Messages Exchange_: activities to execute for sending messages in between clients.
+* WebServices Flowcharts:
+    * _Users Registration_: a flowchart depicting what tasks are performed for registering new system users.
+    * _Configuration_: defines the tasks to be performed for users to configure spacecraft and ground stations through the WebServices component.
 
 ### Client-IF Daemon Flowcharts
 
-![Software clients connection](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolConnection-1.0.png)
+![Software Clients Connection](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolConnection-1.0.png)
 
-![Data messages exchange](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolData-1.0.png)
+![Data Messages Exchange](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolData-1.0.png)
 
 ### Web Services Flowcharts
 
-![Users registration through web services](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-RegistrationWeb-1.0.png)
+![Users Registration](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-RegistrationWeb-1.0.png)
 
-## Interfaces
-
-### Client-IF Daemon Flowcharts
-### Web Services Flowcharts
+![Ground Stations and Spacecraft Configuration](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-Configuration-1.0.png)
 
 # Design Requirements
 
