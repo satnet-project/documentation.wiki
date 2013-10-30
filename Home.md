@@ -64,7 +64,7 @@ The development of the required software will be based on an agile software deve
     <tr>
         <td rowspan="2"><b>Release 1</b></td>
         <td>[[Features|R1-Features]]</td>
-        <td><font size="2.125">Roadmap<br/><a href="https://raw.github.com/satnet-project/satnet-main/master/diagrams/Roadmaps/png/satnet-R1-Roadmap.png">(.pdf)</a></font>
+        <td><font size="2.125">Roadmap<br/><a href="https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Roadmap/png/satnet-R1-Roadmap.png">(.png)</a></font>
         </td>
         <td><font size="2.125">R1 Specification<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf">DRAFT (.pdf)</a></font>
         </td>
