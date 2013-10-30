@@ -151,7 +151,7 @@ A more detailed and precise information of these remote procedures and the data 
 
 The protocol defined for the adequate invokation of these remote calls is defined in the figure below, in which the set of messages to be exchanged is illustrated through a typical remote operations example.
 
-![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoAck-1.0.png)
+![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoACK-1.0.png)
 
 ## Activity Diagrams
 
