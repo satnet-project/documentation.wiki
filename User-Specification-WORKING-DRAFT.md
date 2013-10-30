@@ -145,7 +145,7 @@ The N-System implements the following interfaces for permitting an automatic com
 
 The following diagram provides a graphical definition of the elements of the network and how they are interconnected with the given interfaces.
 
-![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/diagrams/NetworkConcept/polysat.gs.satnet-NetworkConcept-1.1.png)
+![Network Concept](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/Architecture/png/polysat.gs.satnet-NetworkConcept-1.1.png)
 
 Since this system is expected to provide only interconnection capabilities for the ground stations and satellite operators, no support for the hardware of the G- or M- clients is to be provided. Therefore, ground stations and satellite operators must develop their own software and hardware equipment for using the services provided by the standard interfaces of the N-System.
 
@@ -164,7 +164,7 @@ For permitting this interaction of the operators with the network, the following
 
 Since the ground communications operator is a maintainer of the N-System, the definition of the access to the system that this actor has is a design issue for the specific implementation of that system.
 
-![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/ActorsInteraction/polysat.gs.satnet-ActorsInteraction-1.1.png)
+![Actors Interaction](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/Architecture/png/polysat.gs.satnet-ActorsInteraction-1.1.png)
 
 ## Connection Establishment
 
