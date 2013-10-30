@@ -91,13 +91,15 @@ The object of this document is to provide a software architecture for meeting th
 
 The contents of this document apply during the development phase for the release 1 of the software.
 
-# Network Architecture
+# System Architecture
 
 ## Network Components
 
+![Network topology](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-NetworkArchitecture-1.0.png)
+
 ### N-System Architecture
 
-![N-Server architecture](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-NSystemArchitecture-1.0.png)
+![N-Server architecture](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Architecture-NServer-1.0.png)
 
 ### G-Client Architecture
 
