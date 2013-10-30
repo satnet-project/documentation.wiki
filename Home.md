@@ -9,10 +9,10 @@ The project will be composed of a **general documentation** that acts as a backb
 <table boder="0">
 
     <col width="50px"/>
-    <col width="175px"/>
-    <col width="175px"/>
-    <col width="175px"/>
-    <col width="175px"/>
+    <col width="125px"/>
+    <col width="125px"/>
+    <col width="125px"/>
+    <col width="125px"/>
 
     <tr>
         <td rowspan="5"><b>General</b></td>
