@@ -38,11 +38,13 @@ The project will be composed of a **general documentation** that acts as a backb
         <td></td>
         <td>[[Roadmap|Roadmap]]</td>
         <td></td>
+        <td/>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td></td>
+        <td/>
     </tr>
     <tr>
         <td><b>Release 1</b></td>
