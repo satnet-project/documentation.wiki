@@ -292,7 +292,7 @@ The two use case diagrams contained in this section define the way in which Grou
 
 <!-- %%%%tex:\newpage -->
 
-![Management Services used by Ground Station Operator and Clients](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-GroundStationUseCase-1.0.png)
+![Management Services used by Ground Station Operator and Clients](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/UseCases/png/polysat.gs.satnet-GroundStationUseCase-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
@@ -300,7 +300,7 @@ The two use case diagrams contained in this section define the way in which Grou
 
 This use case defines how to use this network for the typical remote spacecraft operation. It has been identified as the main communications scenario for this network.
 
-![Typical Remote Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-AssistedOperation-1.0.png)
+![Typical Remote Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/UseCases/png/polysat.gs.satnet-AssistedOperation-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
@@ -310,7 +310,7 @@ This use case models the usage of this network when it comes to schedule the rem
 
 During the usage of the assisted scheduling service, the M-Client must mark the time slots as requested for private communication. This way, and depending on whether the M-Client or the G-Client(s) have a public IP address, the N-System will assist them in arranging also which of the clients must start the connection.
 
-![Private Remote Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-AssistedPrivateCommunications-1.0.png)
+![Private Remote Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/UseCases/png/polysat.gs.satnet-AssistedPrivateCommunications-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
@@ -318,7 +318,7 @@ During the usage of the assisted scheduling service, the M-Client must mark the 
 
 This is the typical use case to be utilized during the first phase of the operation of a CubeSat, when operators cannot distinguish which is their spacecraft and, therefore, do not need a bi-directional communications service.
 
-![Non-Scheduled Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-NonScheduledOperation-1.0.png)
+![Non-Scheduled Spacecraft Operation](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/UseCases/png/polysat.gs.satnet-NonScheduledOperation-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
@@ -331,7 +331,7 @@ In this scenario, users both utilize the private scheduling and private communic
 
 These two possibilities are graphically defined in the figures below in this section.
 
-![Private Scheduling and Remote Operations, G-Client with public IP address](https://raw.github.com/satnet-project/satnet-main/master/diagrams/UseCases/png/polysat.gs.satnet-PrivateCommunications-GIP-1.0.png)
+![Private Scheduling and Remote Operations, G-Client with public IP address](https://raw.github.com/satnet-project/satnet-main/master/diagrams/overall/UseCases/png/polysat.gs.satnet-PrivateCommunications-GIP-1.0.png)
 
 <!-- %%%%tex:\newpage -->
 
