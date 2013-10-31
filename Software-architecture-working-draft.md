@@ -119,8 +119,6 @@ Figure below depicts this topology for the release 1.
 
 ## N-Server Element
 
-### Architecture
-
 The software architecture for this element of the network is composed of the following software components:
 
 * The **WebServices** software component, a web application developed under the Django Framework. This web services provide a Graphical User Interface (GUI) to all the users of the N-Server: M-Operators, G-Operators and N-Operator.
