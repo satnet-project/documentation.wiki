@@ -4,7 +4,7 @@
 
 * Website [Python Official](http://www.python.org/)
     * Dive into Python [(web)](http://www.diveintopython.net/), [(.pdf)](http://www.diveintopython.net/download/diveintopython-pdf-5.4.zip)
-    * Hitchhiker's Guide to Python [Guide (web)](http://docs.python-guide.org/en/latest/)
+    * Hitchhiker's Guide to Python [(web)](http://docs.python-guide.org/en/latest/), [(.pdf)](https://media.readthedocs.org/pdf/python-guide/latest/python-guide.pdf)
 
 ### Django
 
