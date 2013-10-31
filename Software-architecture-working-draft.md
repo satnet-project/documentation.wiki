@@ -123,7 +123,7 @@ Figure below depicts this topology for the release 1.
 The software architecture for this element of the network is composed of the following software components:
 
 * The **WebServices** software component, a web application developed under the Django Framework. This web services provide a Graphical User Interface (GUI) to all the users of the N-Server: M-Operators, G-Operators and N-Operator.
-* An independent application running as a protocol daemon whose name is the **Client-IF Daemon**.  This is the software component responsible for exchanging data in between G- and M- software clients. 
+* The **Protocol** software component that is a Python application daemon running on the Debian OS.  This is the software component responsible for exchanging data in between G- and M- software clients. 
 
 The utilization of a separated software component for implementing the Client-IF services is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of AMP RPC protocol, provided by the Twisted Network Framework (see Annex A of this document for further details on the protocol selection). 
 
@@ -133,20 +133,19 @@ The utilization of a Web Development Framework like Django will ease the impleme
 
 <!-- %%%%tex:\newpage -->
 
-The WebService software component is composed of the following libraries, since it must follow the MVC model for the Django Framework:
+The WebService component is composed of the following libraries, since it must follow the MVC model for the Django Framework:
 
-* The **SATNet DB Model library**, a library based on the Models of the Django Framework that permits a direct abstraction between Python objects and its mapping in the backend database.
-* A set of controller functions provide by the **Controllers library**, which will be called for processing user requests.
-* A **Web library** with the views for showing HTML interaction forms to the users. This views will be based in the templates provided by the Django Framework.
+* The **SATNet DB Model** Python package based on the Models of the Django Framework for Python objects direct mapping to a database.
+* A **WebServices** set of Django applications, with the views and controllers for providing the web services required.
 
-The Client-IF Daemon software component is composed of the following libraries and applications:
+The Protocol component is composed of the following libraries and applications:
 
-* A **Callbacks library** with the callback functions for processing the remote calls invoked by network clients.
-* A **Daemon application** that includes the main execution loop for this daemon, together with the link for the usage of the SATNet DB model library. It also holds the runtime data of the application and is responsible for its startup, which involves reading configuration, processing command line arguments, operating system integration and setting up the required logging system.
+* A **Callbacks** Python package with the callback functions for processing the remote calls.
+* A **Protocol** component that includes the main execution loop for this daemon, together with the link for the usage of the SATNet DB model library. It also holds the runtime data of the application and is responsible for its startup, which involves reading configuration, processing command line arguments, operating system integration and setting up the required logging system.
 
 All the interfaces among these components will be defined in the requirements section.
 
-## Client-IF Daemon Protocol
+## Protocol Component
 
 This section contains the definition of the remote procedure calls to be invoked by either by client elements or by the server, for a bidirectional communication across the network. The remote procedure calls to be implemented by servers are the following:
 
@@ -157,13 +156,14 @@ This section contains the definition of the remote procedure calls to be invoked
 
 The remote procedure calls to be implemented by clients are the following:
 
+* notifyMsg(remote-id, msg), asynchronous: used by the N-Server for sending the message to the remote client that must receive it.
 * notifyConnection(remote-id), asynchronous: used by the N-Server for notifying to a given client the connection of the additional remote client.
 * notifyError("Description"), asynchronous: used by the N-Server for notifying clients about an error in the network.
 * notifySlotEnd(), asynchronous: notifies to a client the end of the operations slot.
 
 A more detailed and precise information of these remote procedures and the data types involved is provided in the requirements section.
 
-The protocol defined for the adequate invokation of these remote calls is defined in the figure below, in which the set of messages to be exchanged is illustrated through a typical remote operations example.
+The protocol defined for the adequate sequence of calls to these remote procedures is defined in the figure below, in which a typical remote operations example is shown.
 
 ![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoACK-1.0.png)
 
@@ -173,7 +173,7 @@ The protocol defined for the adequate invokation of these remote calls is define
 
 The following flowcharts represent the implementation of the activities that the software components must carry out for implementing the required functionalities, as per [AD-2]. The diagrams here included are the following:
 
-* Client-IF Daemon Flowcharts:
+* Protocol Flowcharts:
     * _Software Clients Connection_: activities for when software clients connect to the N-Server.
     * _Data Messages Exchange_: activities to execute for sending messages in between clients.
 * WebServices Flowcharts:
@@ -182,7 +182,7 @@ The following flowcharts represent the implementation of the activities that the
     * _Slot Booking_: defines the tasks for M- and G- clients to arrange the remote operation slots through the N-Server.
     * _View Slots_: operations for a given client to view the current state of the operation slots in which it is involved.
 
-### Client-IF Daemon Flowcharts
+### Protocol Flowcharts
 
 ![Software Clients Connection](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-ProtocolConnection-1.0.png)
 
@@ -192,7 +192,7 @@ The following flowcharts represent the implementation of the activities that the
 
 <!-- %%%%tex:\newpage -->
 
-### Web Services Flowcharts
+### WebServices Flowcharts
 
 ![Users Registration](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Flowchart-RegistrationWeb-1.0.png)
 
