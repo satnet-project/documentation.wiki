@@ -2,8 +2,8 @@
 
 ### Python
 
-* Website [Python Official]()
-    * Hitchhiker's Guide to Python [Guide (.html)](http://docs.python-guide.org/en/latest/)
+* Website [Python Official](http://www.python.org/)
+    * Hitchhiker's Guide to Python [Guide (web)](http://docs.python-guide.org/en/latest/)
 
 ### Django
 
