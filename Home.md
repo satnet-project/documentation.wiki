@@ -68,7 +68,7 @@ The development of the required software will be based on an agile software deve
         </td>
         <td><font size="2.125">R1 Specification<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf">DRAFT (.pdf)</a></font>
         </td>
-        <td><font size="2.125">Git Repository<br/><a href="https://github.com/satnet-project/satnet-r1">(https)</a></font>
+        <td><font size="2.125">Git Repository<br/><a href="https://github.com/satnet-project/satnet-release-1">(https)</a></font>
         </td>
     </tr>
     <tr>
