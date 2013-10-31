@@ -234,7 +234,8 @@ The following flowcharts represent the implementation of the activities that the
 * Daemonization
 * Command Line Interface
 * Configuration system
-* Usage of Twisted/AMP library.
+* Usage of Python
+* Usage of Twisted/AMP library
 
 ### Interface Requirements
 
