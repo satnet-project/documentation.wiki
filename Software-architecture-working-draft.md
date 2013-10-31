@@ -219,13 +219,59 @@ The following flowcharts represent the implementation of the activities that the
 * Comments style guide
 * Logging system
 
-## N-Server Requirements
+### Repository Structure
 
-## WebServices Component Requirements
+<!-- %%%%style:reqTable -->
 
-## Client-IF Daemon Component Requirements
+|   |   |
+|---|---|
+| GEN-REP-010 | **Repository Access (1)** |
+|             | The repository will be hosted at [GitHub](www.github.com) and shall be accessed by using the GIT tools through HTTPS. |
+| GEN-REP-020 | **Repository Access (2)** |
+|             | Developers must register at [GitHub](www.github.com) and access to the repositories must be granted. |
+| GEN-REP-030 | **Libraries** |
+|             | Unless otherwise so stated, no libraries or binaries must be uploaded to the repository. |
+|             | _This will permit avoiding an excessive amount of files in the repository._ |
+| GEN-REP-040 | **Documentation** |
+|             | Unless otherwise so stated, no documentation that can be extracted from the source code must be uploaded to the repository. |
+|             | _This documentation will be generated outside the repository and uploaded to the website._ |
+| GEN-REP-050 | **Structure** |
+|             | The main structure for the repository shall be the one defined in section "Repository Structure". |
+
+## Protocol Component Requirements
 
 ### Functional Requirements
+
+<!-- %%%%style:reqTable -->
+
+|   |   |
+|---|---|
+| PRT-FUN-010 | **Connection (1)** |
+|             | The protocol shall permit software clients to start a remote connection through the remote procedure call to "connect()". |
+| PRT-FUN-010 | **Connection (2)** |
+|             | The protocol shall permit the connection to the system only to software entities from registered users. |
+| PRT-FUN-010 | **Connection (3)** |
+|             | The protocol shall permit the connection to the system only to software entities that require a remote operation with a registered user. |
+| PRT-FUN-010 | **Connection (4)** |
+|             | The protocol shall permit the connection to the system only to software entities that request an operation slot that is about to start within the following 5 minutes **(TBD)**. |
+| PRT-FUN-030 | **Connection (3)** |
+|             | The protocol shall notify the availability of the remote entity requested by a given client, as a response to the "connect()" remote procedure call. |
+| PRT-FUN-020 | **Connection (5)** |
+|             | The protocol shall permit software clients to end their remote connection through the remote procedure call of method "endRemote()". |
+| PRT-FUN-040 | **Connection (4)** |
+|             | The protocol shall notify the availability of a remote entity to a given client, whenever the former was not present when the client requested a connection. |
+| PRT-FUN-050 | **Message Exchange (1)** |
+|             | The protocol shall receive messages from a remote client that invokes the "sendMsg()" remote procedure call. |
+| PRT-FUN-060 | **Message Exchange (2)** |
+|             | The protocol shall send the messages received from a given client to the entity that the client requested for remote operations, through the "notifyMsg()" remote procedure call. |
+| PRT-FUN-070 | **Error Notification (1)** |
+|             | The protocol shall notify the loss of a established connection to the other remote client, through the "notifyError()" remote procedure call. |
+| PRT-FUN-080 | **Error Notification (4)** |
+|             | The protocol shall notify that the additional remote client required for the communication is not available yet, through the "notifyError()" remote procedure call. |
+| PRT-FUN-090 | **Operation Slot End (1)** |
+|             | The protocol shall notify the end of an ongoing remote operation through the "notifySlotEnd()" remote procedure call, when the operation slot end is reached. |
+| PRT-FUN-100 | **Operation Slot End (2)** |
+|             | The protocol shall close all connections to the entities involved in a remote operation when the booked slot for that operation takes to an end. |
 
 ### OS Integration Requirements
 
