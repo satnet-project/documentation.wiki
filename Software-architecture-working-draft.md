@@ -132,7 +132,20 @@ The utilization of a Web Development Framework like Django will ease the impleme
 
 ![N-Server architecture](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Architecture-NServer-1.0.png)
 
-### Interfaces
+<!-- %%%%tex:\newpage -->
+
+The WebService software component is composed of the following libraries, since it must follow the MVC model for the Django Framework:
+
+* The **SATNet DB Model library**, a library based on the Models of the Django Framework that permits a direct abstraction between Python objects and its mapping in the backend database.
+* A set of controller functions provide by the **Controllers library**, which will be called for processing user requests.
+* A **Web library** with the views for showing HTML interaction forms to the users. This views will be based in the templates provided by the Django Framework.
+
+The Client-IF Daemon software component is composed of the following libraries and applications:
+
+* A **Callbacks library** with the callback functions for processing the remote calls invoked by network clients.
+* A **Daemon application** that includes the main execution loop for this daemon, together with the link for the usage of the SATNet DB model library. It also holds the runtime data of the application and is responsible for its startup, which involves reading configuration, processing command line arguments, operating system integration and setting up the required logging system.
+
+All the interfaces among these components will be defined in the requirements section.
 
 ## Client-IF Daemon Protocol
 
@@ -199,6 +212,26 @@ The following flowcharts represent the implementation of the activities that the
 <!-- %%%%tex:\newpage -->
 
 # Design Requirements
+
+## General Requirements
+
+## N-Server Requirements
+
+## WebServices Component Requirements
+
+## Client-IF Daemon Component Requirements
+
+### Functional Requirements
+
+### Implementation Requirements
+
+### Integration Requirements
+
+### Interface Requirements
+
+### Development Requirements
+
+### Testing Requirements
 
 <!-- %%%%tex:\newpage -->
 
