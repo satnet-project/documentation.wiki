@@ -125,9 +125,9 @@ The software architecture for this element of the network is composed of the fol
 * The **WebServices** software component, a web application developed under the Django Framework. This web services provide a Graphical User Interface (GUI) to all the users of the N-Server: M-Operators, G-Operators and N-Operator.
 * The **Protocol** software component that is a Python application daemon running on the Debian OS.  This is the software component responsible for exchanging data in between G- and M- software clients. 
 
-The utilization of a separated software component for implementing the Client-IF services is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of AMP RPC protocol, provided by the Twisted Network Framework (see Annex A of this document for further details on the protocol selection). 
+The utilization of a separated software component for implementing the services offered to software clients, is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of AMP RPC protocol, provided by the Twisted Network Framework (see Annex A of this document for further details on the protocol selection). 
 
-The utilization of a Web Development Framework like Django will ease the implementation of the user interfaces and the information storage in a database like MySQL. Native database access libraries included in Python will permit an easy-access also to the information of the database by re-using the SATNet Model DB also in the Client-IF Daemon component. 
+The utilization of a Web Development Framework like Django will ease the implementation of the user interfaces and the information storage in a database like MySQL. Native database access libraries included in Python will permit an easy-access also to the information of the database by re-using the SATNet Model DB also in the Protocol component. 
 
 ![N-Server architecture](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-Architecture-NServer-1.0.png)
 
@@ -285,7 +285,7 @@ The following flowcharts represent the implementation of the activities that the
 
 ### Interface Requirements
 
-* Client-IF implementation (RPC)
+* Protocol implementation (RPC)
 * AMP over Twisted over TCP
 
 ### Development Requirements
