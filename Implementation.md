@@ -7,9 +7,9 @@
 === Twisted ===
 
 * Website [Twisted Matrix](https://twistedmatrix.com)
-** Main developers guide: [The Twisted Documentation (.pdf)](http://twistedmatrix.com/documents/current/core/howto/book.pdf)
-** Documentation Section: [Twisted Official Documentation](https://twistedmatrix.com/trac/wiki/Documentation)
-** Debian installation: "sudo apt-get install python-twisted"
+    * Main developers guide: [The Twisted Documentation (.pdf)](http://twistedmatrix.com/documents/current/core/howto/book.pdf)
+    * Documentation Section: [Twisted Official Documentation](https://twistedmatrix.com/trac/wiki/Documentation)
+    * Debian installation: "sudo apt-get install python-twisted"
 
 <hr/>
 <div class="footer">
