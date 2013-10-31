@@ -70,6 +70,7 @@
 | AD-0 | Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
 | AD-1 | User Specification | satnet-1-UserSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
 | AD-2 | R1 Release Specification | satnet-2-R1-ReleaseSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
+| AD-4 | R1 Testing | satnet-4-R1-Testing | CalPoly - rtubiopa@calpoly.edu | DRAFT |
 
 ## Reference Documents
 
@@ -213,6 +214,11 @@ The following flowcharts represent the implementation of the activities that the
 
 ## General Requirements
 
+* Include license in every source file
+* Programming style guide
+* Comments style guide
+* Logging system
+
 ## N-Server Requirements
 
 ## WebServices Component Requirements
@@ -221,15 +227,31 @@ The following flowcharts represent the implementation of the activities that the
 
 ### Functional Requirements
 
-### Implementation Requirements
+### OS Integration Requirements
 
-### Integration Requirements
+* Target platform
+* Logging system
+* Daemonization
+* Command Line Interface
+* Configuration system
+* Usage of Twisted/AMP library.
 
 ### Interface Requirements
 
+* Client-IF implementation (RPC)
+* AMP over Twisted over TCP
+
 ### Development Requirements
 
+* Eclipse environment
+* GitHub repository usage
+    * Directory for Callbacks and Callbacks-TESTS
+    * Directory for Daemon and Daemon-TESTS
+
 ### Testing Requirements
+
+* Test suite to be used
+* TBD, in accordance with AD-4-R1-Testing
 
 <!-- %%%%tex:\newpage -->
 
