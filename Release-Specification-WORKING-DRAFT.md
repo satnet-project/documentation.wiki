@@ -122,7 +122,7 @@ The development of this release is structured in the 3 phases described in the s
         * G-Client-TESTING: software for testing the integration of the N-System.
 * Deliverables:
     * Documents: satnet-2-R1-ReleaseSpecification (update), satnet-3-R1-SoftwareArchitecture (update)
-    * Documents: satnet-4-R1-TestReport (components)
+    * Documents: satnet-4-R1-Testing (components)
     * Software: N-System-R1-INTEGRATION, M-Client-TESTING, G-Client-TESTING
 
 ### R1-C: Candidate
@@ -136,7 +136,7 @@ The development of this release is structured in the 3 phases described in the s
         * M-Client-TESTING: software for testing the N-System.
         * G-Client-TESTING: software for testing the N-System.
 * Deliverables:
-    * Documents: satnet-4-R1-TestReport (system)
+    * Documents: satnet-4-R1-Testing (system)
     * Software: N-System-R1-CANDIDATE, M-Client-TESTING, G-Client-TESTING
 
 ### R1-D: Operational Testing
@@ -149,7 +149,7 @@ The development of this release is structured in the 3 phases described in the s
         * M-Client-TESTING: software for testing the N-System.
         * G-Client-TESTING: software for testing the N-System.
 * Deliverables:
-    * Documents: satnet-4-R1-TestReport (system)
+    * Documents: satnet-4-R1-Testing (system)
     * Software: N-System-R1-FINAL, M-Client-TESTING, G-Client-TESTING
 
 <!-- %%%%tex: \newpage -->
