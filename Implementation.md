@@ -2,6 +2,9 @@
 
 ### Python
 
+* Website [Python Official]()
+    * Hitchhiker's Guide to Python [Guide (.html)](http://docs.python-guide.org/en/latest/)
+
 ### Django
 
 * Website [Twisted Matrix](https://twistedmatrix.com)
