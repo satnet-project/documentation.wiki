@@ -41,3 +41,13 @@ The Client-IF Daemon software component is composed of the following libraries a
 * A **Daemon application** that includes the main execution loop for this daemon, together with the link for the usage of the SATNet DB model library. It also holds the runtime data of the application and is responsible for its startup, which involves reading configuration, processing command line arguments, operating system integration and setting up the required logging system.
 
 All the interfaces among these components will be defined in the requirements section.
+
+<hr/>
+<div class="footer">
+<center>
+<br/>
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png"/>
+<br/>
+</a>This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
+</center>
+</div>
