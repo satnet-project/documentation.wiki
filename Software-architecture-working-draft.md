@@ -473,6 +473,8 @@ Figures below show the current definition for the repository.
 
 The data type definitions included in this section utilize the JSON notation for defining those types in an abstract way.
 
+* Along the following data type definitions, all identifiers are supposed to be __unique__.
+
 ## Ground Station Configuration Data Type
 
 * Ground Station concept: facility located at a given place, that has a set of communications channels to be exploited during the time slots on which operators are available.
@@ -558,9 +560,10 @@ The data type definitions included in this section utilize the JSON notation for
 
 ```json
 {
-    "identifier": "slot-DEADBEEF",
-    "slotStart": "10:45",
-    "slotEnd": "11:45",
+    "identifier": "slot-2014071710001100-MyGroundStation",
+    "slotDate": "07/17/2014",
+    "slotStart": "10:00",
+    "slotEnd": "11:00",
     "gsIdentifier": "My Ground Station",
     "scIdentifier": "My Spacecraft",
     "scChannel": "fastChannel",
