@@ -309,6 +309,8 @@ The following flowcharts represent the implementation of the activities that the
 | PRT-FUN-130 | **Operation Slot End (2)** |
 |             | The protocol shall close all connections to the entities involved in a remote operation when the booked slot for that operation takes to an end. |
 
+<!-- %%%%tex:\newpage -->
+
 ### Network Interface Requirements
 
 <!-- %%%%style:reqTable -->
