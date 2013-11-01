@@ -550,6 +550,23 @@ The data type definitions included in this section utilize the JSON notation for
 }
 ```
 
+<!-- %%%%tex:\newpage -->
+
+## Operation Slot Data Type
+
+* Operation Slot concept: time slot during which a given ground station can operate a given spacecraft through one its channels. This channel matches the communications requirements of, at least, one of the communication channels of the spacecraft. 
+
+```json
+{
+    "identifier": "slot-DEADBEEF",
+    "slotStart": "10:45",
+    "slotEnd": "11:45",
+    "gsIdentifier": "My Ground Station",
+    "scIdentifier": "My Spacecraft",
+    "scChannel": "fastChannel",
+}
+```
+
 <hr/>
 <div class="footer">
 <center>
