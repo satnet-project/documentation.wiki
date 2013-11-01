@@ -319,16 +319,16 @@ The following flowcharts represent the implementation of the activities that the
 |---|---|
 | PRT-NIF-010 | **Protocol Remote Procedure Calls, N-Server Side** |
 |             | The protocol shall implement the following methods of the Client-IF interface: "startRemote()", "endRemote()", "sendMsg()", in accordance with the following method definition: |
-|             | synchronous uint32 code = startRemote(uint32 clientId, uint32 slotId)  |
-|             |     _code_ = { 0="<clientId> available", -1="<clientId> not available.", -2="<slotId> not available." } |
-|             | asynchronous void endRemote()  |
-|             | asynchronous void sendMsg(byte[] data, uint32 len)  |
+|             | synchronous uint32 code = **startRemote**(uint32 clientId, uint32 slotId)  |
+|             | &#x09;_code_ = { 0="<clientId> available", -1="<clientId> not available.", -2="<slotId> not available." } |
+|             | asynchronous void **endRemote**()  |
+|             | asynchronous void **sendMsg**(byte[] data, uint32 len)  |
 | PRT-NIF-020 | **Protocol Remote Procedure Calls, Client Side** |
 |             | Protocol clients shall implement the following methods of the Client-IF interface: "notifyError()", "notifyConnection()", "notifyMsg()", "notifySlotEnd()", in accordance with the following method definition: |
-|             | asynchronous void notifyError(String description)  |
-|             | asynchronous void notifyConnection(uint32 clientId)  |
-|             | asynchronous void notifyMsg(byte[] data, uint32 len)  |
-|             | asynchronous void notifySlotEnd(uint32 slotId)  |
+|             | asynchronous void **notifyError**(String description)  |
+|             | asynchronous void **notifyConnection**(uint32 clientId)  |
+|             | asynchronous void **notifyMsg**(byte[] data, uint32 len)  |
+|             | asynchronous void **notifySlotEnd**(uint32 slotId)  |
 
 ### OS Integration Requirements
 
