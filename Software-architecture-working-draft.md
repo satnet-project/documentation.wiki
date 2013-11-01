@@ -382,13 +382,7 @@ The following flowcharts represent the implementation of the activities that the
 | WEB-FUN-020 | **Un-registration (3)** |
 |             | The WebServices component shall log this event in the logging system. |
 | WEB-FUN-020 | **Configuration (1)** |
-|             | The WebServices component shall permit the configuration of ground stations to authenticated G-Operators, through the following parameters: |
-|             |  struct GroundStation<br/>
-{<br/> 
-&nbsp;struct location;<br/>
-&nbsp;struct time_t[] availability;<br/> 
-&nbsp;struct channel_t[] channels;<br/>
- };<br/> |
+|             | The WebServices component shall permit the configuration of ground stations to authenticated G-Operators, through a <GroundStation> parameter as defined in _Annex C_. |
 
 ### Interface Requirements
 
@@ -474,6 +468,46 @@ Figures below show the current definition for the repository.
 ![WebServices repository](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-WebServicesDirectory-1.0.png)
 
 ![Protocol repository](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-ProtocolDirectory-1.0.png)
+
+# Annex C: Data type definitions
+
+The data type definitions included in this section utilize the JSON notation for defining those types in an abstract way. Therefore, final implementation must 
+
+## Ground Station Configuration Data Type
+
+{
+    "identifier": "My Ground Station",
+    "contactElevation": 10.,                 % in degrees, float
+    "location" :
+    {
+        "latitude": 25.5000,                 % in degrees, float
+        "longitude": 0.0000,                 % in degrees, float
+    },
+    "channels":                              % array of supported channels
+    [
+        {
+             "channelId": "channel-01"       % Unique ID
+             "modulation": "FM",             % Supported: FM, BQSK...
+             "frequencyRange":
+             {
+                 "minimum": 450.54,          % in MHz
+                 "maximum": 800.23,          % in MHz
+             }
+             "bandwidth": [12.5, 25, 50],    % in KHz
+             "bitrate": [600, 1200, 2400],   % in bits per second
+             "polarization": ["LHCP", "RHCP", "LINEAR"],
+        }
+    ]
+    "availability":                     % array of days/hours
+    [
+        {
+             "date": "07/17/2014",      % "mm/dd/yyyy"
+             "slotStart": "10:00",      % "hh:mm"
+             "slotEnd": "11:00",        % "hh:mm"
+             "channelId": "channel-01", % As per previous definition
+        }
+    ]
+}
 
 <hr/>
 <div class="footer">
