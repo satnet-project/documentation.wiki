@@ -28,9 +28,9 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     </tr>
     <tr>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
-        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/></td>
         <td> <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/></td>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/></td>
     </tr>
     <tr>
         <td>[[Network|Network-Concept]]</td>
