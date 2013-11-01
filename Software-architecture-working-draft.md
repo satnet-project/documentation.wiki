@@ -146,7 +146,7 @@ The Protocol component is composed of the following libraries and applications:
 
 All the interfaces among these components will be defined in the requirements section.
 
-## Protocol Component
+## Protocol Messages Sequence
 
 This section contains the definition of the remote procedure calls to be invoked by either by client elements or by the server, for a bidirectional communication across the network. The remote procedure calls to be implemented by servers are the following:
 
