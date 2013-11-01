@@ -375,11 +375,11 @@ The following flowcharts represent the implementation of the activities that the
 |             | The WebServices component shall log this event in the logging system. |
 | WEB-FUN-020 | **Authentication** |
 |             | The WebServices component shall permit the access to the system only to registered users that have successfully undergo a per-session authentication process. |
-| WEB-FUN-020 | **Un-registration (1)** |
-|             | The WebServices component shall permit the unregistration of already registered users. |
-| WEB-FUN-020 | **Un-registration (2)** |
+| WEB-FUN-020 | **Unregister (1)** |
+|             | The WebServices component shall permit the unregister of already registered users. |
+| WEB-FUN-020 | **Unregister (2)** |
 |             | The WebServices component shall delete all user information from the SATNet DB database after undergoing the registration process. |
-| WEB-FUN-020 | **Un-registration (3)** |
+| WEB-FUN-020 | **Unregister (3)** |
 |             | The WebServices component shall log this event in the logging system. |
 | WEB-FUN-020 | **Configuration (1)** |
 |             | Authenticated G-Operators shall provide a _Ground Station Configuration Data Type_ parameter as defined in _Annex C_ for configuring the usage of their facilities. |
@@ -389,6 +389,12 @@ The following flowcharts represent the implementation of the activities that the
 |             | Authenticated M-Operators shall provide a _Spacecraft Configuration Data Type_ parameter as defined in _Annex C_ for configuring their spacecraft. |
 | WEB-FUN-020 | **Configuration (4)** |
 |             | Each M-Operator shall have a single ground station configured in the system. |
+| WEB-FUN-020 | **Configuration (5)** |
+|             | M-Operators shall retrieve the configuration for their spacecraft. |
+| WEB-FUN-020 | **Configuration (6)** |
+|             | The WebServices component shall permit only the usage of this service to authenticated M-Operators and G-Operators and only in their ground stations or spacecraft. |
+| WEB-FUN-020 | **Configuration (7)** |
+|             | The WebServices component shall log this event in the logging system. |
 
 ### Interface Requirements
 
