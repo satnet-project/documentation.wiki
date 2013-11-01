@@ -150,7 +150,7 @@ All the interfaces among these components will be defined in the requirements se
 
 This section contains the definition of the remote procedure calls to be invoked by either by client elements or by the server, for a bidirectional communication across the network. The remote procedure calls to be implemented by servers are the following:
 
-* connect(remote-id, slot-id), synchronous: whenever a client (either G- or M-) wants to connect to the central server for starting a remote spacecraft operation, with the remote client whose identifier is "remote-id".
+* startRemote(remote-id, slot-id), synchronous: whenever a client (either G- or M-) wants to connect to the central server for starting a remote spacecraft operation, with the remote client whose identifier is "remote-id".
     ** Returns a code indicating whether the slot has ended or not, and whether the other client required for the remote operation is still connected or not.
 * sendMsg(remote-id, msg), asynchronous: invoked for a client to send a message to the remote entity.
 * endRemote(), asynchronous: invoked by a client whenever this one wants to finalize the remote operation.
@@ -309,7 +309,18 @@ The following flowcharts represent the implementation of the activities that the
 
 ### Interface Requirements
 
-* Protocol implementation (RPC)
+|   |   |
+|---|---|
+| PRT-OSI-050 | **Protocol Interface Methods** |
+|             | The protocol shall implement the following methods of the Client-IF interface: "startRemote()", "endRemote()", "sendMsg()", in accordance with the following method definition: |
+|             | synchronous uint32 code = startRemote(uint32 clientId, uint32 slotId)  |
+|             | asynchronous void endRemote()  |
+|             | asynchronous void sendMsg(byte[] data, uint32 len)  |
+|             | Protocol clients shall implement the following methods of the Client-IF interface: "notifyError()", "notifyConnection()", "notifyMsg()", "notifySlotEnd()", in accordance with the following method definition: |
+|             | asynchronous void notifyError(String description)  |
+|             | asynchronous void notifyConnection(uint32 clientId)  |
+|             | asynchronous void notifyMsg(byte[] data, uint32 len)  |
+|             | asynchronous void notifySlotEnd(uint32 slotId)  |
 
 ### OS Integration Requirements
 
