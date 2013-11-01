@@ -383,7 +383,12 @@ The following flowcharts represent the implementation of the activities that the
 |             | The WebServices component shall log this event in the logging system. |
 | WEB-FUN-020 | **Configuration (1)** |
 |             | The WebServices component shall permit the configuration of ground stations to authenticated G-Operators, through the following parameters: |
-|             |  struct GroundStation<br/> {<br/> &nbsp;struct location;<br/> &nbsp;struct time_t[] availability;<br/> &nbsp;struct channel_t[] channels;<br/> };<br/> |
+|             |  struct GroundStation<br/>
+{<br/> 
+&nbsp;struct location;<br/>
+&nbsp;struct time_t[] availability;<br/> 
+&nbsp;struct channel_t[] channels;<br/>
+ };<br/> |
 
 ### Interface Requirements
 
