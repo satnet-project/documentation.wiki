@@ -283,7 +283,7 @@ The following flowcharts represent the implementation of the activities that the
 |   |   |
 |---|---|
 | PRT-FUN-010 | **Flowcharts** |
-|             | The protocol shall perform the tasks defined in flowcharts from sections _Protocol Messages Sequence_ and _Protocol Flowcharts_. |
+|             | The Protocol component shall perform the tasks defined in flowcharts from sections _Protocol Messages Sequence_ and _Protocol Flowcharts_. |
 | PRT-FUN-020 | **Connection (1)** |
 |             | The protocol shall permit software clients to start a remote connection through the remote procedure call to "connect()". |
 | PRT-FUN-030 | **Connection (2)** |
@@ -352,8 +352,56 @@ The following flowcharts represent the implementation of the activities that the
 <!-- %%%%tex:\newpage -->
 
 ## WebServices Component Requirements
+
 ### Functional Requirements
+
+|   |   |
+|---|---|protocol
+| WEB-FUN-010 | **Flowcharts** |
+|             | The WebServices component shall perform the tasks defined in flowcharts from section _WebServices Flowcharts_. |
+| WEB-FUN-020 | **Registration (1)** |
+|             | The WebServices component shall permit the registration of new users in the system. |
+| WEB-FUN-020 | **Registration (2)** |
+|             | The WebServices component shall permit the registration only of those users who provide valid data for the process. |
+| WEB-FUN-020 | **Registration (3)** |
+|             | The WebServices component shall permit the registration only of those users who have not been registered yet. |
+| WEB-FUN-020 | **Registration (4)** |
+|             | The N-System operator shall approve or deny the registration of new users before their registry in the system is effective. |
+| WEB-FUN-020 | **Registration (5)** |
+|             | The WebServices component shall send an email to the users whose registration in the system had been approved. |
+| WEB-FUN-020 | **Registration (6)** |
+|             | The WebServices component shall store the data of new users in the SATNet DB database. |
+| WEB-FUN-020 | **Registration (7)** |
+|             | The WebServices component shall log this event in the logging system. |
+| WEB-FUN-020 | **Authentication** |
+|             | The WebServices component shall permit the access to the system only to registered users that have successfully undergo a per-session authentication process. |
+| WEB-FUN-020 | **Un-registration (1)** |
+|             | The WebServices component shall permit the unregistration of already registered users. |
+| WEB-FUN-020 | **Un-registration (2)** |
+|             | The WebServices component shall delete all user information from the SATNet DB database after undergoing the registration process. |
+| WEB-FUN-020 | **Un-registration (3)** |
+|             | The WebServices component shall log this event in the logging system. |
+| WEB-FUN-020 | **Configuration (1)** |
+|             | The WebServices component shall permit the configuration of ground stations to authenticated G-Operators, through the following parameters: |
+|             | 
+`struct GroundStation
+{
+&nbsp;struct location;
+&nbsp;struct time_t[] availability;
+&nbsp;struct channel_t[] channels;
+};`
+|
+
+
 ### Interface Requirements
+
+|   |   |
+|---|---|protocol
+| WEB-API-010 | **WebServices API** |
+|             | The controllers that process the Web user requests shall implement only the following functions: |
+|             | |
+|             | _Even though for release 1 this API is not going to be accessible through the Internet, defining it in this way will permit expose it to the public through JSON-RPC over HTTPS in future software releases._ |
+
 ### OS Integration Requirements
 
 <!-- %%%%tex:\newpage -->
