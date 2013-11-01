@@ -487,13 +487,13 @@ The data type definitions included in this section utilize the JSON notation for
     "channels":
     [ 
         { 
-             "channelId": "channel-01"
+             "channelId": "channel-01",
              "modulation": "FM",
              "frequencyRange": 
              { 
                  "minimum": 450.54,
                  "maximum": 800.23,
-             } 
+             },
              "bandwidth": [12.5, 25, 50],
              "bitrate": [600, 1200, 2400],
              "polarization": ["LHCP", "RHCP", "LINEAR"], 
