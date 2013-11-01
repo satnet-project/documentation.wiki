@@ -359,6 +359,10 @@ The following flowcharts represent the implementation of the activities that the
 |---|---|protocol
 | WEB-FUN-010 | **Flowcharts** |
 |             | The WebServices component shall perform the tasks defined in flowcharts from section _WebServices Flowcharts_. |
+| WEB-FUN-020 | **Authentication** |
+|             | The WebServices component shall only permit the usage of the web services to authenticated users, with the single exception of the registration service. |
+| WEB-FUN-020 | **Logging** |
+|             | The WebServices component shall log all events in the logging system, as required per the flowcharts from section _WebServices Flowcharts_. |
 | WEB-FUN-020 | **Registration (1)** |
 |             | The WebServices component shall permit the registration of new users in the system. |
 | WEB-FUN-020 | **Registration (2)** |
@@ -379,8 +383,6 @@ The following flowcharts represent the implementation of the activities that the
 |             | The WebServices component shall permit the unregister of already registered users. |
 | WEB-FUN-020 | **Unregister (2)** |
 |             | The WebServices component shall delete all user information from the SATNet DB database after undergoing the registration process. |
-| WEB-FUN-020 | **Unregister (3)** |
-|             | The WebServices component shall log this event in the logging system. |
 | WEB-FUN-020 | **Configuration (1)** |
 |             | Authenticated G-Operators shall provide a _Ground Station Configuration Data Type_ parameter as defined in _Annex C_ for configuring the usage of their facilities. |
 | WEB-FUN-020 | **Configuration (2)** |
@@ -393,8 +395,18 @@ The following flowcharts represent the implementation of the activities that the
 |             | M-Operators shall retrieve the configuration for their spacecraft. |
 | WEB-FUN-020 | **Configuration (6)** |
 |             | The WebServices component shall permit only the usage of this service to authenticated M-Operators and G-Operators and only in their ground stations or spacecraft. |
-| WEB-FUN-020 | **Configuration (7)** |
-|             | The WebServices component shall log this event in the logging system. |
+| WEB-FUN-020 | **Slot Booking (1)** |
+|             | The WebServices component shall show to the M-Operators all the available and compatible operation slots over any registered ground stations that will permit the remote operation of their spacecraft (flowchart _Book Operation Slots - Selection_). |
+| WEB-FUN-020 | **Slot Booking (3)** |
+|             | M-Operators shall book the required operation slots through the WebServices component. |
+| WEB-FUN-020 | **Slot Booking (4)** |
+|             | Once available and compatible operation slots are shown to M-Operators, they will remain marked as "selected" in the database of the system and, thus, will not be shown for selection to other users. |
+| WEB-FUN-020 | **Slot Booking (5)** |
+|             | The maximum time that an operation slot can remain in "selected" mode is 5 minutes **(TBD)**. |
+| WEB-FUN-020 | **Slot Booking (6)** |
+|             | The operation slots booked by a given M-Operator shall be stored like that in the SATNet DB database. |
+| WEB-FUN-020 | **Slot Booking (7)** |
+|             | The operation slots booked by a given M-Operator shall not be shown to other spacecraft oeprators. |
 
 ### Interface Requirements
 
