@@ -475,20 +475,20 @@ The data type definitions included in this section utilize the JSON notation for
 
 ## Ground Station Configuration Data Type
 
-{ <br/>
-    "identifier": "My Ground Station", <br/>
-    "contactElevation": 10.,                 % in degrees, float <br/>
-    "location" : <br/>
-    { <br/>
-        "latitude": 25.5000,                 % in degrees, float <br/>
-        "longitude": 0.0000,                 % in degrees, float <br/>
-    }, <br/>
-    "channels":                              % array of supported channels <br/>
-    [ <br/>
-        { <br/>
-             "channelId": "channel-01"       % Unique ID <br/>
-             "modulation": "FM",             % Supported: FM, BQSK... <br/>
-             "frequencyRange": <br/>
+> { <br/>
+>>    "identifier": "My Ground Station", <br/>
+>>    "contactElevation": 10.,                 % in degrees, float <br/>
+>>    "location" : <br/>
+>>    { <br/>
+>>>        "latitude": 25.5000,                 % in degrees, float <br/>
+>>>        "longitude": 0.0000,                 % in degrees, float <br/>
+>>    }, <br/>
+>>    "channels":                              % array of supported channels <br/>
+>>    [ <br/>
+>>>        { <br/>
+>>>>             "channelId": "channel-01"       % Unique ID <br/>
+>>>>             "modulation": "FM",             % Supported: FM, BQSK... <br/>
+>>>>             "frequencyRange": <br/>
              { <br/>
                  "minimum": 450.54,          % in MHz <br/>
                  "maximum": 800.23,          % in MHz <br/>
