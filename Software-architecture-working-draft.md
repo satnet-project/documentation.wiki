@@ -83,6 +83,7 @@
 | RD-2 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
 | RD-3 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
 | RD-4 | UML Specification | http://www.omg.org/spec/UML/ | www.omg.org | 2.4.1 |
+| RD-5 | Python Naming Convention | | |
 
 <!-- %%%%tex:\newpage -->
 
@@ -236,7 +237,7 @@ The following flowcharts represent the implementation of the activities that the
 |             | Unless otherwise so stated, no documentation that can be extracted from the source code must be uploaded to the repository. |
 |             | _This documentation will be generated outside the repository and uploaded to the website._ |
 | GEN-REP-050 | **Structure** |
-|             | The main structure for the repository shall be the one defined in section "Repository Structure". |
+|             | The main structure for the repository shall use the directories and file hierarchy defined in "Annex B: Repository Organization". |
 
 ## Protocol Component Requirements
 
@@ -361,6 +362,12 @@ _ZeroMQ_ is a very fast protocol for data messaging in between nodes of a distri
 _gevents_ is neither a RPC library, nor a message exchanging system: is a very fast and light libevent adaptation to Python that permits the execution of concurrent Greenlets, as a response to the events detected on an underneath socket connection. This way, the usage of such a technology would involve either to impose the usage of Python as network clients (for re-using the same gevents based library both on clients and servers), or to carry out an independent development on the client-side.
 
 _Twisted with AMP_ permits a fast events based development and has support for multiple languages. It has a good performance (see link [Twisted benchmarks](http://nichol.as/asynchronous-servers-in-python)), good support and documentation. It only lacks of some flexibility when it comes to select the serialization and RPC protocol, and it might be hard to use in embedded systems with few hardware resources.
+
+# Annex B: Repository Organization
+
+This annex contains the definition of the files and directories structure for the GIT repository of the release 1. This definition contains the main files and directories; however, additional files are permitted to be included whenever they are added to the directories of the packages that they belong.
+
+In order to define additional packages, Python names convention as per [RD-4] apply.
 
 <hr/>
 <div class="footer">
