@@ -83,7 +83,7 @@
 | RD-2 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
 | RD-3 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
 | RD-4 | UML Specification | http://www.omg.org/spec/UML/ | www.omg.org | 2.4.1 |
-| RD-5 | Python Naming Convention | | |
+| RD-5 | Style Guide for Python Code | PEP-08 | www.python.org | 2013.08.01 |
 
 <!-- %%%%tex:\newpage -->
 
@@ -367,7 +367,13 @@ _Twisted with AMP_ permits a fast events based development and has support for m
 
 This annex contains the definition of the files and directories structure for the GIT repository of the release 1. This definition contains the main files and directories; however, additional files are permitted to be included whenever they are added to the directories of the packages that they belong.
 
-In order to define additional packages, Python names convention as per [RD-4] apply.
+In order to define additional packages and modules, Python names convention as per [RD-5] apply. However, new directories and files must only be placed under the current directory hierarchy.
+
+Figures below show the current definition for the repository.
+
+![WebServices repository](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-WebServicesDirectory-1.0.png)
+
+![Protocol repository](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-ProtocolDirectory-1.0.png)
 
 <hr/>
 <div class="footer">
