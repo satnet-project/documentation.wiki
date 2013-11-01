@@ -522,7 +522,7 @@ The data type definitions included in this section utilize the JSON notation for
     "TLE": 
     {
         "url": "http://www.celestrak.com/NORAD/elements/cubesat.txt",
-        "spacecraftId": XATCOBEO,
+        "spacecraftId": "XATCOBEO",
     }, 
     "channels":
     [ 
