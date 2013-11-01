@@ -475,39 +475,39 @@ The data type definitions included in this section utilize the JSON notation for
 
 ## Ground Station Configuration Data Type
 
-{
-    "identifier": "My Ground Station",
-    "contactElevation": 10.,                 % in degrees, float
-    "location" :
-    {
-        "latitude": 25.5000,                 % in degrees, float
-        "longitude": 0.0000,                 % in degrees, float
-    },
-    "channels":                              % array of supported channels
-    [
-        {
-             "channelId": "channel-01"       % Unique ID
-             "modulation": "FM",             % Supported: FM, BQSK...
-             "frequencyRange":
-             {
-                 "minimum": 450.54,          % in MHz
-                 "maximum": 800.23,          % in MHz
-             }
-             "bandwidth": [12.5, 25, 50],    % in KHz
-             "bitrate": [600, 1200, 2400],   % in bits per second
-             "polarization": ["LHCP", "RHCP", "LINEAR"],
-        }
-    ]
-    "availability":                     % array of days/hours
-    [
-        {
-             "date": "07/17/2014",      % "mm/dd/yyyy"
-             "slotStart": "10:00",      % "hh:mm"
-             "slotEnd": "11:00",        % "hh:mm"
-             "channelId": "channel-01", % As per previous definition
-        }
-    ]
-}
+{ <br/>
+    "identifier": "My Ground Station", <br/>
+    "contactElevation": 10.,                 % in degrees, float <br/>
+    "location" : <br/>
+    { <br/>
+        "latitude": 25.5000,                 % in degrees, float <br/>
+        "longitude": 0.0000,                 % in degrees, float <br/>
+    }, <br/>
+    "channels":                              % array of supported channels <br/>
+    [ <br/>
+        { <br/>
+             "channelId": "channel-01"       % Unique ID <br/>
+             "modulation": "FM",             % Supported: FM, BQSK... <br/>
+             "frequencyRange": <br/>
+             { <br/>
+                 "minimum": 450.54,          % in MHz <br/>
+                 "maximum": 800.23,          % in MHz <br/>
+             } <br/>
+             "bandwidth": [12.5, 25, 50],    % in KHz <br/>
+             "bitrate": [600, 1200, 2400],   % in bits per second <br/>
+             "polarization": ["LHCP", "RHCP", "LINEAR"], <br/>
+        } <br/>
+    ] <br/>
+    "availability":                     % array of days/hours <br/>
+    [ <br/>
+        { <br/>
+             "date": "07/17/2014",      % "mm/dd/yyyy" <br/>
+             "slotStart": "10:00",      % "hh:mm" <br/>
+             "slotEnd": "11:00",        % "hh:mm" <br/>
+             "channelId": "channel-01", % As per previous definition <br/>
+        } <br/>
+    ] <br/>
+} <br/>
 
 <hr/>
 <div class="footer">
