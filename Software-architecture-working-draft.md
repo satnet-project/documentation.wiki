@@ -471,9 +471,11 @@ Figures below show the current definition for the repository.
 
 # Annex C: Data type definitions
 
-The data type definitions included in this section utilize the JSON notation for defining those types in an abstract way. Therefore, final implementation must 
+The data type definitions included in this section utilize the JSON notation for defining those types in an abstract way.
 
 ## Ground Station Configuration Data Type
+
+* Ground Station concept: facility located at a given place, that has a set of communications channels to be exploited during the time slots on which operators are available.
 
 ```json
 {
@@ -515,11 +517,13 @@ The data type definitions included in this section utilize the JSON notation for
 
 ## Spacecraft Configuration Data Type
 
+* Spacecraft concept: mobile device that has a set of communications channels to permit its remote operation through a ground station. 
+
 ```json
 {
     "identifier": "My Spacecraft", 
     "callsign": "KXSC02",
-    "TLE": 
+    "tracking": 
     {
         "url": "http://www.celestrak.com/NORAD/elements/cubesat.txt",
         "spacecraftId": "XATCOBEO",
