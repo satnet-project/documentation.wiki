@@ -478,39 +478,73 @@ The data type definitions included in this section utilize the JSON notation for
 ```json
 {
     "identifier": "My Ground Station", 
-    "contactElevation": 10.,                 % in degrees, float
+    "contactElevation": 10.4,
     "location" : 
     {
-        "latitude": 25.5000,                 % in degrees, float 
-        "longitude": 0.0000,                 % in degrees, float 
+        "latitude": 25.5000,
+        "longitude": 0.0000,
     }, 
-    "channels":                              % array of supported channels 
+    "channels":
     [ 
         { 
-             "channelId": "channel-01"       % Unique ID 
-             "modulation": "FM",             % Supported: FM, BQSK... 
+             "channelId": "channel-01"
+             "modulation": "FM",
              "frequencyRange": 
              { 
-                 "minimum": 450.54,          % in MHz 
-                 "maximum": 800.23,          % in MHz 
+                 "minimum": 450.54,
+                 "maximum": 800.23,
              } 
-             "bandwidth": [12.5, 25, 50],    % in KHz 
-             "bitrate": [600, 1200, 2400],   % in bits per second 
+             "bandwidth": [12.5, 25, 50],
+             "bitrate": [600, 1200, 2400],
              "polarization": ["LHCP", "RHCP", "LINEAR"], 
         } 
     ] 
-    "availability":                     % array of days/hours 
+    "availability":
     [ 
         { 
-             "date": "07/17/2014",      % "mm/dd/yyyy" 
-             "slotStart": "10:00",      % "hh:mm" 
-             "slotEnd": "11:00",        % "hh:mm" 
-             "channelId": "channel-01", % As per previous definition 
+             "date": "07/17/2014",
+             "slotStart": "10:00",
+             "slotEnd": "11:00",
+             "channelId": "channel-01",
         } 
     ] 
 }
 ```
 
+<!-- %%%%tex:\newpage -->
+
+## Spacecraft Configuration Data Type
+
+```json
+{
+    "identifier": "My Spacecraft", 
+    "callsign": "KXSC02"
+    "TLE": 
+    {
+        "url": "http://www.celestrak.com/NORAD/elements/cubesat.txt",
+        "spacecraftId": XATCOBEO,
+    }, 
+    "channels":
+    [ 
+        { 
+             "channelId": "slowChannel"
+             "modulation": "FM",
+             "frequency": "457.356",
+             "bandwidth": "25",
+             "bitrate": "600",
+             "polarization": "LHCP", 
+        },
+        { 
+             "channelId": "fastChannel"
+             "modulation": "FM",
+             "frequency": "457.356",
+             "bandwidth": "50",
+             "bitrate": "1200",
+             "polarization": "RHCP", 
+        } 
+    ] 
+}
+```
 
 <hr/>
 <div class="footer">
