@@ -235,6 +235,8 @@ The following flowcharts represent the implementation of the activities that the
 | GEN-OST-060 | **Target Platform (6)** |
 |             | The target platform shall provide an Apache web server. |
 
+<!-- %%%%tex:\newpage -->
+
 ## Development Requirements
 
 * Include license in every source file
@@ -309,6 +311,8 @@ The following flowcharts represent the implementation of the activities that the
 
 ### Network Interface Requirements
 
+<!-- %%%%style:reqTable -->
+
 |   |   |
 |---|---|
 | PRT-NIF-010 | **Protocol Remote Procedure Calls, N-Server Side** |
@@ -324,6 +328,8 @@ The following flowcharts represent the implementation of the activities that the
 |             | asynchronous void notifySlotEnd(uint32 slotId)  |
 
 ### OS Integration Requirements
+
+<!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
