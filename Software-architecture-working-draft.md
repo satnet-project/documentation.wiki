@@ -498,7 +498,7 @@ The data type definitions included in this section utilize the JSON notation for
              "bitrate": [600, 1200, 2400],
              "polarization": ["LHCP", "RHCP", "LINEAR"], 
         } 
-    ] 
+    ],
     "availability":
     [ 
         { 
@@ -518,7 +518,7 @@ The data type definitions included in this section utilize the JSON notation for
 ```json
 {
     "identifier": "My Spacecraft", 
-    "callsign": "KXSC02"
+    "callsign": "KXSC02",
     "TLE": 
     {
         "url": "http://www.celestrak.com/NORAD/elements/cubesat.txt",
@@ -527,7 +527,7 @@ The data type definitions included in this section utilize the JSON notation for
     "channels":
     [ 
         { 
-             "channelId": "slowChannel"
+             "channelId": "slowChannel",
              "modulation": "FM",
              "frequency": "457.356",
              "bandwidth": "25",
@@ -535,7 +535,7 @@ The data type definitions included in this section utilize the JSON notation for
              "polarization": "LHCP", 
         },
         { 
-             "channelId": "fastChannel"
+             "channelId": "fastChannel",
              "modulation": "FM",
              "frequency": "457.356",
              "bandwidth": "50",
