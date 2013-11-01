@@ -355,58 +355,64 @@ The following flowcharts represent the implementation of the activities that the
 
 ### Functional Requirements
 
+<!-- %%%%style:reqTable -->
+
 |   |   |
 |---|---|protocol
 | WEB-FUN-010 | **Flowcharts** |
 |             | The WebServices component shall perform the tasks defined in flowcharts from section _WebServices Flowcharts_. |
 | WEB-FUN-020 | **Authentication** |
 |             | The WebServices component shall only permit the usage of the web services to authenticated users, with the single exception of the registration service. |
-| WEB-FUN-020 | **Logging** |
+| WEB-FUN-030 | **Logging** |
 |             | The WebServices component shall log all events in the logging system, as required per the flowcharts from section _WebServices Flowcharts_. |
-| WEB-FUN-020 | **Registration (1)** |
+| WEB-FUN-040 | **Registration (1)** |
 |             | The WebServices component shall permit the registration of new users in the system. |
-| WEB-FUN-020 | **Registration (2)** |
+| WEB-FUN-050 | **Registration (2)** |
 |             | The WebServices component shall permit the registration only of those users who provide valid data for the process. |
-| WEB-FUN-020 | **Registration (3)** |
+| WEB-FUN-060 | **Registration (3)** |
 |             | The WebServices component shall permit the registration only of those users who have not been registered yet. |
-| WEB-FUN-020 | **Registration (4)** |
+| WEB-FUN-070 | **Registration (4)** |
 |             | The N-System operator shall approve or deny the registration of new users before their registry in the system is effective. |
-| WEB-FUN-020 | **Registration (5)** |
+| WEB-FUN-080 | **Registration (5)** |
 |             | The WebServices component shall send an email to the users whose registration in the system had been approved. |
-| WEB-FUN-020 | **Registration (6)** |
+| WEB-FUN-090 | **Registration (6)** |
 |             | The WebServices component shall store the data of new users in the SATNet DB database. |
-| WEB-FUN-020 | **Registration (7)** |
+| WEB-FUN-100 | **Registration (7)** |
 |             | The WebServices component shall log this event in the logging system. |
-| WEB-FUN-020 | **Authentication** |
+| WEB-FUN-110 | **Authentication** |
 |             | The WebServices component shall permit the access to the system only to registered users that have successfully undergo a per-session authentication process. |
-| WEB-FUN-020 | **Unregister (1)** |
+| WEB-FUN-120 | **Unregister (1)** |
 |             | The WebServices component shall permit the unregister of already registered users. |
-| WEB-FUN-020 | **Unregister (2)** |
+| WEB-FUN-130 | **Unregister (2)** |
 |             | The WebServices component shall delete all user information from the SATNet DB database after undergoing the registration process. |
-| WEB-FUN-020 | **Configuration (1)** |
+| WEB-FUN-140 | **Configuration (1)** |
 |             | Authenticated G-Operators shall provide a _Ground Station Configuration Data Type_ parameter as defined in _Annex C_ for configuring the usage of their facilities. |
-| WEB-FUN-020 | **Configuration (2)** |
+| WEB-FUN-150 | **Configuration (2)** |
 |             | Each G-Operator shall have a single ground station configured in the system. |
-| WEB-FUN-020 | **Configuration (3)** |
+| WEB-FUN-160 | **Configuration (3)** |
 |             | Authenticated M-Operators shall provide a _Spacecraft Configuration Data Type_ parameter as defined in _Annex C_ for configuring their spacecraft. |
-| WEB-FUN-020 | **Configuration (4)** |
+| WEB-FUN-170 | **Configuration (4)** |
 |             | Each M-Operator shall have a single ground station configured in the system. |
-| WEB-FUN-020 | **Configuration (5)** |
+| WEB-FUN-180 | **Configuration (5)** |
 |             | M-Operators shall retrieve the configuration for their spacecraft. |
-| WEB-FUN-020 | **Configuration (6)** |
+| WEB-FUN-190 | **Configuration (6)** |
 |             | The WebServices component shall permit only the usage of this service to authenticated M-Operators and G-Operators and only in their ground stations or spacecraft. |
-| WEB-FUN-020 | **Slot Booking (1)** |
+| WEB-FUN-200 | **Slot Booking (1)** |
 |             | The WebServices component shall show to the M-Operators all the available and compatible operation slots over any registered ground stations that will permit the remote operation of their spacecraft (flowchart _Book Operation Slots - Selection_). |
-| WEB-FUN-020 | **Slot Booking (3)** |
+| WEB-FUN-210 | **Slot Booking (3)** |
 |             | M-Operators shall book the required operation slots through the WebServices component. |
-| WEB-FUN-020 | **Slot Booking (4)** |
+| WEB-FUN-220 | **Slot Booking (4)** |
 |             | Once available and compatible operation slots are shown to M-Operators, they will remain marked as "selected" in the database of the system and, thus, will not be shown for selection to other users. |
-| WEB-FUN-020 | **Slot Booking (5)** |
+| WEB-FUN-230 | **Slot Booking (5)** |
 |             | The maximum time that an operation slot can remain in "selected" mode is 5 minutes **(TBD)**. |
-| WEB-FUN-020 | **Slot Booking (6)** |
+| WEB-FUN-240 | **Slot Booking (6)** |
 |             | The operation slots booked by a given M-Operator shall be stored like that in the SATNet DB database. |
-| WEB-FUN-020 | **Slot Booking (7)** |
+| WEB-FUN-250 | **Slot Booking (7)** |
 |             | The operation slots booked by a given M-Operator shall not be shown to other spacecraft oeprators. |
+| WEB-FUN-260 | **View Booked Slot (1)** |
+|             | G-Operators shall view the slots booked by a remote M-Operator. |
+| WEB-FUN-270 | **View Booked Slot (1)** |
+|             | Each operation slot shown to a G-Operator over the related ground station shall show both the identifier of the remote M-Operator and the channel requested. |
 
 ### Interface Requirements
 
@@ -418,6 +424,15 @@ The following flowcharts represent the implementation of the activities that the
 |             | _Even though for release 1 this API is not going to be accessible through the Internet, defining it in this way will permit expose it to the public through JSON-RPC over HTTPS in future software releases._ |
 
 ### OS Integration Requirements
+
+<!-- %%%%style:reqTable -->
+
+|   |   |
+|---|---|
+| PRT-OSI-050 | **Apache Server and Django Framework** |
+|             | The WebServices component shall be executed within the Django framework running on an Apache 2 server. |
+| PRT-OSI-060 | **Logging System** |
+|             | The protocol shall output its log to the logging system of the Django framework. |
 
 <!-- %%%%tex:\newpage -->
 
