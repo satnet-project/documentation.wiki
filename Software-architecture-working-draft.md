@@ -307,15 +307,16 @@ The following flowcharts represent the implementation of the activities that the
 | PRT-FUN-130 | **Operation Slot End (2)** |
 |             | The protocol shall close all connections to the entities involved in a remote operation when the booked slot for that operation takes to an end. |
 
-### Interface Requirements
+### Network Interface Requirements
 
 |   |   |
 |---|---|
-| PRT-OSI-050 | **Protocol Interface Methods** |
+| PRT-NIF-010 | **Protocol Remote Procedure Calls, N-Server Side** |
 |             | The protocol shall implement the following methods of the Client-IF interface: "startRemote()", "endRemote()", "sendMsg()", in accordance with the following method definition: |
 |             | synchronous uint32 code = startRemote(uint32 clientId, uint32 slotId)  |
 |             | asynchronous void endRemote()  |
 |             | asynchronous void sendMsg(byte[] data, uint32 len)  |
+| PRT-NIF-020 | **Protocol Remote Procedure Calls, Client Side** |
 |             | Protocol clients shall implement the following methods of the Client-IF interface: "notifyError()", "notifyConnection()", "notifyMsg()", "notifySlotEnd()", in accordance with the following method definition: |
 |             | asynchronous void notifyError(String description)  |
 |             | asynchronous void notifyConnection(uint32 clientId)  |
