@@ -213,12 +213,31 @@ The following flowcharts represent the implementation of the activities that the
 
 # Design Requirements
 
+## Target Platform
+
+<!-- %%%%style:reqTable -->
+
+|   |   |
+|---|---|
+| GEN-OST-010 | **Target Platform (1)** |
+|             | The protocol shall be executed on a Debian 7.2 "Wheezy" stable. |
+| GEN-OST-020 | **Target Platform (2)** |
+|             | The Python environment utilized shall be the one distributed with Debian. |
+|             | _The version of the Python environment included in that distribution is 2.7.3._ |
+| GEN-OST-030 | **Target Platform (3)** |
+|             | The Django framework utilized shall be the one distributed with Debian. |
+|             | _The version of the Django package included in that distribution is 1.4.5._ |
+| GEN-OST-040 | **Target Platform (4)** |
+|             | The Twisted framework utilized shall be the one distributed with Debian. |
+|             | _The version of the Python package included in that distribution is 12.0.0._ |
+| GEN-OST-050 | **Target Platform (5)** |
+|             | The target platform shall provide a MySQL server for database management. |
+| GEN-OST-060 | **Target Platform (6)** |
+|             | The target platform shall provide an Apache web server. |
+
 ## Development Requirements
 
 * Include license in every source file
-* Programming style guide
-* Comments style guide
-* Logging system
 
 <!-- %%%%style:reqTable -->
 
@@ -227,25 +246,29 @@ The following flowcharts represent the implementation of the activities that the
 | GEN-DEV-010 | **Development Environment** |
 |             | All configuration files for development environments shall not be tracked by GIT. |
 |             | _Therefore, developers are free to use any IDE they want as long as they include the configuration files for that IDE untracked by GIT. For this, they must include those files/directories within the required .gitignore file in the repository._ |
-| GEN-DEV-100 | **Testing (1)** |
+| GEN-DEV-020 | **Testing (1)** |
 |             | All developed Python modules shall be tested before uploaded for integration. |
-| GEN-DEV-100 | **Testing (2)** |
+| GEN-DEV-030 | **Testing (2)** |
 |             | Tests shall be provided in a directory named "test" within the main directory for a given Python package. |
 |             | _Test directories for the main packages have already been created. However, as long as new packages are added to this initial repository structure, its associated test directories must also be added._ |
-| GEN-DEV-100 | **Testing (3)** |
+| GEN-DEV-040 | **Testing (3)** |
 |             | All unit tests shall be performed through the "unittest" library of the selected Python environment. |
-| GEN-DEV-010 | **Repository Access (1)** |
+| GEN-DEV-050 | **Repository Access (1)** |
 |             | The repository will be hosted at [GitHub](www.github.com) and shall be accessed by using the GIT tools through HTTPS. |
-| GEN-DEV-020 | **Repository Access (2)** |
+| GEN-DEV-060 | **Repository Access (2)** |
 |             | Developers must register at [GitHub](www.github.com) and access to the repositories must be granted. |
-| GEN-DEV-030 | **Libraries** |
+| GEN-DEV-070 | **Libraries** |
 |             | Unless otherwise so stated, no libraries or binaries must be uploaded to the repository. |
 |             | _This will permit avoiding an excessive amount of files in the repository._ |
-| GEN-DEV-040 | **Documentation** |
+| GEN-DEV-080 | **Documentation** |
 |             | Unless otherwise so stated, no documentation that can be extracted from the source code must be uploaded to the repository. |
 |             | _This documentation will be generated outside the repository and uploaded to the website._ |
-| GEN-DEV-050 | **Structure** |
+| GEN-DEV-090 | **Structure** |
 |             | The main structure for the repository shall use the directories and file hierarchy defined in "Annex B: Repository Organization". |
+| GEN-DEV-100 | **Coding Style** |
+|             | Python code shall follow the [RD-5] official Python coding style guide. |
+| GEN-DEV-110 | **Code License** |
+|             | All developed source files shall include the required headers for the Apache 2 software license. |
 
 <!-- %%%%tex:\newpage -->
 
@@ -287,23 +310,11 @@ The following flowcharts represent the implementation of the activities that the
 ### Interface Requirements
 
 * Protocol implementation (RPC)
-* AMP over Twisted over TCP
 
 ### OS Integration Requirements
 
 |   |   |
 |---|---|
-| PRT-OSI-010 | **Target Platform (1)** |
-|             | The protocol shall be executed on a Debian 7.2 "Wheezy" stable. |
-| PRT-OSI-020 | **Target Platform (2)** |
-|             | The Python environment utilized shall be the one distributed with Debian. |
-|             | _The version of the Python environment included in that distribution is 2.7.3._ |
-| PRT-OSI-030 | **Target Platform (3)** |
-|             | The Django framework utilized shall be the one distributed with Debian. |
-|             | _The version of the Django package included in that distribution is 1.4.5._ |
-| PRT-OSI-040 | **Target Platform (4)** |
-|             | The Twisted framework utilized shall be the one distributed with Debian. |
-|             | _The version of the Python package included in that distribution is 12.0.0._ |
 | PRT-OSI-050 | **Daemonization** |
 |             | The protocol shall be executed as a daemon within the System-V booting system. |
 | PRT-OSI-060 | **Logging System** |
