@@ -382,7 +382,13 @@ The following flowcharts represent the implementation of the activities that the
 | WEB-FUN-020 | **Un-registration (3)** |
 |             | The WebServices component shall log this event in the logging system. |
 | WEB-FUN-020 | **Configuration (1)** |
-|             | The WebServices component shall permit the configuration of ground stations to authenticated G-Operators, through a <GroundStation> parameter as defined in _Annex C_. |
+|             | Authenticated G-Operators shall provide a _Ground Station Configuration Data Type_ parameter as defined in _Annex C_ for configuring the usage of their facilities. |
+| WEB-FUN-020 | **Configuration (2)** |
+|             | Each G-Operator shall have a single ground station configured in the system. |
+| WEB-FUN-020 | **Configuration (3)** |
+|             | Authenticated M-Operators shall provide a _Spacecraft Configuration Data Type_ parameter as defined in _Annex C_ for configuring their spacecraft. |
+| WEB-FUN-020 | **Configuration (4)** |
+|             | Each M-Operator shall have a single ground station configured in the system. |
 
 ### Interface Requirements
 
@@ -442,6 +448,7 @@ In the following table, a comparison of some of the RPC/messaging systems availa
 | ZeroMQ      | 2013/10 | Good   | TCP     | Agnostic     | No   | High   | Yes  | Many   |
 | ZeroRPC     | (dev)   | Fair   | ZeroMQ  | MessagePack  | No   | Low    | No   | Python |
 | Spyne       | 2013/07 | Fair   | ZeroMQ  | Many         | No   | Low    | No   | Python |
+| Thrift      | 2013/08 | Good   | TPC     | Many         | TLS  | Low    | No   | Many   |
 
 (*1) TLS support for RPyC is based in a no-longer supported Python library.
 
