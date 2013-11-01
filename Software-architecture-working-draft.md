@@ -384,12 +384,12 @@ The following flowcharts represent the implementation of the activities that the
 | WEB-FUN-020 | **Configuration (1)** |
 |             | The WebServices component shall permit the configuration of ground stations to authenticated G-Operators, through the following parameters: |
 |             | 
-`struct GroundStation
-{
-&nbsp;struct location;
-&nbsp;struct time_t[] availability;
-&nbsp;struct channel_t[] channels;
-};`
+struct GroundStation<br/>
+{<br/>
+&nbsp;struct location;<br/>
+&nbsp;struct time_t[] availability;<br/>
+&nbsp;struct channel_t[] channels;<br/>
+};<br/>
 |
 
 
