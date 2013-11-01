@@ -213,31 +213,41 @@ The following flowcharts represent the implementation of the activities that the
 
 # Design Requirements
 
-## General Requirements
+## Development Requirements
 
 * Include license in every source file
 * Programming style guide
 * Comments style guide
 * Logging system
 
-### Repository Structure
-
 <!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
-| GEN-REP-010 | **Repository Access (1)** |
+| GEN-DEV-010 | **Development Environment** |
+|             | All configuration files for development environments shall not be tracked by GIT. |
+|             | _Therefore, developers are free to use any IDE they want as long as they include the configuration files for that IDE untracked by GIT. For this, they must include those files/directories within the required .gitignore file in the repository._ |
+| GEN-DEV-100 | **Testing (1)** |
+|             | All developed Python modules shall be tested before uploaded for integration. |
+| GEN-DEV-100 | **Testing (2)** |
+|             | Tests shall be provided in a directory named "test" within the main directory for a given Python package. |
+|             | _Test directories for the main packages have already been created. However, as long as new packages are added to this initial repository structure, its associated test directories must also be added._ |
+| GEN-DEV-100 | **Testing (3)** |
+|             | All unit tests shall be performed through the "unittest" library of the selected Python environment. |
+| GEN-DEV-010 | **Repository Access (1)** |
 |             | The repository will be hosted at [GitHub](www.github.com) and shall be accessed by using the GIT tools through HTTPS. |
-| GEN-REP-020 | **Repository Access (2)** |
+| GEN-DEV-020 | **Repository Access (2)** |
 |             | Developers must register at [GitHub](www.github.com) and access to the repositories must be granted. |
-| GEN-REP-030 | **Libraries** |
+| GEN-DEV-030 | **Libraries** |
 |             | Unless otherwise so stated, no libraries or binaries must be uploaded to the repository. |
 |             | _This will permit avoiding an excessive amount of files in the repository._ |
-| GEN-REP-040 | **Documentation** |
+| GEN-DEV-040 | **Documentation** |
 |             | Unless otherwise so stated, no documentation that can be extracted from the source code must be uploaded to the repository. |
 |             | _This documentation will be generated outside the repository and uploaded to the website._ |
-| GEN-REP-050 | **Structure** |
+| GEN-DEV-050 | **Structure** |
 |             | The main structure for the repository shall use the directories and file hierarchy defined in "Annex B: Repository Organization". |
+
+<!-- %%%%tex:\newpage -->
 
 ## Protocol Component Requirements
 
@@ -249,57 +259,68 @@ The following flowcharts represent the implementation of the activities that the
 |---|---|
 | PRT-FUN-010 | **Connection (1)** |
 |             | The protocol shall permit software clients to start a remote connection through the remote procedure call to "connect()". |
-| PRT-FUN-010 | **Connection (2)** |
+| PRT-FUN-020 | **Connection (2)** |
 |             | The protocol shall permit the connection to the system only to software entities from registered users. |
-| PRT-FUN-010 | **Connection (3)** |
-|             | The protocol shall permit the connection to the system only to software entities that require a remote operation with a registered user. |
-| PRT-FUN-010 | **Connection (4)** |
-|             | The protocol shall permit the connection to the system only to software entities that request an operation slot that is about to start within the following 5 minutes **(TBD)**. |
 | PRT-FUN-030 | **Connection (3)** |
-|             | The protocol shall notify the availability of the remote entity requested by a given client, as a response to the "connect()" remote procedure call. |
-| PRT-FUN-020 | **Connection (5)** |
-|             | The protocol shall permit software clients to end their remote connection through the remote procedure call of method "endRemote()". |
+|             | The protocol shall permit the connection to the system only to software entities that require a remote operation with a registered user. |
 | PRT-FUN-040 | **Connection (4)** |
+|             | The protocol shall permit the connection to the system only to software entities that request an operation slot that is about to start within the following 5 minutes **(TBD)**. |
+| PRT-FUN-050 | **Connection (3)** |
+|             | The protocol shall notify the availability of the remote entity requested by a given client, as a response to the "connect()" remote procedure call. |
+| PRT-FUN-060 | **Connection (5)** |
+|             | The protocol shall permit software clients to end their remote connection through the remote procedure call of method "endRemote()". |
+| PRT-FUN-070 | **Connection (4)** |
 |             | The protocol shall notify the availability of a remote entity to a given client, whenever the former was not present when the client requested a connection. |
-| PRT-FUN-050 | **Message Exchange (1)** |
+| PRT-FUN-080 | **Message Exchange (1)** |
 |             | The protocol shall receive messages from a remote client that invokes the "sendMsg()" remote procedure call. |
-| PRT-FUN-060 | **Message Exchange (2)** |
+| PRT-FUN-090 | **Message Exchange (2)** |
 |             | The protocol shall send the messages received from a given client to the entity that the client requested for remote operations, through the "notifyMsg()" remote procedure call. |
-| PRT-FUN-070 | **Error Notification (1)** |
+| PRT-FUN-100 | **Error Notification (1)** |
 |             | The protocol shall notify the loss of a established connection to the other remote client, through the "notifyError()" remote procedure call. |
-| PRT-FUN-080 | **Error Notification (4)** |
+| PRT-FUN-110 | **Error Notification (4)** |
 |             | The protocol shall notify that the additional remote client required for the communication is not available yet, through the "notifyError()" remote procedure call. |
-| PRT-FUN-090 | **Operation Slot End (1)** |
+| PRT-FUN-120 | **Operation Slot End (1)** |
 |             | The protocol shall notify the end of an ongoing remote operation through the "notifySlotEnd()" remote procedure call, when the operation slot end is reached. |
-| PRT-FUN-100 | **Operation Slot End (2)** |
+| PRT-FUN-130 | **Operation Slot End (2)** |
 |             | The protocol shall close all connections to the entities involved in a remote operation when the booked slot for that operation takes to an end. |
-
-### OS Integration Requirements
-
-* Target platform
-* Logging system
-* Daemonization
-* Command Line Interface
-* Configuration system
-* Usage of Python
-* Usage of Twisted/AMP library
 
 ### Interface Requirements
 
 * Protocol implementation (RPC)
 * AMP over Twisted over TCP
 
-### Development Requirements
+### OS Integration Requirements
 
-* Eclipse environment
-* GitHub repository usage
-    * Directory for Callbacks and Callbacks-TESTS
-    * Directory for Daemon and Daemon-TESTS
+|   |   |
+|---|---|
+| PRT-OSI-010 | **Target Platform (1)** |
+|             | The protocol shall be executed on a Debian 7.2 "Wheezy" stable. |
+| PRT-OSI-020 | **Target Platform (2)** |
+|             | The Python environment utilized shall be the one distributed with Debian. |
+|             | _The version of the Python environment included in that distribution is 2.7.3._ |
+| PRT-OSI-030 | **Target Platform (3)** |
+|             | The Django framework utilized shall be the one distributed with Debian. |
+|             | _The version of the Django package included in that distribution is 1.4.5._ |
+| PRT-OSI-040 | **Target Platform (4)** |
+|             | The Twisted framework utilized shall be the one distributed with Debian. |
+|             | _The version of the Python package included in that distribution is 12.0.0._ |
+| PRT-OSI-050 | **Daemonization** |
+|             | The protocol shall be executed as a daemon within the System-V booting system. |
+| PRT-OSI-060 | **Logging System** |
+|             | The protocol shall output its log to the "syslog" system. |
+| PRT-OSI-070 | **Command Line Interface  (1)** |
+|             | The protocol shall not provide an interactive command line interface. |
+| PRT-OSI-080 | **Command Line Interface  (2)** |
+|             | The protocol shall read the following arguments from the command line arguments: **(TBD)** |
+| PRT-OSI-090 | **Protocol Configuration File** |
+|             | The protocol shall read a configuration from an external JSON file. |
 
-### Testing Requirements
+<!-- %%%%tex:\newpage -->
 
-* Test suite to be used
-* TBD, in accordance with AD-4-R1-Testing
+## WebServices Component Requirements
+### Functional Requirements
+### Interface Requirements
+### OS Integration Requirements
 
 <!-- %%%%tex:\newpage -->
 
