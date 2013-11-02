@@ -417,14 +417,14 @@ The following flowcharts represent the implementation of the activities that the
 ### Interface Requirements
 
 |   |   |
-|---|---|protocol
+|---|---|
 | WEB-API-010 | **WebServices API** |
 |             | The controllers that process the requests made through the WebServices component pages, shall utilize the methods of the following API: |
-| |  --> { "jsonrpc": "2.0", "method": "getSCConfiguration", "params":["identifier": "XATCOBEO"], "id": 1 } <br\><-- { "jsonrpc": "2.0", "result": {"SpacecraftConfiguration": "$SCConfiguration$"}, "id":1 } |
-| |  --> { "jsonrpc": "2.0", "method": "getGSConfiguration", "params":["identifier": "VigoGS"], "id": 2 } <br\><-- { "jsonrpc": "2.0", "result": {"GroundStationConfiguration": "$GSConfiguration$"}, "id":2 } |
-| |  --> { "jsonrpc": "2.0", "method": "selectSlots", "params":["identifier": "XATCOBEO"], "id": 3 } <br\><-- { "jsonrpc": "2.0", "result": {["OperationSlot": "$OPSlot$"]}, "id":3 } |
-| |  --> { "jsonrpc": "2.0", "method": "bookSlots", "params":["identifier": "XATCOBEO", ["OperationSlot": "$OPSlot$"]], "id": 4 } <br\><-- { "jsonrpc": "2.0", "result": "OK", "id":4 } |
-| |  --> { "jsonrpc": "2.0", "method": "viewSlots", "params":["identifier": "VigoGS"], "id": 5 } <br\><-- { "jsonrpc": "2.0", "result": {["OperationSlot": "$OPSlot$"]}, "id":5 } |
+| |  --> { "jsonrpc": "2.0", "method": "getSCConfiguration",<br\> "params":["identifier": "XATCOBEO"], "id": 1 } <br\><-- { "jsonrpc": "2.0", "result": {"SpacecraftConfiguration": "$SCConfiguration$"}, "id":1 } |
+| |  --> { "jsonrpc": "2.0", "method": "getGSConfiguration",<br\> "params":["identifier": "VigoGS"], "id": 2 } <br\><-- { "jsonrpc": "2.0", "result": {"GroundStationConfiguration": "$GSConfiguration$"}, "id":2 } |
+| |  --> { "jsonrpc": "2.0", "method": "selectSlots",<br\> "params":["identifier": "XATCOBEO"], "id": 3 } <br\><-- { "jsonrpc": "2.0", "result": {["OperationSlot": "$OPSlot$"]}, "id":3 } |
+| |  --> { "jsonrpc": "2.0", "method": "bookSlots",<br\> "params":["identifier": "XATCOBEO", ["OperationSlot": "$OPSlot$"]], "id": 4 } <br\><-- { "jsonrpc": "2.0", "result": "OK", "id":4 } |
+| |  --> { "jsonrpc": "2.0", "method": "viewSlots",<br\> "params":["identifier": "VigoGS"], "id": 5 } <br\><-- { "jsonrpc": "2.0", "result": {["OperationSlot": "$OPSlot$"]}, "id":5 } |
 |             | _NOTE 1: Even though for release 1 this API is not going to be accessible through the Internet, defining it in this way will permit expose it to the public through JSON-RPC over HTTPS in future software releases._ |
 |             | _NOTE 2: _SpacecraftConfiguration_, _GroundStationCofiguration_ and _OperationSlot_ data types are defined in Annex C._ |
 
