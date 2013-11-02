@@ -414,7 +414,6 @@ The following flowcharts represent the implementation of the activities that the
 | WEB-FUN-270 | **View Booked Slot (1)** |
 |             | Each operation slot shown to a G-Operator over the related ground station shall show both the identifier of the remote M-Operator and the channel requested. |
 
-
 ### Interface Requirements
 
 |   |   |
@@ -425,13 +424,15 @@ The following flowcharts represent the implementation of the activities that the
 |             | GroundStationConfiguration **getGSConfig**(String gsId); |
 |             | void **setSCConfig**(String scId, SpacecraftConfiguration scCfg); |
 |             | void **setGSConfig**(String gsId, GroundStationConfiguration gsCfg); |
-
 |             | _NOTE 1: Even though for release 1 this API is not going to be accessible through the Internet, defining it in this way will permit expose it to the public through JSON-RPC over HTTPS in future software releases._ |
-|             | _NOTE 2: SpacecraftConfiguration and GroundStationCofiguration data types are defined in Annex C._|
+|             | _NOTE 2: SpacecraftConfiguration and GroundStationCofiguration data types are defined in Annex C._ |
 
 '''json
+
 --> { "jsonrpc": "2.0", "method": "getSCConfiguration", "params":["spacecraftId": "XATCOBEO"], "id": 1 }
+
 <-- { "jsonrpc": "2.0", "result": {"SpacecraftConfiguration" : "$SpacecraftConfiguration$"}, "id":1 }
+
 '''
 
 ### OS Integration Requirements
