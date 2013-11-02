@@ -420,10 +420,8 @@ The following flowcharts represent the implementation of the activities that the
 |---|---|protocol
 | WEB-API-010 | **WebServices API** |
 |             | The controllers that process the requests made through the WebServices component pages, shall utilize the methods of the following API: |
-|             | ```json
---> { "jsonrpc": "2.0", "method": "getSCConfiguration", "params":["spacecraftId": "XATCOBEO"], "id": 1 }
-<-- { "jsonrpc": "2.0", "result": {"SpacecraftConfiguration": "$SpacecraftConfiguration$"}, "id":1 }
-``` |
+|             | ```json --> { "jsonrpc": "2.0", "method": "getSCConfiguration", "params":["spacecraftId": "XATCOBEO"], "id": 1 }```
+|             | ```json <-- { "jsonrpc": "2.0", "result": {"SpacecraftConfiguration": "$SpacecraftConfiguration$"}, "id":1 }``` |
 |             | _NOTE 1: Even though for release 1 this API is not going to be accessible through the Internet, defining it in this way will permit expose it to the public through JSON-RPC over HTTPS in future software releases._ |
 |             | _NOTE 2: SpacecraftConfiguration and GroundStationCofiguration data types are defined in Annex C._ |
 
