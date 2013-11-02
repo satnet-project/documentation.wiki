@@ -358,7 +358,7 @@ The following flowcharts represent the implementation of the activities that the
 <!-- %%%%style:reqTable -->
 
 |   |   |
-|---|---|protocol
+|---|---|
 | WEB-FUN-010 | **Flowcharts** |
 |             | The WebServices component shall perform the tasks defined in flowcharts from section _WebServices Flowcharts_. |
 | WEB-FUN-020 | **Authentication** |
