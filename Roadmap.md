@@ -1,6 +1,7 @@
 The preliminary plan for the implementation of all the features estated in the _User Requirements_ document, consists of the following releases:
 
 <center>
+
 | R# | **Date**       | **Management**      | **Scheduling** | **Communications**      | **Additional**   |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **R1** | January 2014   | User registration   | Basic booking  | Assisted            |                  |
@@ -9,6 +10,7 @@ The preliminary plan for the implementation of all the features estated in the _
 |        |                |                     |                |                     | Key distribution |
 | **R3** | December 2014  | Information service | Private        | Private             |                  |
 | **R4** | July 2015      |                     |                |                     | Scalability      |
+
 </center>
 
 <div class="footer">
