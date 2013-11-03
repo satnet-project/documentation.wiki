@@ -67,7 +67,7 @@
 
 | **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
-| AD-0 | Project Management Plan | satnet-0-CoordinationPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
+| AD-0 | Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
 | AD-1 | User Specification | satnet-1-UserSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
 | AD-2 | R1 Release Specification | satnet-2-R1-ReleaseSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
 | AD-4 | R1 Testing | satnet-4-R1-Testing | CalPoly - rtubiopa@calpoly.edu | DRAFT |
@@ -82,7 +82,7 @@
 | RD-1 | Space Engineering - Technical Requirements Specification | ECSS-E-ST-10-06C | ECSS - www.ecss.nl | C |
 | RD-2 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
 | RD-3 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
-| RD-4 | UML Specification | http://www.omg.org/spec/UML/ | www.omg.org | 2.4.1 |
+| RD-4 | UML Specification | [OMG web](http://www.omg.org/spec/UML/) | www.omg.org | 2.4.1 |
 | RD-5 | Style Guide for Python Code | PEP-08 | www.python.org | 2013.08.01 |
 
 <!-- %%%%tex:\newpage -->
