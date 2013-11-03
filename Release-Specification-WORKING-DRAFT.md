@@ -14,6 +14,7 @@
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
 | 2013.10.26 | DRAFT | Ricardo Tubio | Initial version for release 1. |
+| 2013.11.03 | DRAFT | Ricardo Tubio | Minor changes. |
 
 <!-- %%%%tex:\newpage -->
 
