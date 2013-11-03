@@ -68,7 +68,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td>[[Features|R1-Features]]</td>
         <td><font size="2.125">Release 1 Roadmap<br/><a href="https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Roadmap/png/satnet-R1-Roadmap.png">(.png)</a></font>
         </td>
-        <td><font size="2.125">R1 Specification<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.10.26.pdf">DRAFT (.pdf)</a></font>
+        <td><font size="2.125">R1 Specification<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-2-R1-ReleaseSpecification-DRAFT-2013.11.03.pdf">DRAFT (.pdf)</a></font>
         </td>
         <td><font size="2.125">Git Repository<br/><a href="https://github.com/satnet-project/satnet-release-1">(https)</a></font>
         </td>
