@@ -1,6 +1,6 @@
 # Document Control Data
 
-<!-- %%%%var:doc_reference='satnet-3-R1-SoftwareArchitecture' -->
+<!-- %%%%var:doc_reference='satnet-3-R1' -->
 <!-- %%%%var:doc_title='R1 Software Architecture' -->
 <!-- %%%%var:doc_issue='DRAFT' -->
 
