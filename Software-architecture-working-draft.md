@@ -484,7 +484,7 @@ In the following table, a comparison of some of the RPC/messaging systems availa
 | Twisted AMP | 2013/06 | Good   | TCP     | AMP          | TLS  | Low    | Yes  | Many   |
 | txjsonrpc   | >1y     | Poor   | Twisted | JSON-RPC     | TLS  | Low    | Yes  | Many   |
 | ZeroMQ      | 2013/10 | Good   | TCP     | Agnostic     | No   | High   | Yes  | Many   |
-| ZeroRPC     | (dev)   | Fair   | ZeroMQ  | MessagePack  | No   | Low    | No   | Python |
+| ZeroRPC     | (dev)   | Fair   | ZeroMQ  | Message-Pack  | No   | Low    | No   | Python |
 | Spyne       | 2013/07 | Fair   | ZeroMQ  | Many         | No   | Low    | No   | Python |
 | Thrift      | 2013/08 | Good   | TPC     | Many         | TLS  | Low    | No   | Many   |
 
