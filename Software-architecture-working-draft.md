@@ -67,10 +67,10 @@
 
 | **ID** | **Title** | **Reference** | **Author** | **Issue** |
 |---|---|---|---|---|
-| AD-0 | Project Management Plan | satnet-0-ManagementPlan | CalPoly - rtubiopa@calpoly.edu | TBD |
-| AD-1 | User Specification | satnet-1-UserSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
-| AD-2 | R1 Release Specification | satnet-2-R1-ReleaseSpecification | CalPoly - rtubiopa@calpoly.edu | DRAFT |
-| AD-4 | R1 Testing | satnet-4-R1-Testing | CalPoly - rtubiopa@calpoly.edu | DRAFT |
+| AD-0 | Project Management Plan | satnet-0 | CalPoly - rtubiopa@calpoly.edu | TBD |
+| AD-1 | User Specification | satnet-1 | CalPoly - rtubiopa@calpoly.edu | DRAFT |
+| AD-2 | R1 Release Specification | satnet-2-R1 | CalPoly - rtubiopa@calpoly.edu | DRAFT |
+| AD-4 | R1 Testing | satnet-4-R1 | CalPoly - rtubiopa@calpoly.edu | DRAFT |
 
 ## Reference Documents
 
