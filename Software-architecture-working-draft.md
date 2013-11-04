@@ -83,7 +83,7 @@
 | RD-2 | Space Engineering - Software | ECSS-E-ST-40C   | ECSS - www.ecss.nl | C |
 | RD-3 | Space Engineering - Ground Systems and Operations | ECSS-E-ST-70C   | ECSS - www.ecss.nl | C |
 | RD-4 | UML Specification | [OMG web](http://www.omg.org/spec/UML/) | www.omg.org | 2.4.1 |
-| RD-5 | Style Guide for Python Code | PEP-08 | www.python.org | 2013.08.01 |
+| RD-5 | Style Guide for Python Code | PEP-08 | www.python.org | 2013-08-01 |
 
 <!-- %%%%tex:\newpage -->
 
