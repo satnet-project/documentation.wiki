@@ -710,7 +710,8 @@ The data type definitions included in this section utilize the JSON notation for
     #define CODE_CLIENT_OK CODE_OK
     #define CODE_NO_CLIENT -1
     #define CODE_NO_SLOT -2
-
+```
+```objective-c
     int startRemote(int clientId, int slotId);
     void endRemote();
     void sendMsg(byte[] data, int len);
