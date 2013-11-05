@@ -321,17 +321,9 @@ The following flowcharts represent the implementation of the activities that the
 |   |   |
 |---|---|
 | PRT-NIF-010 | **Protocol Remote Procedure Calls, N-Server Side** |
-|             | The protocol shall implement the following methods of the Client-IF interface: "startRemote()", "endRemote()", "sendMsg()", in accordance with the following method definition: |
-|             | synchronous uint32 code = **startRemote**(uint32 clientId, uint32 slotId)  |
-|             | &#x09;_code_ = { 0="<clientId> available", -1="<clientId> not available.", -2="<slotId> not available." } |
-|             | asynchronous void **endRemote**()  |
-|             | asynchronous void **sendMsg**(byte[] data, uint32 len)  |
+|             | The protocol shall implement the following methods of the Client-IF interface defined as per _Annex E_:  "startRemote()", "endRemote()", "sendMsg()". |
 | PRT-NIF-020 | **Protocol Remote Procedure Calls, Client Side** |
-|             | Protocol clients shall implement the following methods of the Client-IF interface: "notifyError()", "notifyConnection()", "notifyMsg()", "notifySlotEnd()", in accordance with the following method definition: |
-|             | asynchronous void **notifyError**(String description)  |
-|             | asynchronous void **notifyConnection**(uint32 clientId)  |
-|             | asynchronous void **notifyMsg**(byte[] data, uint32 len)  |
-|             | asynchronous void **notifySlotEnd**(uint32 slotId)  |
+|             | Protocol clients shall implement the methods of the Client-IF interface defined as per _Annex E_: "notifyError()", "notifyConnection()", "notifyMsg()", "notifySlotEnd()". |
 
 ### OS Integration Requirements
 
@@ -705,6 +697,31 @@ The data type definitions included in this section utilize the JSON notation for
     "result": {["OperationSlot": "$OPSlot$"]},
     "id":5
 }
+```
+
+# Annex E: Network Interface
+
+## Network-IF, N-Server Remote Calls
+
+```objective-c
+    #define CODE_OK 0
+    #define CODE_CLIENT_OK CODE_OK
+    #define CODE_NO_CLIENT -1
+    #define CODE_NO_SLOT -2
+
+    synchronous uint32 code \
+        = **startRemote**(uint32 clientId, uint32 slotId);
+    asynchronous void **endRemote**();
+    asynchronous void **sendMsg**(byte[] data, uint32 len);
+```
+
+## Network-IF, Client Remote Calls
+
+```objective-c
+    asynchronous void **notifyError**(String description);
+    asynchronous void **notifyConnection**(uint32 clientId);
+    asynchronous void **notifyMsg**(byte[] data, uint32 len);
+    asynchronous void **notifySlotEnd**(uint32 slotId);
 ```
 
 <div class="footer">
