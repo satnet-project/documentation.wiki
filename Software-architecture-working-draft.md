@@ -417,6 +417,8 @@ The following flowcharts represent the implementation of the activities that the
 
 ### Interface Requirements
 
+<!-- %%%%style:reqTable -->
+
 |   |   |
 |---|---|
 | WEB-API-010 | **WebServices API** |
