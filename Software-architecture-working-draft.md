@@ -610,16 +610,19 @@ The data type definitions included in this section utilize the JSON notation for
 }
 ```
 
-## Annex D: WebServices API
+# Annex D: WebServices API
 
 * The following API is defined utilizing the conventions for the JSON-RPC procedures. 
 * For not defining twice in the same document the same data structure, _SpacecraftConfiguration_, _GroundStationConfiguration_ and _OperationSlot_ data types have not been re-defined, as a proper usage of the JSON-RPC normative would required. Instead, the value for those variables has been left filled with $TYPE$ for indicating that the fields to be included in that variable are defined in _Annex C_.
 
 ```json
->>> { 
+>>> 
+{ 
     "jsonrpc": "2.0", 
     "method": "getSCConfiguration", 
-    "params":["identifier": "XATCOBEO"], "id": 1 } 
+    "params":["identifier": "XATCOBEO"],
+    "id": 1 
+} 
 <<< 
 {
     "jsonrpc": "2.0",
