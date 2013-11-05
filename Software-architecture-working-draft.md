@@ -90,9 +90,9 @@
 
 ## Object & Scope
 
-The object of this document is to provide a software architecture for meeting the objectives of the release 1, as per document AD-2 (R1). Therefore, this document must include a clear definition of the software components that the software for the release 1 must be composed of, together with the main requirements for the development methodology to be used. All implementation decisions made along this document must be dully justified. In addition to this, the technologies for this implementation must also be selected.
+The object of this document is to provide a software architecture for meeting the objectives of the release 1, as per document AD-2. Therefore, this document must include a clear definition of the software components that the software for the release 1 must be composed of, together with the main requirements for the development methodology to be used. All implementation decisions made along this document must be dully justified. In addition to this, the technologies for this implementation must also be selected.
 
-The contents of this document apply during the development phase for the release 1 of the software.
+The contents of this document apply during the development phase for the release 1 of the software. However, they may vary from the initial definition as the implementation of the release goes on.
 
 This document is divided in the following main sections:
 
@@ -109,10 +109,10 @@ This document is divided in the following main sections:
 For the release 1, the network elements considered are the following:
 
 1. The cloud N-System will be composed of a single central server known as the **Network Server** element, or **N-Server** for short.
-2. Spacecraft operators (M-Operators) will use the **M-Client** element to access to the services provided by the central N-Server.
+2. Mission operators (M-Operators) will use the **M-Client** element to access to the services provided by the central N-Server.
 3. Ground Station operators (G-Operators) will use the **G-Client** element to access to the services provided by the central N-Server.
 
-Since the objective for this project (in accordance with requirements from AD-1) is to develop only the network definition and implement the required network infrastructure, none of the client elements will be implemented. Only testing applications will be developed for performing tests on the final N-Server element. These testing clients will be distributed, but only with for testing issues. Therefore, final users of the network must develop their own clients, even though they may use these testing applications as a starting point.
+Since the objective for this project (in accordance with requirements from AD-1) is to develop only the network definition and implement the required network infrastructure, none of the client elements will be implemented. Only testing applications will be developed for performing tests on the final N-Server element. These testing clients will be distributed, but only for testing issues. Therefore, final users of the network must develop their own clients, even though they may use these testing applications as a starting point.
 
 Figure below depicts this topology for the release 1.
 
@@ -127,7 +127,7 @@ The software architecture for this element of the network is composed of the fol
 * The **WebServices** software component, a web application developed under the Django Framework. This web services provide a Graphical User Interface (GUI) to all the users of the N-Server: M-Operators, G-Operators and N-Operator.
 * The **Protocol** software component that is a Python application daemon running on the Debian OS.  This is the software component responsible for exchanging data in between G- and M- software clients. 
 
-The utilization of a separated software component for implementing the services offered to software clients, is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of AMP RPC protocol, provided by the Twisted Network Framework (see Annex A of this document for further details on the protocol selection). 
+The utilization of a separated software component for implementing the services offered to software clients, is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of _AMP RPC protocol_ **(TBC)**, provided by the Twisted Network Framework (see Annex A of this document for further details on the protocol selection). 
 
 The utilization of a Web Development Framework like Django will ease the implementation of the user interfaces and the information storage in a database like MySQL. Native database access libraries included in Python will permit an easy-access also to the information of the database by re-using the SATNet Model DB also in the Protocol component. 
 
@@ -138,29 +138,31 @@ The utilization of a Web Development Framework like Django will ease the impleme
 The WebService component is composed of the following libraries, since it must follow the MVC model for the Django Framework:
 
 * The **SATNet DB Model** Python package based on the Models of the Django Framework for Python objects direct mapping to a database.
-* A **WebServices** set of Django applications, with the views and controllers for providing the web services required.
+* A **WebServices** set of Django applications, with the views and controllers required.
 
 The Protocol component is composed of the following libraries and applications:
 
-* A **Callbacks** Python package with the callback functions for processing the remote calls.
+* A **NetworkIF** Python package with the callback functions for processing the remote calls.
 * A **Protocol** component that includes the main execution loop for this daemon, together with the link for the usage of the SATNet DB model library. It also holds the runtime data of the application and is responsible for its startup, which involves reading configuration, processing command line arguments, operating system integration and setting up the required logging system.
 
 All the interfaces among these components will be defined in the requirements section.
+
+<!-- %%%%tex:\newpage -->
 
 ## Protocol Messages Sequence
 
 This section contains the definition of the remote procedure calls to be invoked by either by client elements or by the server, for a bidirectional communication across the network. The remote procedure calls to be implemented by servers are the following:
 
-* startRemote(remote-id, slot-id), synchronous: whenever a client (either G- or M-) wants to connect to the central server for starting a remote spacecraft operation, with the remote client whose identifier is "remote-id".
+* startRemote(), synchronous: whenever a client (either G- or M-) wants to connect to the central server for starting a remote spacecraft operation, with the remote client whose identifier is "remote-id".
     ** Returns a code indicating whether the slot has ended or not, and whether the other client required for the remote operation is still connected or not.
-* sendMsg(remote-id, msg), asynchronous: invoked for a client to send a message to the remote entity.
+* sendMsg(), asynchronous: invoked for a client to send a message to the remote entity.
 * endRemote(), asynchronous: invoked by a client whenever this one wants to finalize the remote operation.
 
 The remote procedure calls to be implemented by clients are the following:
 
-* notifyMsg(remote-id, msg), asynchronous: used by the N-Server for sending the message to the remote client that must receive it.
-* notifyConnection(remote-id), asynchronous: used by the N-Server for notifying to a given client the connection of the additional remote client.
-* notifyError("Description"), asynchronous: used by the N-Server for notifying clients about an error in the network.
+* notifyMsg(), asynchronous: used by the N-Server for sending the message to the remote client that must receive it.
+* notifyConnection(), asynchronous: used by the N-Server for notifying to a given client the connection of the additional remote client.
+* notifyError(), asynchronous: used by the N-Server for notifying clients about an error in the network.
 * notifySlotEnd(), asynchronous: notifies to a client the end of the operations slot.
 
 A more detailed and precise information of these remote procedures and the data types involved is provided in the requirements section.
@@ -177,12 +179,14 @@ The following flowcharts represent the implementation of the activities that the
 
 * Protocol Flowcharts:
     * _Software Clients Connection_: activities for when software clients connect to the N-Server.
-    * _Data Messages Exchange_: activities to execute for sending messages in between clients.
+    * _Data Messages Exchange_: activities to execute for messages transmission in between clients.
 * WebServices Flowcharts:
     * _Users Registration_: a flowchart depicting what tasks are performed for registering new system users.
     * _Configuration_: defines the tasks to be performed for users to configure spacecraft and ground stations through the WebServices component.
     * _Slot Booking_: defines the tasks for M- and G- clients to arrange the remote operation slots through the N-Server.
     * _View Slots_: operations for a given client to view the current state of the operation slots in which it is involved.
+
+<!-- %%%%tex:\newpage -->
 
 ### Protocol Flowcharts
 
@@ -221,7 +225,7 @@ The following flowcharts represent the implementation of the activities that the
 |   |   |
 |---|---|
 | GEN-OST-010 | **Target Platform (1)** |
-|             | The protocol shall be executed on a Debian 7.2 "Wheezy" stable. |
+|             | The protocol shall be executed on a Debian 7.2 "Wheezy" stable operating system. |
 | GEN-OST-020 | **Target Platform (2)** |
 |             | The Python environment utilized shall be the one distributed with Debian. |
 |             | _The version of the Python environment included in that distribution is 2.7.3._ |
@@ -232,9 +236,11 @@ The following flowcharts represent the implementation of the activities that the
 |             | The Twisted framework utilized shall be the one distributed with Debian. |
 |             | _The version of the Python package included in that distribution is 12.0.0._ |
 | GEN-OST-050 | **Target Platform (5)** |
-|             | The target platform shall provide a MySQL server for database management. |
+|             | The MySQL server utilized shall be the one distributed with Debian. |
+|             | _The version of the MySQL server included in that distribution is 5.5.31._ |
 | GEN-OST-060 | **Target Platform (6)** |
-|             | The target platform shall provide an Apache web server. |
+|             | The Apache server utilized shall provide an Apache web server. |
+|             | _The version of the Apache server included in that distribution is 2.2.22._ |
 
 <!-- %%%%tex:\newpage -->
 
