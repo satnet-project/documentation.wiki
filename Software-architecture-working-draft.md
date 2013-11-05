@@ -652,7 +652,7 @@ The data type definitions included in this section utilize the JSON notation for
 >>> 
 {
     "jsonrpc": "2.0",
-    "method": "selectSlots",\
+    "method": "selectSlots",
     "params": {"identifier": "XATCOBEO"},
     "id": 3 
 } 
