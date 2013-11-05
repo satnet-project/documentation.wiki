@@ -710,18 +710,18 @@ The data type definitions included in this section utilize the JSON notation for
     #define CODE_NO_SLOT -2
 
     synchronous uint32 code \
-        = **startRemote**(uint32 clientId, uint32 slotId);
-    asynchronous void **endRemote**();
-    asynchronous void **sendMsg**(byte[] data, uint32 len);
+        = startRemote(uint32 clientId, uint32 slotId);
+    asynchronous void endRemote**();
+    asynchronous void sendMsg(byte[] data, uint32 len);
 ```
 
 ## Network-IF, Client Remote Calls
 
 ```objective-c
-    asynchronous void **notifyError**(String description);
-    asynchronous void **notifyConnection**(uint32 clientId);
-    asynchronous void **notifyMsg**(byte[] data, uint32 len);
-    asynchronous void **notifySlotEnd**(uint32 slotId);
+    asynchronous void notifyError(String description);
+    asynchronous void notifyConnection(uint32 clientId);
+    asynchronous void notifyMsg(byte[] data, uint32 len);
+    asynchronous void notifySlotEnd(uint32 slotId);
 ```
 
 <div class="footer">
