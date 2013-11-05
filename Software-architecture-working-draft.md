@@ -703,25 +703,26 @@ The data type definitions included in this section utilize the JSON notation for
 
 ## Network-IF, N-Server Remote Calls
 
+* In the following interface definition, the constants represent the possible return values for the remote method _startRemote()_.
+
 ```objective-c
     #define CODE_OK 0
     #define CODE_CLIENT_OK CODE_OK
     #define CODE_NO_CLIENT -1
     #define CODE_NO_SLOT -2
 
-    synchronous uint32 code \
-        = startRemote(uint32 clientId, uint32 slotId);
-    asynchronous void endRemote**();
-    asynchronous void sendMsg(byte[] data, uint32 len);
+    uint32 code = startRemote(uint32 clientId, uint32 slotId);
+    void endRemote**();
+    sendMsg(byte[] data, uint32 len);
 ```
 
 ## Network-IF, Client Remote Calls
 
 ```objective-c
-    asynchronous void notifyError(String description);
-    asynchronous void notifyConnection(uint32 clientId);
-    asynchronous void notifyMsg(byte[] data, uint32 len);
-    asynchronous void notifySlotEnd(uint32 slotId);
+    void notifyError(String description);
+    void notifyConnection(uint32 clientId);
+    void notifyMsg(byte[] data, uint32 len);
+    void notifySlotEnd(uint32 slotId);
 ```
 
 <div class="footer">
