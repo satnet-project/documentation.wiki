@@ -127,7 +127,7 @@ The software architecture for this element of the network is composed of the fol
 * The **WebServices** software component, a web application developed under the Django Framework. This web services provide a Graphical User Interface (GUI) to all the users of the N-Server: M-Operators, G-Operators and N-Operator.
 * The **Protocol** software component that is a Python application daemon running on the Debian OS.  This is the software component responsible for exchanging data in between G- and M- software clients. 
 
-The utilization of a separated software component for implementing the services offered to software clients, is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of _AMP RPC protocol_ **(TBC)**, provided by the Twisted Network Framework (see Annex A of this document for further details on the protocol selection). 
+The utilization of a separated software component for implementing the services offered to software clients, is required in order to reduce the overhead of utilizing an over-HTTP protocol. This way, the protocol daemon can reduce the server response time by using a lightweight TCP based remote protocol and improve the network performance. This protocol will be based in the usage of _AMP RPC protocol_ **(TBC)**, provided by the Twisted Network Framework (see _Annex A_ of this document for further details on the protocol selection). 
 
 The utilization of a Web Development Framework like Django will ease the implementation of the user interfaces and the information storage in a database like MySQL. Native database access libraries included in Python will permit an easy-access also to the information of the database by re-using the SATNet Model DB also in the Protocol component. 
 
@@ -447,13 +447,13 @@ The object of this annex is to provide a comparison of the main RPC technologies
     * This ensures a small overhead that usually occurs when utilizing much more complex communication stacks like HTTP/TCP or similar.
 5. Serialization must be fast and efficient.
 
-As per the requirements of the architecture proposed for this first software release, the RPC framework required must be capable of directly invoking the methods of the models library to be developed under Django for accessing the database.
+As per the requirements of the architecture proposed for this first software release, the RPC framework required must permit the Protocol component to directly invoke the methods of _SATNet DB Models Library_.
 
 <!-- %%%%tex:\newpage -->
 
 ## Comparison Table
 
-In the following table, a comparison of some of the RPC/messaging systems available is shown. The following is a list with the definition of some terms that, in the opinion of the author, required of a previous definition:
+In the following table, a comparison of some of the RPC/messaging systems available is shown. The following is a list with the definition of some terms that require of a previous definition:
 
 * Latest: the date for the latest *stable* available release.
     * (dev) means under development.
@@ -486,7 +486,7 @@ In the following table, a comparison of some of the RPC/messaging systems availa
 
 ## Result: Twisted AMP
 
-In accordance with the table above, the only protocol stack that meets the requirements imposed is **Twisted AMP**. The author of the analysis would like to notice that it is quite difficult to find out a bidirectional RPC protocol that has not been oriented to be used in the MVC model for web applications. Therefore, a task that beforehand could seem simple, became a big comparison and documentation effort on the different alternatives available nowadays. 
+In accordance with the table above, the only protocol stack that meets the requirements imposed is **Twisted AMP**. 
 
 The optimal solution would be a RPC protocol that is transport agnostic (or, at least, that it could use TLS/SSL TCP sockets), serialization agnostic (or, at least, that it supported the usage of light and fast serialization libraries like MessagePack) and capable of sending requests to/from clients through a single connection established by the remote client (NAT/firewall issues).
 
