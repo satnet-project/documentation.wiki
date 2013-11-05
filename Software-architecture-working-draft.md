@@ -629,7 +629,8 @@ The data type definitions included in this section utilize the JSON notation for
 <<< 
 {
     "jsonrpc": "2.0",
-    "result": {"SpacecraftConfiguration": "$SCConfiguration$"},
+    "result": {"SpacecraftConfiguration": \
+                "$SCConfiguration$"},
     "id":1
 } 
 ```
@@ -645,7 +646,8 @@ The data type definitions included in this section utilize the JSON notation for
 <<<
 {
     "jsonrpc": "2.0",
-    "result": {"GroundStationConfiguration": "$GSConfiguration$"},
+    "result": {"GroundStationConfiguration": \
+                "$GSConfiguration$"},
     "id":2 
 }
 ```
@@ -671,7 +673,8 @@ The data type definitions included in this section utilize the JSON notation for
 {
     "jsonrpc": "2.0",
     "method": "bookSlots",
-    "params": {"identifier": "XATCOBEO", ["OperationSlot": "$OPSlot$"]},
+    "params": {"identifier": "XATCOBEO", \
+                ["OperationSlot": "$OPSlot$"]},
     "id": 4
 }
 <<<
