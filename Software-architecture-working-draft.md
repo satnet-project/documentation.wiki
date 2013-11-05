@@ -246,24 +246,22 @@ The following flowcharts represent the implementation of the activities that the
 
 ## Development Requirements
 
-* Include license in every source file
-
 <!-- %%%%style:reqTable -->
 
 |   |   |
 |---|---|
 | GEN-DEV-010 | **Development Environment** |
-|             | All configuration files for development environments shall not be tracked by GIT. |
-|             | _Therefore, developers are free to use any IDE they want as long as they include the configuration files for that IDE untracked by GIT. For this, they must include those files/directories within the required .gitignore file in the repository._ |
+|             | All configuration files specific of any development environment shall not be tracked by GIT. |
+|             | _Therefore, developers are free to use any IDE they want as long as they maintain the configuration files for that IDE untracked by GIT. For this, they must include those files/directories within the required .gitignore file in the repository._ |
 | GEN-DEV-020 | **Testing (1)** |
-|             | All developed Python modules shall be tested before uploaded for integration. |
+|             | All developed Python modules shall be fully tested individually first. |
 | GEN-DEV-030 | **Testing (2)** |
 |             | Tests shall be provided in a directory named "test" within the main directory for a given Python package. |
 |             | _Test directories for the main packages have already been created. However, as long as new packages are added to this initial repository structure, its associated test directories must also be added._ |
 | GEN-DEV-040 | **Testing (3)** |
 |             | All unit tests shall be performed through the "unittest" library of the selected Python environment. |
 | GEN-DEV-050 | **Repository Access (1)** |
-|             | The repository will be hosted at [GitHub](www.github.com) and shall be accessed by using the GIT tools through HTTPS. |
+|             | The repository will be hosted at [GitHub](www.github.com) and shall be accessed by using the GIT tools through HTTPS/SSH. |
 | GEN-DEV-060 | **Repository Access (2)** |
 |             | Developers must register at [GitHub](www.github.com) and access to the repositories must be granted. |
 | GEN-DEV-070 | **Libraries** |
