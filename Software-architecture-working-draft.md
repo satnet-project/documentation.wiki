@@ -621,7 +621,7 @@ The data type definitions included in this section utilize the JSON notation for
 { 
     "jsonrpc": "2.0", 
     "method": "getSCConfiguration", 
-    "params":["identifier": "XATCOBEO"],
+    "params":{"identifier": "XATCOBEO"},
     "id": 1 
 } 
 <<< 
@@ -637,7 +637,7 @@ The data type definitions included in this section utilize the JSON notation for
 {
     "jsonrpc": "2.0",
     "method": "getGSConfiguration",
-    "params":["identifier": "VigoGS"],
+    "params": {"identifier": "VigoGS"},
     "id": 2 
 }
 <<<
@@ -653,7 +653,7 @@ The data type definitions included in this section utilize the JSON notation for
 {
     "jsonrpc": "2.0",
     "method": "selectSlots",\
-    "params":["identifier": "XATCOBEO"],
+    "params": {"identifier": "XATCOBEO"},
     "id": 3 
 } 
 <<<
@@ -669,7 +669,7 @@ The data type definitions included in this section utilize the JSON notation for
 {
     "jsonrpc": "2.0",
     "method": "bookSlots",
-    "params":["identifier": "XATCOBEO", ["OperationSlot": "$OPSlot$"]],
+    "params": {"identifier": "XATCOBEO", ["OperationSlot": "$OPSlot$"]},
     "id": 4
 }
 <<<
@@ -685,13 +685,13 @@ The data type definitions included in this section utilize the JSON notation for
 {
     "jsonrpc": "2.0",
     "method": "viewSlots",
-    "params":["identifier": "VigoGS"],
+    "params": {"identifier": "VigoGS"},
     "id": 5
 }
 <<<
 {
     "jsonrpc": "2.0",
-    "result": {["OperationSlot": "$OPSlot$"]},\
+    "result": {["OperationSlot": "$OPSlot$"]},
     "id":5
 }
 ```
