@@ -711,7 +711,7 @@ The data type definitions included in this section utilize the JSON notation for
     #define CODE_NO_CLIENT -1
     #define CODE_NO_SLOT -2
 
-    int startRemote(uint32 clientId, int slotId);
+    int startRemote(int clientId, int slotId);
     void endRemote();
     void sendMsg(byte[] data, int len);
 ```
