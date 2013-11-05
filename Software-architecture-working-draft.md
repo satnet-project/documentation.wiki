@@ -705,13 +705,13 @@ The data type definitions included in this section utilize the JSON notation for
 
 * In the following interface definition, the constants represent the possible return values for the remote method _startRemote()_.
 
-```C
+```objective-c
     #define CODE_OK 0
     #define CODE_CLIENT_OK CODE_OK
     #define CODE_NO_CLIENT -1
     #define CODE_NO_SLOT -2
 ```
-```C
+```objective-c
     int startRemote(int clientId, int slotId);
     void endRemote();
     void sendMsg(byte[] data, int len);
@@ -719,7 +719,7 @@ The data type definitions included in this section utilize the JSON notation for
 
 ## Network-IF, Client Remote Calls
 
-```C
+```objective-c
     void notifyError(String description);
     void notifyConnection(int clientId);
     void notifyMsg(byte[] data, int len);
