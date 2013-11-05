@@ -699,6 +699,8 @@ The data type definitions included in this section utilize the JSON notation for
 }
 ```
 
+<!-- %%%%tex:\newpage -->
+
 # Annex E: Network Interface
 
 ## Network-IF, N-Server Remote Calls
