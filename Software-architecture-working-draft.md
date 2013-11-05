@@ -14,6 +14,7 @@
 | **Date** | **Revision** | **Author** | **Description of Changes** |
 |---|---|---|---|
 | 2013.10.28 | DRAFT | rtubiopa@calpoly.edu | Initial edition |
+| 2013.11.04 | DRAFT | rtubiopa@calpoly.edu | Minor changes and typos correction. |
 
 <!-- %%%%tex:\newpage -->
 
