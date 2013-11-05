@@ -500,6 +500,8 @@ _gevents_ is neither a RPC library, nor a message exchanging system: is a very f
 
 _Twisted with AMP_ permits a fast events based development and has support for multiple languages. It has a good performance (see link [Twisted benchmarks](http://nichol.as/asynchronous-servers-in-python)), good support and documentation. It only lacks of some flexibility when it comes to select the serialization and RPC protocol, and it might be hard to use in embedded systems with few hardware resources.
 
+<!-- %%%%tex:\newpage -->
+
 # Annex B: Repository Organization
 
 This annex contains the definition of the files and directories structure for the GIT repository of the release 1. This definition contains the main files and directories; however, additional files are permitted to be included whenever they are added to the directories of the packages that they belong.
@@ -511,6 +513,8 @@ Figures below show the current definition for the repository.
 ![WebServices repository](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-WebServicesDirectory-1.0.png)
 
 ![Protocol repository](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-ProtocolDirectory-1.0.png)
+
+<!-- %%%%tex:\newpage -->
 
 # Annex C: Data type definitions
 
@@ -612,6 +616,8 @@ The data type definitions included in this section utilize the JSON notation for
     "scChannel": "fastChannel",
 }
 ```
+
+<!-- %%%%tex:\newpage -->
 
 # Annex D: WebServices API
 
