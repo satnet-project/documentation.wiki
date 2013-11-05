@@ -572,7 +572,7 @@ The data type definitions included in this section utilize the JSON notation for
     "callsign": "KXSC02",
     "tracking": 
     {
-        "url": "http://www.celestrak.com/NORAD/elements/cubesat.txt",
+        "url": "www.celestrak.com/NORAD/elements/f.txt",
         "spacecraftId": "XATCOBEO",
     }, 
     "channels":
