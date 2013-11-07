@@ -22,7 +22,7 @@ For any clarifications concerning the development of the SATNet network, please 
 
     <tr>
         <td rowspan="5"><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/BarrieFoundation.png" alt="Barrie Foundation (Spain)" width="400px"></td>
-        <td><center><b>[Barrie Foundation (Spain)](http://www.fundacionbarrie.org/)</b></center></td>
+        <td><center><a href="http://www.fundacionbarrie.org/">Barrie Foundation (Spain)</a></center></td>
     </tr>
 </table>
 </center>
