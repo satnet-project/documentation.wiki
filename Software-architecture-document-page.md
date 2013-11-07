@@ -8,7 +8,7 @@
 ###  Document Issues
 
 * Current [[Working Draft|Software-Architecture-WORKING-DRAFT]]
-* **VVVV**, YYYY.MM.DD, [.pdf](https://github.com/satnet-project/satnet-main/raw/master/doc-rN/satnet-N-TTTT-VVVV-YYYY.MM.DD.pdf)
+* **DRAFT**, 2013.11.04, [.pdf](https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-3-R1-SoftwareArchitecture-DRAFT-2013.11.04.pdf)
 
 <div class="footer">
 <center>

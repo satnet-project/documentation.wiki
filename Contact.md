@@ -8,9 +8,24 @@ For any clarifications concerning the development of the SATNet network, please 
     * Cal Poly - San Luis Obispo 
     * Aerospace Eng. Dept.
     * (805) 756-5087
-* <a align="left" href="mailto:bellardo@calpoly.edu">John Bellardo</a>
+* <a align="left" href="mailto:bellardo@calpoly.edu">Prof. John Bellardo</a>
     * Cal Poly - San Luis Obispo 
     * Computer Science Dept.
+
+### Acknowledgements
+
+<center>
+<table boder="0">
+
+    <col width="425px"/>
+    <col width="150px"/>
+
+    <tr>
+        <td rowspan="5"><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/BarrieFoundation.png" alt="Barrie Foundation (Spain)" width="400px"></td>
+        <td><center><a href="http://www.fundacionbarrie.org/">Barrie Foundation (Spain)</a></center></td>
+    </tr>
+</table>
+</center>
 
 <div class="footer">
 <center>
