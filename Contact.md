@@ -14,6 +14,7 @@ For any clarifications concerning the development of the SATNet network, please 
 
 ### Acknowledgements
 
+<center>
 <table boder="0">
 
     <col width="300px"/>
@@ -24,6 +25,7 @@ For any clarifications concerning the development of the SATNet network, please 
         <td><center><b>[Barrie Foundation (Spain)](http://www.fundacionbarrie.org/)</b></center></td>
     </tr>
 </table>
+</center>
 
 <div class="footer">
 <center>
