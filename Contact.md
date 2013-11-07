@@ -8,7 +8,7 @@ For any clarifications concerning the development of the SATNet network, please 
     * Cal Poly - San Luis Obispo 
     * Aerospace Eng. Dept.
     * (805) 756-5087
-* <a align="left" href="mailto:bellardo@calpoly.edu">John Bellardo</a>
+* <a align="left" href="mailto:bellardo@calpoly.edu">Prof. John Bellardo</a>
     * Cal Poly - San Luis Obispo 
     * Computer Science Dept.
 
