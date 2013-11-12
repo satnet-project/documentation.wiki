@@ -74,7 +74,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         </td>
     </tr>
     <tr>
-        <td>[[Architecture|R1-Architecture]]</td>
+        <td>[[Architecture|Architecture-for-the-release-1]]</td>
         <td/>
         <td><font size="2.125">R1 Architecture<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-3-R1-SoftwareArchitecture-DRAFT-2013.11.04.pdf">DRAFT (.pdf)</a></font>
         </td>
