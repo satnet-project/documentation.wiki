@@ -28,6 +28,12 @@
     * Documentation Section: [Twisted Official Documentation](https://twistedmatrix.com/trac/wiki/Documentation)
     * Debian installation: "sudo apt-get install python-twisted"
 
+## Technical Description
+
+### User Management
+
+* Release 1 [User Management for Release 1|User Management for Release 1]
+
 <div class="footer">
 <center>
 <hr/>
