@@ -32,7 +32,7 @@
 
 ### User Management
 
-* Release 1 [User Management for Release 1|User Management for Release 1]
+* Release 1 [[User Management for Release 1|User Management for Release 1]].
 
 <div class="footer">
 <center>
