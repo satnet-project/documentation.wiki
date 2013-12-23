@@ -20,8 +20,8 @@
     * Debian MySQL installation: "sudo apt-get install mysql"
     * Debian Django integration with Apache and MySQL: [(official guide)](https://docs.djangoproject.com/en/1.4/howto/deployment/wsgi/modwsgi/).
     * Registration Django application: [Django Registration App](https://bitbucket.org/ubernostrum/django-registration/)
-* Celery, for periodical task execution.
-    * Django basic integration: [.web](http://docs.celeryproject.org/en/latest/django/first-steps-with-django.html)
+* Periodically, for periodical task execution.
+    * Django basic integration: [.web](https://github.com/hzdg/django-periodically)
 
 ### Twisted
 
