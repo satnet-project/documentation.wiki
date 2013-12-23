@@ -12,7 +12,7 @@
 
 ### Django
 
-* Website [Twisted Matrix](https://twistedmatrix.com)
+* Website [Django](https://djangoproject.com)
     * Official developers guide: [(.pdf)](http://media.readthedocs.org/pdf/django/1.4.X/django.pdf)
     * Documentation Section: [official documentation](https://docs.djangoproject.com/en/1.4/)
     * Debian Django installation: "sudo apt-get install python-django"
@@ -20,6 +20,8 @@
     * Debian MySQL installation: "sudo apt-get install mysql"
     * Debian Django integration with Apache and MySQL: [(official guide)](https://docs.djangoproject.com/en/1.4/howto/deployment/wsgi/modwsgi/).
     * Registration Django application: [Django Registration App](https://bitbucket.org/ubernostrum/django-registration/)
+* Celery, for periodical task execution.
+    * Django basic integration: [.web](http://docs.celeryproject.org/en/latest/django/first-steps-with-django.html)
 
 ### Twisted
 
