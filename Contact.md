@@ -31,8 +31,8 @@ For any clarifications concerning the development of the SATNet network, please 
 
     <tr>
         <td>
-            <img src="https://raw.github.com/satnet-project/satnet-main/master/misc/JetBrains.gif" alt="JetBrains" width="190px">
-            <img src="https://raw.github.com/satnet-project/satnet-main/master/misc/Pycharm.gif" alt="PyCharm by JetBrains" width="190px">
+            <img src="https://raw.github.com/satnet-project/satnet-main/master/misc/jetbrains.gif" alt="JetBrains" width="190px">
+            <img src="https://raw.github.com/satnet-project/satnet-main/master/misc/pycharm.gif" alt="PyCharm by JetBrains" width="190px">
         </td>
         <td><center><a href="http://www.jetbrains.com/pycharm/">PyCharmEnvironment</a> IDE (Professional), by JetBrains</center></td>
     </tr>
