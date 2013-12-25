@@ -21,12 +21,15 @@ For any clarifications concerning the development of the SATNet network, please 
     <col width="150px"/>
 
     <tr>
-        <td rowspan="5"><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/BarrieFoundation.png" alt="Barrie Foundation (Spain)" width="400px"></td>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/BarrieFoundation.png" alt="Barrie Foundation (Spain)" width="400px"></td>
         <td><center><a href="http://www.fundacionbarrie.org/">Barrie Foundation (Spain)</a></center></td>
     </tr>
     <tr>
-        <td rowspan="5"><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/Polysat.png" alt="PolySat at CalPoly (San Luis Obispo, USA)" width="400px"></td>
-        <td><center><a href="http://polysat.calpoly.edu">PolySat Research Group at CalPoly (San Luis Obispo, USA)</a></center></td>
+        <td>
+            <img src="https://raw.github.com/satnet-project/satnet-main/master/misc/Polysat.png" alt="PolySat at CalPoly (San Luis Obispo, USA)" width="400px">
+        </td>
+        <td><center><a href="http://polysat.calpoly.edu">PolySat Research Group at CalPoly (San Luis Obispo, USA)</a></center>
+        </td>
     </tr>
 </table>
 </center>
