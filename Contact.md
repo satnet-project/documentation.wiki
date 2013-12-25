@@ -25,12 +25,18 @@ For any clarifications concerning the development of the SATNet network, please 
         <td><center><a href="http://www.fundacionbarrie.org/">Barrie Foundation (Spain)</a></center></td>
     </tr>
     <tr>
-        <td>
-            <img src="https://raw.github.com/satnet-project/satnet-main/master/misc/Polysat.png" alt="PolySat at CalPoly (San Luis Obispo, USA)" width="400px">
-        </td>
-        <td><center><a href="http://polysat.calpoly.edu">PolySat Research Group at CalPoly (San Luis Obispo, USA)</a></center>
-        </td>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/Polysat.png" alt="PolySat at CalPoly (San Luis Obispo, USA)" width="400px"></td>
+        <td><center><a href="http://polysat.calpoly.edu">PolySat Research Group at CalPoly (San Luis Obispo, USA)</a></center></td>
     </tr>
+
+    <tr>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/JetBrains.gif" alt="JetBrains" width="400px"></td>
+        <td><img src="https://raw.github.com/satnet-project/satnet-main/master/misc/Pycharm.gif" alt="PyCharm by JetBrains" width="400px"></td>
+    </tr>
+    <tr rowspan='2'>
+        <td><center><a href="http://www.jetbrains.com/pycharm/">JetBrains and PyCharm Professional Environment</a></center></td>
+    </tr>
+
 </table>
 </center>
 
