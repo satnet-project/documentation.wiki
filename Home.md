@@ -34,7 +34,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     </tr>
     <tr>
         <td>[[Network|Network-Concept]]</td>
-        <td>[[Contact|Contact]]</td>
+        <td>[[Contact|Contact]] & [[Acknowlegements|Contact#acknowledgements]]</td>
         <td><font size="2.125">User Specification<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf">DRAFT (.pdf)</a></font>
         </td>
         <td>[[Licensing|Licenses]]</td>
