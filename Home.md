@@ -11,7 +11,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <center>
 
-<table boder="0" style='align:center'>
+<table boder="0" align="center" >
 
     <col width="50px"/>
     <col width="175px"/>
@@ -19,7 +19,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     <col width="175px"/>
     <col width="175px"/>
 
-    <tr>
+    <tr align="center" >
         <td rowspan="5"><br/><b>General</b></td>
         <td><center><b>Concept</b></center></td>
         <td><center>[[Coordination|Coordination]]</center></td>
