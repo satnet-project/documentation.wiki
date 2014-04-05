@@ -11,7 +11,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <center>
 
-<table boder="0">
+<table boder="0" style='align:center'>
 
     <col width="50px"/>
     <col width="175px"/>
