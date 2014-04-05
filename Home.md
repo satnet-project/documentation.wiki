@@ -26,26 +26,26 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td><center>[[Design|Design]]</center></td>
         <td><center>[[Implementation|Implementation]]</center></td>
     </tr>
-    <tr>
+    <tr align="center" >
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/></td>
         <td> <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"/></td>
     </tr>
-    <tr>
+    <tr align="center" >
         <td>[[Network|Network-Concept]]</td>
         <td>[[Contact|Contact]] & [[Acknowlegements|Contact#acknowledgements]]</td>
         <td><font size="2.125">User Specification<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-1-UserSpecification-DRAFT-2-2013.10.17.pdf">DRAFT (.pdf)</a></font>
         </td>
         <td>[[Licensing|Licenses]]</td>
     </tr>
-    <tr>
+    <tr align="center" >
         <td></td>
         <td>[[Project Planning|Roadmap]]</td>
         <td></td>
         <td/>
     </tr>
-    <tr>
+    <tr align="center" >
         <td/>
         <td><font size="2.125">Management Plan</font></td>
         <td/>
@@ -63,7 +63,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     <col width="175px"/>
     <col width="175px"/>
 
-    <tr>
+    <tr align="center" >
         <td rowspan="2"><b>Release 1</b></td>
         <td>[[Features|R1-Features]]</td>
         <td><font size="2.125">Release 1 Roadmap<br/><a href="https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Roadmap/png/satnet-R1-Roadmap.png">(.png)</a></font>
@@ -73,7 +73,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td><font size="2.125">Git Repository<br/><a href="https://github.com/satnet-project/satnet-release-1">(https)</a></font>
         </td>
     </tr>
-    <tr>
+    <tr align="center" >
         <td>[[Architecture|Architecture-for-the-release-1]]</td>
         <td/>
         <td><font size="2.125">R1 Architecture<br/><a href="https://github.com/satnet-project/satnet-main/raw/master/documentation/satnet-3-R1-SoftwareArchitecture-DRAFT-2013.11.04.pdf">DRAFT (.pdf)</a></font>
