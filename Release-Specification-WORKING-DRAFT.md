@@ -104,7 +104,7 @@ The development of this release is structured in the phases described in the sec
 
 ### R1-A: Design Review
 
-* Finalizes on 15th November 2013.
+* Finalizes on 14th July 2014.
 * Objectives:
     * Review requirements, design and schedule for the release 1.
     * Start the implementation of the software.
@@ -113,7 +113,7 @@ The development of this release is structured in the phases described in the sec
 
 ### R1B: Integration
 
-* Finalizes on 6th December 2013.
+* Finalizes on 12th August 2014.
 * Objectives:
     * Update documentation whenever required.
     * Carry out component-level implementation and testing.
@@ -128,7 +128,7 @@ The development of this release is structured in the phases described in the sec
 
 ### R1-C: Candidate
 
-* Finalizes on 22nd December 2013.
+* Finalizes on 28th August 2014.
 * Objectives:
     * Update documentation whenever required.
     * Carry out component-level implementation and component integration testing.
@@ -142,7 +142,7 @@ The development of this release is structured in the phases described in the sec
 
 ### R1-D: Operational Testing
 
-* Finalizes on 22nd January 2014.
+* Finalizes on 28th September 2014.
 * Objectives:
     * Carry out operational testing with the release candidate software.
     * Develop the R1-FINAL version of the software. This release must include:
