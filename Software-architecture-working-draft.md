@@ -624,7 +624,7 @@ The data type definitions included in this section utilize the JSON notation for
 >>> 
 { 
     "jsonrpc": "2.0", 
-    "method": "getSCConfiguration", 
+    "method": "get_configuration", 
     "params":{"identifier": "XATCOBEO"},
     "id": 1 
 } 
@@ -641,7 +641,7 @@ The data type definitions included in this section utilize the JSON notation for
 >>> 
 {
     "jsonrpc": "2.0",
-    "method": "getGSConfiguration",
+    "method": "get_configuration",
     "params": {"identifier": "VigoGS"},
     "id": 2 
 }
@@ -650,22 +650,23 @@ The data type definitions included in this section utilize the JSON notation for
     "jsonrpc": "2.0",
     "result": {"GroundStationConfiguration": \
                 "$GSConfiguration$"},
-    "id":2 
+    "id":2 	
 }
+>>> 
 ```
 
 ```json
->>> 
 {
     "jsonrpc": "2.0",
-    "method": "selectSlots",
-    "params": {"identifier": "XATCOBEO"},
+    "method": "select_slots",
+    "params": {"identifier": "XATCOBEO", \
+		[“identifier”: "slot_identifier"]},
     "id": 3 
 } 
 <<<
 { 
     "jsonrpc": "2.0",
-    "result": {["OperationSlot": "$OPSlot$"]},
+    "result": {"OperationSlot": "$OPSlot$"},
     "id":3 
 }
 ```
@@ -674,15 +675,15 @@ The data type definitions included in this section utilize the JSON notation for
 >>> 
 {
     "jsonrpc": "2.0",
-    "method": "bookSlots",
-    "params": {"identifier": "XATCOBEO", \
-                ["OperationSlot": "$OPSlot$"]},
+    "method": "confirm_selections",
+    "params": {"identifier": "VigoGS", \
+                ["identifier": "slot_identifier"]},
     "id": 4
 }
 <<<
 {
     "jsonrpc": "2.0",
-    "result": "OK",
+    "result": {"ChangedSlots": "$OPSlot$"},
     "id":4
 }
 ```
@@ -691,15 +692,346 @@ The data type definitions included in this section utilize the JSON notation for
 >>>
 {
     "jsonrpc": "2.0",
-    "method": "viewSlots",
+    "method": "get_operational_slots",
     "params": {"identifier": "VigoGS"},
     "id": 5
 }
 <<<
 {
     "jsonrpc": "2.0",
-    "result": {["OperationSlot": "$OPSlot$"]},
+    "result": {"OperationSlot": "$GSOPSlot$"},
     "id":5
+}
+```
+
+```json
+>>> 
+{ 
+    "jsonrpc": "2.0", 
+    "method": "get_operational_slots", 
+    "params":{"identifier": "XATCOBEO"},
+    "id": 6 
+} 
+<<< 
+{
+    "jsonrpc": "2.0",
+    "result": {"OperationSlot": "$SCOPSlot$"},
+    "id":6
+} 
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "get_changes",
+    "params": {"identifier": "XATCOBEO"},
+    "id": 7
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": {"ChangedSlots": "$OPSlot$"},
+    "id":7 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "cancel_selections",
+    "params": {"identifier": "XATCOBEO", \
+		[“identifier”: "slot_identifier"]},
+    "id": 8 
+} 
+<<<
+{ 
+    "jsonrpc": "2.0",
+    "result": {"ChangedSlots": "$OPSlot$"},
+    "id":8 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "cancel_reservations",
+    "params": {"identifier": "XATCOBEO", \
+                ["identifier": "slot_identifier"]},
+    "id": 9
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": {"ChangedSlots": "$OPSlot$"},
+    "id":9
+}
+```
+
+```json
+>>>
+{
+    "jsonrpc": "2.0",
+    "method": "cancel_reservations",
+    "params": {"identifier": "XATCOBEO", \
+                ["identifier": "slot_identifier"]},
+    "id": 10
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": {"ChangedSlots": "$OPSlot$"},
+    "id":10
+}
+```
+
+```json
+>>> 
+{ 
+    "jsonrpc": "2.0", 
+    "method": "get_changes", 
+    "params":{"identifier": "VigoGS"},
+    "id": 11 
+} 
+<<< 
+{
+    "jsonrpc": "2.0",
+    "result": {"GroundstationChanges": "$GSChanges$"},
+    "id":11
+} 
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "deny_selections",
+    "params": {"identifier": "VigoGS"", \
+                ["identifier": "slot_identifier"]},
+    "id": 12 
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": {"ChangedSlots": "$OPSlot$"},
+    "id":12 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "cancel_reservations",
+    "params": {"identifier": "VigoGS", \
+		[“identifier”: "slot_identifiers"]},
+    "id": 13 
+} 
+<<<
+{ 
+    "jsonrpc": "2.0",
+    "result": {"ChangedSlots": "$OPSlot$"},
+    "id":13 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "confirm_selections",
+    "params": {"identifier": "VigoGS", \
+                ["identifier": "channel_id"] \
+                ["identifier": "rule_cfg"]},
+    "id": 14
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": "OK",
+    "id":14
+}
+```
+
+```json
+>>>
+{
+    "jsonrpc": "2.0",
+    "method": "add_rule",
+    "params": {"identifier": "VigoGS" \
+                ["identifier": "channel_id"] \
+                ["identifier": "rule_cfg"]},
+    "id": 15
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": {"Rule": "$RuleID$"},
+    "id":15
+}
+```
+
+```json
+>>> 
+{ 
+    "jsonrpc": "2.0", 
+    "method": "remove_rule", 
+    "params":{"identifier": "VigoGS", \
+                ["identifier": "channel_id"] \
+                ["identifier": "rule_cfg"]},
+    "id": 16 
+} 
+<<< 
+{
+    "jsonrpc": "2.0",
+    "result": "OK"
+    "id":16
+} 
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "get_rules",
+    "params": {"identifier": "VigoGS", \
+                ["identifier": "channel_id"]
+    "id": 17
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": {"GetRules": "$GSRules$"},
+    "id":17 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "list_groundstations",
+    "params": {"identifier": "VigoGS"},
+    "id": 18 
+} 
+<<<
+{ 
+    "jsonrpc": "2.0",
+    "result": {"Identifier": "$GSIdentifier$"},
+    "id":18 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "set_configuration",
+    "params": {"identifier": "VigoGS", \
+                ["identifier": "configuration"]},
+    "id": 19
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": "OK",
+    "id":19
+}
+>>>
+{
+    "jsonrpc": "2.0",
+    "method": "list_channels",
+    "params": {"identifier": "VigoGS"},
+    "id": 20
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": {"Channels": "$CHObjects$"},
+    "id":20
+}
+```
+
+```json
+>>>
+{
+    "jsonrpc": "2.0",
+    "method": "delete",
+    "params": {"identifier": "VigoGS"},
+    "id": 21
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": "OK"
+    "id":21
+}
+```
+
+```json
+>>> 
+{ 
+    "jsonrpc": "2.0", 
+    "method": "list_spacecraft", 
+    "params":{"identifier": "XATCOBEO"},
+    "id": 22 
+} 
+<<< 
+{
+    "jsonrpc": "2.0",
+    "result": {"Identifier": "$SCIdentifier$"},
+    "id":22
+} 
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "set_configuration",
+    "params": {"identifier": "XATCOBEO", \
+                ["identifier": "configuration"]},
+    "id": 23 
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": "OK",
+    "id":23 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "list_channels",
+    "params": {"identifier": "XATCOBEO"},
+    "id": 24 
+} 
+<<<
+{ 
+    "jsonrpc": "2.0",
+    "result": {"Identifier": "$GSIdentifier$"},
+    "id":24 
+}
+```
+
+```json
+>>> 
+{
+    "jsonrpc": "2.0",
+    "method": "delete",
+    "params": {"identifier": "XATCOBEO"},
+    "id": 25
+}
+<<<
+{
+    "jsonrpc": "2.0",
+    "result": "OK",
+    "id":25
 }
 ```
 
