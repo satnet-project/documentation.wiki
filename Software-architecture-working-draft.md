@@ -808,7 +808,7 @@ The data type definitions included in this section utilize the JSON notation for
 {
     "jsonrpc": "2.0",
     "method": "deny_selections",
-    "params": {"identifier": "VigoGS"", \
+    "params": {"identifier": "VigoGS", \
                 ["identifier": "slot_identifier"]},
     "id": 12 
 }
