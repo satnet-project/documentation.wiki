@@ -168,7 +168,7 @@ A more detailed and precise information of these remote procedures and the data 
 
 The protocol defined for the adequate sequence of calls to these remote procedures is defined in the figure below, in which a typical remote operations example is shown.
 
-![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoACK-1.0.png)
+![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoACK-1.1.png)
 
 <!-- %%%%tex:\newpage -->
 
