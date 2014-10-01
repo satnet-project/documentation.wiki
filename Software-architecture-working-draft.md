@@ -162,8 +162,7 @@ The remote procedure calls to be implemented by clients are the following:
 
 * notifyMsg(), asynchronous: used by the N-Server for sending the message to the remote client that must receive it.
 * notifyConnection(), asynchronous: used by the N-Server for notifying to a given client the connection of the additional remote client.
-* notifyError(), asynchronous: used by the N-Server for notifying clients about an error in the network.
-* notifySlotEnd(), asynchronous: notifies to a client the end of the operations slot.
+* notifyEvent(), asynchronous: used by the N-Server for notifying clients about an event in the network which can be a slot end, the disconnection of the remote client or the notification of the end of a connection (i.e. when the remote client invoked endRemote method).
 
 A more detailed and precise information of these remote procedures and the data types involved is provided in the requirements section.
 
@@ -1044,10 +1043,9 @@ The data type definitions included in this section utilize the JSON notation for
 * In the following interface definition, the constants represent the possible return values for the remote method _startRemote()_.
 
 ```objective-c
-    #define CODE_OK 0
-    #define CODE_CLIENT_OK CODE_OK
-    #define CODE_NO_CLIENT -1
-    #define CODE_NO_SLOT -2
+    #define REMOTE_READY 0
+    #define CLIENTS_COINCIDE -1
+    #define REMOTE_NOT_CONNECTED -2
 ```
 ```objective-c
     int startRemote(int clientId, int slotId);
@@ -1057,11 +1055,17 @@ The data type definitions included in this section utilize the JSON notation for
 
 ## Network-IF, Client Remote Calls
 
+* In the following interface definition, the constants represent the possible return values for the remote method _startRemote()_.
+
 ```objective-c
-    void notifyError(String description);
+    #define REMOTE_DISCONNECTED -1
+    #define SLOT_END -2
+    #define END_REMOTE -3
+```
+```objective-c
     void notifyConnection(int clientId);
     void notifyMsg(byte[] data, int len);
-    void notifySlotEnd(int slotId);
+    void notifyEvent(int eventId);
 ```
 
 <div class="footer">
