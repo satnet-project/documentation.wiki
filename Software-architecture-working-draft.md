@@ -161,14 +161,13 @@ This section contains the definition of the remote procedure calls to be invoked
 The remote procedure calls to be implemented by clients are the following:
 
 * notifyMsg(), asynchronous: used by the N-Server for sending the message to the remote client that must receive it.
-* notifyConnection(), asynchronous: used by the N-Server for notifying to a given client the connection of the additional remote client.
-* notifyEvent(), asynchronous: used by the N-Server for notifying clients about an event in the network which can be a slot end, the disconnection of the remote client or the notification of the end of a connection (i.e. when the remote client invoked endRemote method).
+* notifyEvent(), asynchronous: used by the N-Server for notifying clients about an event in the network which can be a slot end, the disconnection of the remote client, the notification of the end of a connection (i.e. when the remote client invoked endRemote method) or the notification of the connection of the remote client.
 
 A more detailed and precise information of these remote procedures and the data types involved is provided in the requirements section.
 
 The protocol defined for the adequate sequence of calls to these remote procedures is defined in the figure below, in which a typical remote operations example is shown.
 
-![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoACK-1.1.png)
+![Remote Procedure Calls](https://raw.github.com/satnet-project/satnet-main/master/diagrams/release-1/Architecture/png/satnet-R1-AssistedCommunications-NoACK-1.2.png)
 
 <!-- %%%%tex:\newpage -->
 
@@ -1055,15 +1054,16 @@ The data type definitions included in this section utilize the JSON notation for
 
 ## Network-IF, Client Remote Calls
 
-* In the following interface definition, the constants represent the possible return values for the remote method _startRemote()_.
+* In the following interface definition, the constants represent the possible return values for the remote method _notifyEvent()_.
 
 ```objective-c
     #define REMOTE_DISCONNECTED -1
     #define SLOT_END -2
     #define END_REMOTE -3
+    #define REMOTE_CONNECTED -4
+
 ```
 ```objective-c
-    void notifyConnection(int clientId);
     void notifyMsg(byte[] data, int len);
     void notifyEvent(int eventId);
 ```
