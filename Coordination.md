@@ -6,3 +6,4 @@
     * Document development page: [[satnet-0-CoordinationPlan|Coordination-Plan-Document-Page]]
     * Document releases (PDF):
 * Meeting's Minutes
+    * No minutes available yet.
