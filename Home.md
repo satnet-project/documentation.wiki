@@ -42,7 +42,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     <tr align="center" >
         <td></td>
         <td>[[Project Planning|Roadmap]]</td>
-        <td></td>
+        <td>[[Propagators Analysis|Propagators]]</td>
         <td/>
     </tr>
     <tr align="center" >
