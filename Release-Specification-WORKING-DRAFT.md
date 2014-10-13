@@ -198,12 +198,3 @@ This is the typical remote spacecraft operation with no security or privacy mech
     * USR-IMP-010, USR-IMP-030, USR-IMP-050, USR-IMP-090
     * The applicable interface definition for this requirements can be found at [AD-3]:
         * USR-IMP-040, USR-IMP-060, USR-IMP-070
-
-<div class="footer">
-<center>
-<hr/>
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png"/>
-<br/>
-</a><font size="1.25">This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.</font>
-</center>
-</div>
