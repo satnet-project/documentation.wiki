@@ -1064,6 +1064,6 @@ The data type definitions included in this section utilize the JSON notation for
 
 ```
 ```objective-c
-    void notifyMsg(byte[] data, int len);
+    void notifyMsg(String data, int DopplerShift, String GS_timestamp);
     void notifyEvent(int eventId);
 ```
