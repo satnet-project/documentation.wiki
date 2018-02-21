@@ -10,6 +10,11 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 <hr/>
 
  <table style="width:100%">
+
+    <col width="50px"/>
+    <col width="175px"/>
+    <col width="175px"/>
+
   <tr>
     <th>Firstname</th>
     <th>Lastname</th>
