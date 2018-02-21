@@ -11,10 +11,6 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
  <table style="width:100%">
 
-    <col width="50px"/>
-    <col width="175px"/>
-    <col width="175px"/>
-
   <tr>
     <th>Firstname</th>
     <th>Lastname</th>
@@ -41,11 +37,11 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     <col width="175px"/>
 
     <tr align="center" >
-        <td rowspan="5"><br/><b>General</b></td>
-        <td><center><b>Concept</b></center></td>
-        <td><center>[[Coordination|Coordination]]</center></td>
-        <td><center>[[Design|Design]]</center></td>
-        <td><center>[[Implementation|Implementation]]</center></td>
+        <th rowspan="5"><br/><b>General</b></th>
+        <th><center><b>Concept</b></center></th>
+        <th><center>[[Coordination|Coordination]]</center></th>
+        <th><center>[[Design|Design]]</center></th>
+        <th><center>[[Implementation|Implementation]]</center></th>
     </tr>
 
     <tr align="center" >
