@@ -9,7 +9,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <hr/>
 
- <table style="width:100%">
+<table border="0" align="center" >
 
   <tr>
     <th>Firstname</th>
@@ -21,14 +21,8 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     <td>Smith</td>
     <td>50</td>
   </tr>
-  <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
-    <td>94</td>
-  </tr>
-</table> 
 
-<table border="0" align="center" >
+</table>
 
     <col width="50px"/>
     <col width="175px"/>
