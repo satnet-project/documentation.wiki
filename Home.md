@@ -9,10 +9,26 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <hr/>
 
+ <table style="width:100%">
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td>
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+    <td>94</td>
+  </tr>
+</table> 
 
 <table border="0" align="center" >
 
-<!--
     <col width="50px"/>
     <col width="175px"/>
     <col width="175px"/>
@@ -26,7 +42,6 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td><center>[[Design|Design]]</center></td>
         <td><center>[[Implementation|Implementation]]</center></td>
     </tr>
--->
 
     <tr align="center" >
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
@@ -55,7 +70,6 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     </tr>
 </table>
 
-<!--
 <hr/>
 
 <table border="0">
@@ -84,4 +98,3 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td><font size="2.125">R1 Testing</font></td>
     </tr>
 </table>
--->
