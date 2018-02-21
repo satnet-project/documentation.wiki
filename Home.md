@@ -9,7 +9,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <hr/>
 
-<!--
+
 <table border="0" align="center" >
 
     <col width="50px"/>
@@ -52,6 +52,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     </tr>
 </table>
 
+<!--
 <hr/>
 
 <table border="0">
