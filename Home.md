@@ -9,9 +9,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <hr/>
 
-<center>
-
-<table boder="0" align="center" >
+<table border="0" align="center" >
 
     <col width="50px"/>
     <col width="175px"/>
@@ -55,7 +53,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <hr/>
 
-<table boder="0">
+<table border="0">
 
     <col width="50px"/>
     <col width="175px"/>
@@ -81,5 +79,3 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td><font size="2.125">R1 Testing</font></td>
     </tr>
 </table>
-
-</center>
