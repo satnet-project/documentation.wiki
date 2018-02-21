@@ -9,15 +9,15 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <hr/>
 
+<table border="0" align="center" >
+
     <col width="50px"/>
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
 
-<table border="0" align="center" >
-
-    <tr align="center" >
+    <tr>
         <td rowspan="5"><br/><b>General</b></td>
         <td><center><b>Concept</b></center></td>
         <td><center>[[Coordination|Coordination]]</center></td>
