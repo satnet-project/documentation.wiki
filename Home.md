@@ -18,7 +18,6 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
--->
 
     <tr align="center" >
         <td rowspan="5"><br/><b>General</b></td>
@@ -27,6 +26,8 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td><center>[[Design|Design]]</center></td>
         <td><center>[[Implementation|Implementation]]</center></td>
     </tr>
+-->
+
     <tr align="center" >
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"/></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"/></td>
