@@ -9,26 +9,13 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <hr/>
 
-<table border="0" align="center" >
-
-  <tr>
-    <th>Firstname</th>
-    <th>Lastname</th>
-    <th>Age</th>
-  </tr>
-  <tr>
-    <td>Jill</td>
-    <td>Smith</td>
-    <td>50</td>
-  </tr>
-
-</table>
-
     <col width="50px"/>
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
     <col width="175px"/>
+
+<table border="0" align="center" >
 
     <tr align="center" >
         <th rowspan="5"><br/><b>General</b></th>
