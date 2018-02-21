@@ -18,11 +18,11 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 <table border="0" align="center" >
 
     <tr align="center" >
-        <th rowspan="5"><br/><b>General</b></th>
-        <th><center><b>Concept</b></center></th>
-        <th><center>[[Coordination|Coordination]]</center></th>
-        <th><center>[[Design|Design]]</center></th>
-        <th><center>[[Implementation|Implementation]]</center></th>
+        <td rowspan="5"><br/><b>General</b></td>
+        <td><center><b>Concept</b></center></td>
+        <td><center>[[Coordination|Coordination]]</center></td>
+        <td><center>[[Design|Design]]</center></td>
+        <td><center>[[Implementation|Implementation]]</center></td>
     </tr>
 
     <tr align="center" >
