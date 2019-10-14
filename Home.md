@@ -11,14 +11,6 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
 
 <table border="0" align="center">
 
-  <colgroup>
-    <col width="50px"/>
-    <col width="175px"/>
-    <col width="175px"/>
-    <col width="175px"/>
-    <col width="175px"/>
-  </colgroup>
-
     <tr>
         <td rowspan="5"><br/><b>General</b></td>
         <td><center><b>Concept</b></center></td>
