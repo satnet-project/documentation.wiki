@@ -8,8 +8,6 @@ The development of the required software will be based on an agile software deve
 Tables below organize (in a more-or-less human-readable manner) the documentation concerning the organization, design and implementation for this project. A new table is created for each software release,
 
 
-
-/***
 <table>
     <tr>
         <td rowspan="5"><br/><b>General</b></td>
@@ -46,9 +44,6 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td/>
     </tr>
 </table>
-***/
-
-<hr/>
 
 <table border="0">
 
