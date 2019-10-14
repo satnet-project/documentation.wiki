@@ -19,7 +19,7 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
     <col width="175px"/>
   </colgroup>
 
-    <tr align="center" >
+    <tr>
         <td rowspan="5"><br/><b>General</b></td>
         <td><center><b>Concept</b></center></td>
         <td><center>[[Coordination|Coordination]]</center></td>
@@ -27,14 +27,12 @@ Tables below organize (in a more-or-less human-readable manner) the documentatio
         <td><center>[[Implementation|Implementation]]</center></td>
     </tr>
 
-<!--
     <tr align="center" >
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/network.png" width="50px" align="middle"></img></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/organization.png" width="50px" align="middle"></img></td>
         <td> <img src="https://raw.github.com/satnet-project/satnet-main/master/icons/documentation.png" width="50px" align="middle"></img></td>
         <td><img src="https://raw.github.com/satnet-project/satnet-main/master/icons/software.png" width="50px" align="middle"></img></td>
     </tr>
--->
 
     <tr align="center" >
         <td>[[Network|Network-Concept]]</td>
